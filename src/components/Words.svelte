@@ -4,21 +4,23 @@
   import { speak, speakForm, sayBoth, speakSeq } from '../lib/audio';
   import { cleanDe } from '../lib/data';
   import { isStarred, toggleStar } from '../lib/study';
-  import { wordsOf } from '../lib/reader';
+  import { examplesOf } from '../lib/examples';
   import { artOf, norm } from '../lib/view';
   import { langOf } from '../lib/langs';
-  import Seg from './Seg.svelte';
   import Term from './Term.svelte';
   import Forms from './Forms.svelte';
+  import Pl from './Pl.svelte';
 
   let { embed = false }: { embed?: boolean } = $props();
   type Section = Deck | 'all';
   const SECTIONS: [Section, string][] = [['all', 'All'], ...DECKS];
   const STEP = 60;
   // svelte-ignore state_referenced_locally
-  let section = $state<Section>('all'), q = $state(''), lvl = $state('all'), view = $state('glossary'), cover = $state('none'), onlyStarred = $state(false);
+  let section = $state<Section>('all'), q = $state(''), lvl = $state('all'), cover = $state('none'), onlyStarred = $state(false);
   let open = $state<Record<string, boolean>>({});     // rows you uncovered while a column is covered
   let limit = $state(STEP), sel = $state<string | null>(null);
+  let filters = $state(false);                        // on phones the extra filters fold away so the words show first
+  const narrowed = $derived((lvl !== 'all' ? 1 : 0) + (cover !== 'none' ? 1 : 0) + (onlyStarred ? 1 : 0));
   const L = $derived(langOf(S.set.lang));
   $effect(() => { if (ui.query) { q = ui.query; section = 'all'; ui.query = undefined; } });   // a search typed in the title bar
 
@@ -39,13 +41,6 @@
   const pick = (c: Card, what: 'target' | 'en' | number) => {   // a tap uncovers when covering, otherwise it speaks
     if (covering) return toggle(c);
     if (what === 'en') speak(c, 'en'); else if (what === 'target') speak(c, 'target'); else speakForm(c, what);
-  };
-
-  // example sentences from the course that contain the word
-  const keyOf = (c: Card) => c.say.replace(/^(der|die|das)\s+/i, '').toLowerCase();
-  const examples = (c: Card) => {
-    const ks = new Set(c.deck === 'v' ? [keyOf(c), ...c.forms.map(f => f.split(' ').pop()!.toLowerCase())] : [keyOf(c)]);
-    return CARDS.filter(x => (x.deck === 's' || x.deck === 'p') && wordsOf(x.say).some(w => ks.has(w.toLowerCase()))).slice(0, 3);
   };
 </script>
 
@@ -68,13 +63,13 @@
 {#snippet detail(c: Card)}
   <div class="wdet paper {artOf(c)}">
     <div class="wd1">
-      {#if c.deck === 'v'}<Forms {c} big />{:else}<div class="term"><Term {c} /></div>{#if c.pl}<div class="pl">Plural <span class="pn">{c.pl}</span></div>{/if}{/if}
+      {#if c.deck === 'v'}<Forms {c} big />{:else}<div class="term"><Term {c} /></div><Pl {c} />{/if}
       <div class="mean">{c.en}</div>
       <div class="wdm">{#if c.lvl !== 'All'}<span class="note">{c.lvl}</span>{/if}{#if c.note}<span class="note">{c.note}</span>{/if}</div>
     </div>
     <div class="wd2">
       <b class="gl2">Examples</b>
-      {#each examples(c) as x}
+      {#each examplesOf(c) as x}
         <div class="ex"><button class="fplay" aria-label="Hear example: {x.say}" onclick={() => speakSeq([{ text: cleanDe(x.say), lang: 'target' }])}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>
           <span><span lang={S.set.lang}>{x.say}</span><br><span class="muted">{x.en}</span></span></div>
       {:else}<p class="muted small">No example sentence for this word yet.</p>{/each}
@@ -98,22 +93,13 @@
       {/if}
     {:else}
       {#if hideT(c)}<button class="cov" onclick={() => toggle(c)} aria-label="Uncover {L.name}"></button>
-      {:else}<button class="say de" onclick={() => pick(c, 'target')} aria-label="{covering ? 'Cover again' : 'Hear ' + L.name}: {c.say}"><Term {c} />{#if c.pl} <span class="pl">{c.pl}</span>{/if}{#if c.deck === 'v'} <span class="pl">{c.forms.join(', ')}</span>{/if}</button>{/if}
+      {:else}<button class="say de" onclick={() => pick(c, 'target')} aria-label="{covering ? 'Cover again' : 'Hear ' + L.name}: {c.say}"><Term {c} />{#if c.pl} <span class="pl">{c.pl === '~' ? 'always plural' : c.pl}</span>{/if}{#if c.deck === 'v'} <span class="pl">{c.forms.join(', ')}</span>{/if}</button>{/if}
       {#if hideEn(c)}<button class="cov" onclick={() => toggle(c)} aria-label="Uncover English"></button>
       {:else}<button class="say en" onclick={() => pick(c, 'en')} aria-label="{covering ? 'Cover again' : 'Hear English'}: {c.en}">{c.en}{#if c.note} <span class="note">{c.note}</span>{/if}</button>{/if}
     {/if}
     <div class="a">{@render play(c)}{@render star(c)}{@render more(c)}</div>
   </div>
   {#if sel === c.id}{@render detail(c)}{/if}
-{/snippet}
-
-{#snippet tile(c: Card)}
-  <div class="paper {artOf(c)} mini">
-    <span class="lang">{c.lvl === 'All' ? '' : c.lvl}</span>
-    {#if c.deck === 'v'}<Forms {c} />{:else}<div class="term" class:long={c.say.length > 22 || c.deck !== 'w'}><Term {c} /></div>{#if c.pl}<div class="pl">Plural <span class="pn">{c.pl}</span></div>{/if}{/if}
-    <div class="mean">{c.en}</div>
-    <div class="foot-row">{#if c.note}<span class="note">{c.note}</span>{/if}<span class="grow"></span>{@render play(c)}{@render star(c)}</div>
-  </div>
 {/snippet}
 
 {#if !embed}<header class="dh">
@@ -127,28 +113,26 @@
     <nav class="decks" aria-label="Section">
       {#each SECTIONS as [id, label]}<button aria-current={section === id ? 'true' : 'false'} onclick={() => { section = id; open = {}; }}>{label}<span class="n" aria-hidden="true">{count(id)}</span></button>{/each}
     </nav>
-    <div class="fcol">
+    <button class="btn sm ftoggle" aria-expanded={filters} onclick={() => filters = !filters}>Filters{narrowed ? ` (${narrowed} on)` : ''}</button>
+    <div class="fcol" class:open={filters}>
       {#if section !== 'c'}<label class="pick">Level<select bind:value={lvl} aria-label="Level"><option value="all">All levels</option>{#each LV as l}<option value={l}>{l}</option>{/each}</select></label>{/if}
-      {#if view === 'glossary'}<label class="pick">Test yourself<select value={cover} onchange={e => setCover(e.currentTarget.value)} aria-label="Test yourself">
-        <option value="none">Show everything</option><option value="target">Cover {L.name}</option><option value="en">Cover English</option></select></label>{/if}
-      <div class="pick"><span>Layout</span><Seg label="Layout" items={[['glossary', 'List'], ['cards', 'Cards']]} value={view} onpick={v => view = v} /></div>
+      <label class="pick">Test yourself<select value={cover} onchange={e => setCover(e.currentTarget.value)} aria-label="Test yourself">
+        <option value="none">Show everything</option><option value="target">Cover {L.name}</option><option value="en">Cover English</option></select></label>
       <button class="chip" aria-pressed={onlyStarred} onclick={() => onlyStarred = !onlyStarred}>Starred</button>
     </div>
   </aside>
 
   <section class="wlist" aria-label="Entries">
-    {#if covering && view === 'glossary'}<p class="hint">Tap a covered box to uncover it, and tap again to cover it back.</p>{/if}
+    {#if covering}<p class="hint">Tap a covered box to uncover it, and tap again to cover it back.</p>{/if}
     {#if !items.length}
       <div class="empty">{onlyStarred ? 'No starred cards here yet. Tap the star on a card to save it.' : 'No matches. Try another spelling.'}</div>
-    {:else if view === 'glossary'}
+    {:else}
       <div class="glossary">
         <div class="gh" class:v={verbTable}>
           {#if verbTable}<span>Infinitiv</span><span>Präteritum</span><span>Perfekt</span>{:else}<span>{L.native}</span><span>English</span>{/if}<span></span>
         </div>
         {#each shownItems as c (c.id)}{@render row(c)}{/each}
       </div>
-    {:else}
-      <div class="cardpage grid">{#each shownItems as c (c.id)}{@render tile(c)}{/each}</div>
     {/if}
     {#if items.length > limit}
       <button class="btn block" onclick={() => limit += STEP}>Show {Math.min(STEP, items.length - limit)} more</button>

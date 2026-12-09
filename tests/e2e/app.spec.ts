@@ -5,7 +5,7 @@ test.describe('start-up and navigation', () => {
     await expect(app.locator('html')).toHaveAttribute('data-theme', 'dark');
     await expect(app.getByRole('button', { name: /^Start \d+ cards$/ }).first()).toBeVisible();
     await nav(app, 'Home').click();
-    await expect(app.getByText('Word of the day')).toBeVisible();
+    await expect(app.getByText("Today's session").first()).toBeVisible();
   });
 
   test('every screen opens @smoke', async ({ app }) => {
@@ -30,7 +30,7 @@ test.describe('study session', () => {
     await expect(startBtn(app)).toHaveText('Start 3 cards');
     await startBtn(app).click();
     await expect(app.getByText('1 of 3')).toBeVisible();
-    await playSession(app, [true, false, true]);
+    await playSession(app, [true, false, true, true]);               // the missed card comes back once
     await expect(app.getByText('You got 2 of 3.')).toBeVisible();
     await app.getByRole('button', { name: /Practise the 1 you missed/ }).click();
     await expect(app.getByText('1 of 1')).toBeVisible();
@@ -48,6 +48,9 @@ test.describe('study session', () => {
     await expect(app.getByText('2 of 2')).toBeVisible();
     await app.keyboard.press('Space');
     await app.keyboard.press('ArrowLeft');
+    await expect(app.getByText('3 of 3')).toBeVisible();                // the missed card comes back
+    await app.keyboard.press('Space');
+    await app.keyboard.press('ArrowRight');
     await expect(app.getByText('You got 1 of 2.')).toBeVisible();
   });
 
@@ -108,33 +111,29 @@ test.describe('levels and quick start', () => {
     await expect(startBtn(app)).not.toHaveText(c1);
   });
 
-  test('Missed and Next 10 new quick starts', async ({ app }) => {
-    await expect(app.getByRole('button', { name: /^Missed/ })).toBeDisabled();
-    await setCount(app, 2);
-    await startBtn(app).click();
-    await playSession(app, [false, true]);
-    await expect(app.getByRole('button', { name: /^Missed/ }).last()).toBeEnabled();
-    await app.getByRole('button', { name: /^Next 10 new/ }).click();
+  test("today's session is ten new cards; a missed card comes back", async ({ app }) => {
+    await nav(app, 'Home').click();
+    await app.getByRole('button', { name: 'Start', exact: true }).click();
     await expect(app.getByText('1 of 10')).toBeVisible();
+    await playSession(app, [false]);
+    await expect(app.getByText('2 of 11')).toBeVisible();              // the missed card will be shown again
   });
 
   test('empty selection shows guidance instead of a Start button', async ({ app }) => {
     await app.getByLabel('Cards', { exact: true }).selectOption('missed');
     await expect(app.getByText(/No cards match/)).toBeVisible();
-    await expect(app.getByRole('button', { name: /^Start \d+ cards?$/ })).toHaveCount(0);
+    await expect(startBtn(app)).toHaveCount(0);
   });
 });
 
 test.describe('words browser', () => {
   const section = (app: import('@playwright/test').Page, name: string) => app.getByRole('navigation', { name: 'Section' }).getByRole('button', { name, exact: true });
 
-  test('list, verbs table and cards layout', async ({ app }) => {
+  test('list and verbs table', async ({ app }) => {
     await nav(app, 'Words').click();
     await expect(app.getByText('English', { exact: true }).first()).toBeVisible();
     await section(app, 'Verbs').click();
     for (const h of ['Präteritum', 'Perfekt']) await expect(app.getByText(h, { exact: true }).first()).toBeVisible();
-    await app.getByRole('group', { name: 'Layout' }).getByRole('button', { name: 'Cards' }).click();
-    await expect(app.locator('.mini').first()).toBeVisible();
   });
 
   test('search finds German and English; no match shows a message', async ({ app }) => {
@@ -193,12 +192,12 @@ test.describe('word list navigation', () => {
 
   test('details open under a word: level and example sentences', async ({ app }) => {
     await nav(app, 'Words').click();
-    await app.getByRole('button', { name: /^Details for sein$/ }).click();
+    await app.getByRole('button', { name: /^Details for ich$/ }).click();
     const d = app.locator('.wdet');
     await expect(d).toBeVisible();
     await expect(d.getByText('Examples')).toBeVisible();
     await expect(d.getByRole('button', { name: /^Hear example/ }).first()).toBeVisible();
-    await app.getByRole('button', { name: /^Details for sein$/ }).click();
+    await app.getByRole('button', { name: /^Details for ich$/ }).click();
     await expect(d).toHaveCount(0);
   });
 
@@ -211,11 +210,11 @@ test.describe('word list navigation', () => {
 });
 
 test.describe('verb audio', () => {
-  const verbs = async (app: import('@playwright/test').Page, cards = true) => { await nav(app, 'Words').click(); await app.getByRole('button', { name: 'Verbs', exact: true }).click(); if (cards) await app.getByRole('button', { name: 'Cards', exact: true }).click(); };
+  const verbs = async (app: import('@playwright/test').Page) => { await nav(app, 'Words').click(); await app.getByRole('button', { name: 'Verbs', exact: true }).click(); };
 
   test('each form has its own play button @smoke', async ({ app }) => {
     await verbs(app);
-    const card = app.locator('.mini').first();
+    const card = app.locator('.gr').first();
     for (const f of ['Infinitiv', 'Präteritum', 'Perfekt']) await expect(card.getByRole('button', { name: new RegExp(`^Hear ${f}:`) })).toBeVisible();
   });
 
@@ -223,13 +222,13 @@ test.describe('verb audio', () => {
     test.skip(browserName === 'webkit', 'WebKit media requests are not observable');
     await verbs(app);
     const reqs: string[] = []; app.on('request', r => { if (/\/audio\/de\//.test(r.url())) reqs.push(r.url()); });
-    await Promise.all([app.waitForRequest(/\/audio\/de\//), app.locator('.mini').first().getByRole('button', { name: /^Hear Präteritum:/ }).click()]);
+    await Promise.all([app.waitForRequest(/\/audio\/de\//), app.locator('.gr').first().getByRole('button', { name: /^Hear Präteritum:/ }).click()]);
     await expect.poll(() => reqs.length).toBe(1);
   });
 
   test('DE plays infinitive, Präteritum and Perfekt with pauses between', async ({ app, browserName }) => {
     test.skip(browserName === 'webkit', 'WebKit media requests are not observable');
-    await verbs(app, false);
+    await verbs(app);
     const times: number[] = []; app.on('request', r => { if (/\/audio\/de\//.test(r.url())) times.push(Date.now()); });
     await app.getByRole('button', { name: /^Hear German, then English: / }).first().click();      // list row: all three forms, then English
     await expect.poll(() => times.length, { timeout: 15_000 }).toBe(3);
@@ -308,7 +307,7 @@ test.describe('progress tracker', () => {
 
 test.describe('audio', () => {
   test('rapid DE/EN taps never fall back to the system voice (no English accent on German)', async ({ app, spoken }) => {
-    await nav(app, 'Home').click();
+    await nav(app, 'Words').click();
     const de = app.getByRole('button', { name: /^Hear German/ }).first(), en = app.getByRole('button', { name: /^Hear English/ }).first();
     for (let i = 0; i < 4; i++) { await de.click(); await en.click(); }
     expect(await spoken()).toEqual([]);
@@ -316,7 +315,7 @@ test.describe('audio', () => {
 
   test('missing clips: never speaks with a voice of the wrong language, no errors', async ({ app, spoken, browserName }) => {
     test.skip(browserName === 'webkit', 'WebKit loads media outside the page network stack, so page.route cannot fail it');
-    await nav(app, 'Home').click();
+    await nav(app, 'Words').click();
     await app.route('**/audio/**', r => r.fulfill({ status: 404 }));
     await Promise.all([app.waitForResponse(r => r.url().includes('/audio/de/')), app.getByRole('button', { name: /^Hear German/ }).first().click()]);
     await Promise.all([app.waitForResponse(r => r.url().includes('/audio/en/')), app.getByRole('button', { name: /^Hear English/ }).first().click()]);
@@ -328,7 +327,7 @@ test.describe('audio', () => {
     await context.setOffline(true);
     await setCount(app, 2);
     await startBtn(app).click();
-    await playSession(app, [true, false]);
+    await playSession(app, [true, false, true]);
     await expect(app.getByText('You got 1 of 2.')).toBeVisible();
   });
 });

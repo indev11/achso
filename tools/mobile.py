@@ -1,6 +1,6 @@
-"""Finishes the generated Capacitor projects (android/, ios/ are created in CI and never committed): our icon and version.
+"""Finishes the generated Capacitor projects (android/, ios/ are created in CI and never committed): our icon, version, and the camera and microphone permissions.
 usage, after `npx cap add android|ios` and `npx tauri icon tools/art/icon-1024.png -o build-icons`:  python tools/mobile.py android|ios"""
-import json, re, shutil, sys
+import json, plistlib, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,6 +21,15 @@ def android():
     s, b = re.subn(r'versionName "[^"]*"', f'versionName "{VERSION}"', s)
     assert a == 1 and b == 1, "could not set the version in build.gradle"
     gradle.write_text(s, encoding="utf-8")
+    manifest = ROOT / "android" / "app" / "src" / "main" / "AndroidManifest.xml"    # camera: only to scan the sync code; microphone: only to say a word
+    s = manifest.read_text(encoding="utf-8")
+    if "android.permission.CAMERA" not in s:
+        s, c = re.subn(r"</manifest>", '    <uses-permission android:name="android.permission.CAMERA" />\n'
+                       '    <uses-permission android:name="android.permission.RECORD_AUDIO" />\n'
+                       '    <uses-feature android:name="android.hardware.camera" android:required="false" />\n'
+                       '    <uses-feature android:name="android.hardware.microphone" android:required="false" />\n</manifest>', s)
+        assert c == 1, "could not add the camera and microphone permissions"
+        manifest.write_text(s, encoding="utf-8")
 
 
 def ios():
@@ -34,6 +43,11 @@ def ios():
     s, b = re.subn(r"CURRENT_PROJECT_VERSION = [^;]+;", f"CURRENT_PROJECT_VERSION = {BUILD};", s)
     assert a and b, "could not set the version in the Xcode project"
     project.write_text(s, encoding="utf-8")
+    plist = ROOT / "ios" / "App" / "App" / "Info.plist"
+    info = plistlib.loads(plist.read_bytes())
+    info["NSCameraUsageDescription"] = "Achso uses the camera only to scan the sync code shown by your other device."
+    info["NSMicrophoneUsageDescription"] = "Achso uses the microphone only when you tap Say it, to play your voice back to you. Nothing is saved or sent."
+    plist.write_bytes(plistlib.dumps(info))
 
 
 {"android": android, "ios": ios}[sys.argv[1]]()

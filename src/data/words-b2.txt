@@ -1,21 +1,9 @@
-berücksichtigen|to take into account
-beeinflussen|to influence
 beabsichtigen|to intend
-bewältigen|to cope with
 darstellen|to represent, to depict
-durchführen|to carry out
-einschätzen|to assess
 erwerben|to acquire
-erwägen|to consider
 feststellen|to determine, to notice
-gewährleisten|to guarantee
 hervorheben|to emphasize
-nachweisen|to prove, to demonstrate
-umsetzen|to implement
-verfügen über|to have at one's disposal
-vorhaben|to plan, to intend
 widerspiegeln|to reflect
-zurückführen auf|to trace back to
 die Auswirkung, -en|effect, impact
 die Herausforderung, -en|challenge
 die Einstellung, -en|attitude, hiring
@@ -28,7 +16,7 @@ der Bestandteil, -e|component
 der Einfluss, ¨e|influence
 der Grundsatz, ¨e|principle
 der Hintergrund, ¨e|background
-der Umfang|extent, scope
+der Umfang, ¨e|extent, scope
 der Zusammenhang, ¨e|context, connection
 der Widerspruch, ¨e|contradiction
 der Wandel|change, transformation
@@ -47,15 +35,15 @@ der Datenschutz|data protection
 die Diskriminierung|discrimination
 die Einschränkung, -en|restriction
 die Erkenntnis, -se|insight, realisation
-die Existenz|existence
+die Existenz, -en|existence
 die Gleichheit|equality
 die Grundlage, -n|basis, foundation
 die Initiative, -n|initiative
 die Kompetenz, -en|competence
 die Konsequenz, -en|consequence
-die Kritik|criticism
+die Kritik, -en|criticism
 die Lebensqualität|quality of life
-die Nachfrage|demand
+die Nachfrage, -n|demand
 die Priorität, -en|priority
 die Rücksicht|consideration
 die Spannung, -en|tension
@@ -152,7 +140,7 @@ der Wettbewerb, -e|competition
 die Investition, -en|investment
 die Finanzierung, -en|financing
 der Haushalt, -e|budget, household
-die Schulden|debts
+die Schulden, ~|debts
 der Kredit, -e|loan
 die Inflation|inflation
 das Wachstum|growth
@@ -169,13 +157,13 @@ die Quelle, -n|source
 der Kommentar, -e|comment, commentary
 das Publikum|audience
 der Leser, -|reader
-die Zuschauer|viewers
+die Zuschauer, ~|viewers
 das Netzwerk, -e|network
-die Abfälle|waste
+die Abfälle, ~|waste
 der Naturschutz|nature conservation
 der Boden, ¨|soil, ground
 die Katastrophe, -n|disaster
-das Hochwasser|flood
+das Hochwasser, -|flood
 die Dürre, -n|drought
 die Erderwärmung|global warming
 der Treibhauseffekt|greenhouse effect
@@ -198,7 +186,7 @@ das Experiment, -e|experiment
 die Theorie, -n|theory
 die These, -n|thesis
 der Beweis, -e|proof, evidence
-die Daten|data
+die Daten, ~|data
 die Methode, -n|method
 die Analyse, -n|analysis
 die Studie, -n|study
@@ -255,16 +243,16 @@ die Hälfte, -n|half
 der Rahmen, -|frame, framework
 die Erwartung, -en|expectation
 der Respekt|respect
-das Verständnis|understanding
+das Verständnis, -se|understanding
 die Toleranz|tolerance
 die Zuneigung|affection
-der Streit|quarrel
+der Streit, -e|quarrel
 das Missverständnis, -se|misunderstanding
 die Beschwerde, -n|complaint
 die Vereinbarung, -en|agreement, arrangement
 die Absprache, -n|arrangement, agreement
 die Anmeldung, -en|registration
-die Teilnahme|participation
+die Teilnahme, -n|participation
 der Veranstalter, -|organiser
 die Identität, -en|identity
 die Herkunft|origin
@@ -334,7 +322,7 @@ das Stellenangebot, -e|job offer
 die Karriere, -n|career
 der Aufstieg, -e|rise, promotion
 die Berufserfahrung, -en|work experience
-die Arbeitsbedingungen|working conditions
+die Arbeitsbedingungen, ~|working conditions
 die Probezeit, -en|probation period
 die Teilzeit|part-time
 die Vollzeit|full-time
@@ -352,8 +340,8 @@ die Reklamation, -en|complaint (about goods)
 der Verkauf, ¨e|sale
 der Einkauf, ¨e|purchase
 die Steuererklärung, -en|tax return
-die Einnahmen|income, revenue
-die Ausgaben|expenses
+die Einnahmen, ~|income, revenue
+die Ausgaben, ~|expenses
 das Einkommen, -|income
 die Sparmaßnahme, -n|saving measure
 der Zins, -en|interest
@@ -365,12 +353,12 @@ der Export, -e|export
 der Import, -e|import
 der Stau, -s|traffic jam
 der Nahverkehr|local transport
-die Verkehrsmittel|means of transport
+die Verkehrsmittel, ~|means of transport
 die Infrastruktur, -en|infrastructure
 die Landschaft, -en|landscape
 der Lebensraum, ¨e|habitat
 die Tierart, -en|animal species
-das Klima|climate
+das Klima, -s|climate
 der Sturm, ¨e|storm
 die Überschwemmung, -en|flood
 das Erdbeben, -|earthquake
@@ -399,20 +387,20 @@ die Unterstützung, -en|support
 die Beratung, -en|advice, consultation
 die Betreuung|care, supervision
 die Erziehung|upbringing, education
-die Kindheit|childhood
+die Kindheit, -en|childhood
 die Jugend|youth
-das Alter|age, old age
+das Alter, -|age, old age
 die Generation, -en|generation
 die Familienplanung|family planning
 die Scheidung, -en|divorce
 die Partnerschaft, -en|partnership
 die Lebensweise, -n|way of life
-die Lebensbedingungen|living conditions
+die Lebensbedingungen, ~|living conditions
 der Lebensstandard|standard of living
 die Lebenserwartung|life expectancy
 die Wohnsituation, -en|housing situation
 der Mieter, -|tenant
-die Nebenkosten|additional costs
+die Nebenkosten, ~|additional costs
 die Kaution, -en|deposit
 die Eigentumswohnung, -en|owner-occupied flat
 das Eigentum|property
@@ -429,7 +417,7 @@ die Stornierung, -en|cancellation
 die Erstattung, -en|reimbursement
 das Kunstwerk, -e|work of art
 der Künstler, -|artist
-die Literatur|literature
+die Literatur, -en|literature
 der Roman, -e|novel
 der Autor, -en|author
 die Handlung, -en|plot, action

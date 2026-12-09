@@ -1,6 +1,6 @@
 {
   "name": "learnrealquick",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -47,6 +47,8 @@
     "@tauri-apps/plugin-sql": "^2.6.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
     "fflate": "^0.8.3",
-    "pdfjs-dist": "^6.5.438"
+    "jsqr": "^1.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "qrcode-generator": "^2.0.4"
   }
 }

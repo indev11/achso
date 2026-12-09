@@ -1,9 +1,3 @@
-sein|to be
-haben|to have
-werden|to become
-können|to be able to, can
-müssen|to have to, must
-wollen|to want
 ich|I
 du|you (informal)
 er|he
@@ -24,6 +18,34 @@ kein|no, not a
 ja|yes
 nein|no
 auch|also, too
+der Mann, ¨er|man
+die Frau, -en|woman, wife
+das Kind, -er|child
+der Junge, -n|boy
+das Mädchen, -|girl
+der Mensch, -en|person, human
+die Leute, ~|people
+der Freund, -e|friend (male), boyfriend
+die Freundin, -nen|friend (female), girlfriend
+die Familie, -n|family
+der Vater, ¨|father
+die Mutter, ¨|mother
+der Bruder, ¨|brother
+die Schwester, -n|sister
+der Sohn, ¨e|son
+die Tochter, ¨|daughter
+die Eltern, ~|parents
+der Name, -n|name
+wann|when
+wo|where
+woher|where from
+wohin|where to
+was|what
+wer|who
+wie|how
+warum|why
+wie viel|how much
+welcher|which
 noch|still, yet
 schon|already
 nur|only
@@ -40,16 +62,6 @@ jetzt|now
 heute|today
 morgen|tomorrow
 gestern|yesterday
-wann|when
-wo|where
-woher|where from
-wohin|where to
-was|what
-wer|who
-wie|how
-warum|why
-wie viel|how much
-welcher|which
 in|in
 an|at, on
 auf|on, onto
@@ -73,7 +85,6 @@ bis|until
 seit|since
 mein|my
 dein|your
-sein|his, its
 unser|our
 euer|your (plural)
 ihr|her, their
@@ -104,77 +115,14 @@ etwas|something
 nichts|nothing
 jemand|someone
 man|one, you (general)
-gehen|to go, to walk
-kommen|to come
-machen|to make, to do
-sagen|to say
-sehen|to see
-geben|to give
-nehmen|to take
-finden|to find
-wissen|to know (a fact)
-kennen|to know (a person)
-denken|to think
-glauben|to believe
-sprechen|to speak
-heißen|to be called
-leben|to live
-wohnen|to live, to reside
-arbeiten|to work
-lernen|to learn
-spielen|to play
-essen|to eat
-trinken|to drink
-schlafen|to sleep
-fahren|to drive, to go (by vehicle)
-laufen|to run, to walk
-kaufen|to buy
-brauchen|to need
-mögen|to like
 lieben|to love
-fragen|to ask
-antworten|to answer
-verstehen|to understand
-lesen|to read
-schreiben|to write
-hören|to hear, to listen
-sitzen|to sit
-stehen|to stand
-liegen|to lie (be located)
-bleiben|to stay
-warten|to wait
-bringen|to bring
-suchen|to search
-öffnen|to open
-schließen|to close
-helfen|to help
-zeigen|to show
-tun|to do
-der Mann, ¨er|man
-die Frau, -en|woman, wife
-das Kind, -er|child
-der Junge, -n|boy
-das Mädchen, -|girl
-der Mensch, -en|person, human
-die Leute|people
-der Freund, -e|friend (male), boyfriend
-die Freundin, -nen|friend (female), girlfriend
-die Familie, -n|family
-der Vater, ¨|father
-die Mutter, ¨|mother
-der Bruder, ¨|brother
-die Schwester, -n|sister
-der Sohn, ¨e|son
-die Tochter, ¨|daughter
-die Eltern|parents
-der Name, -n|name
 das Jahr, -e|year
 der Monat, -e|month
 die Woche, -n|week
 der Tag, -e|day
 die Stunde, -n|hour
 die Minute, -n|minute
-die Zeit|time
+die Zeit, -en|time
 der Morgen, -|morning
 der Mittag, -e|noon
 der Abend, -e|evening
@@ -220,13 +168,13 @@ das Fahrrad, ¨er|bicycle
 das Flugzeug, -e|airplane
 das Taxi, -s|taxi
 das Essen, -|food, meal
-das Frühstück|breakfast
+das Frühstück, -e|breakfast
 das Mittagessen, -|lunch
 das Abendessen, -|dinner
 das Brot, -e|bread
 das Brötchen, -|bread roll
 die Butter|butter
-der Käse|cheese
+der Käse, -|cheese
 die Wurst, ¨e|sausage
 das Fleisch|meat
 der Fisch, -e|fish
@@ -237,17 +185,17 @@ die Banane, -n|banana
 das Gemüse|vegetables
 die Kartoffel, -n|potato
 der Reis|rice
-die Nudeln|noodles
+die Nudeln, ~|noodles
 die Suppe, -n|soup
 der Salat, -e|salad
 der Kuchen, -|cake
-die Schokolade|chocolate
+die Schokolade, -n|chocolate
 der Zucker|sugar
 das Salz|salt
 das Wasser|water
 die Milch|milk
-der Kaffee|coffee
-der Tee|tea
+der Kaffee, -s|coffee
+der Tee, -s|tea
 der Saft, ¨e|juice
 das Bier, -e|beer
 der Wein, -e|wine
@@ -285,10 +233,10 @@ das Wort, ¨er|word
 die Frage, -n|question
 die Antwort, -en|answer
 das Problem, -e|problem
-die Hilfe|help
+die Hilfe, -n|help
 das Wetter|weather
-die Sonne|sun
-der Regen|rain
+die Sonne, -n|sun
+der Regen, -|rain
 der Schnee|snow
 der Wind, -e|wind
 warm|warm

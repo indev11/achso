@@ -39,3 +39,16 @@ parse(file('slang'), 'c', 'All');
 load('sentences', 's');
 
 export const BY: Record<string, Card> = Object.fromEntries(CARDS.map(c => [c.id, c]));
+
+// A word that is also a verb used to be listed twice, as a word card and as a verb card. The word card is gone; old progress moves to the verb card.
+export const ALIAS: Record<string, string> = {};
+for (const c of CARDS) if (c.deck === 'v') ALIAS['w' + hash(c.say)] = c.id;
+
+// Words with the same English meaning: typing any of them is right.
+const SAME = new Map<string, string[]>();
+for (const c of CARDS) if (c.deck === 'w' || c.deck === 'v') { const k = c.deck + c.en.toLowerCase(); SAME.set(k, [...(SAME.get(k) ?? []), c.say]); }
+export const synonymsOf = (c: Card) => (SAME.get(c.deck + c.en.toLowerCase()) ?? []).filter(s => s !== c.say);
+
+/** What to show about a noun's plural: its ending, "No plural", or "Always plural" (marked ~ in the data). */
+export const pluralOf = (c: Card): { head: string; end: string } | null =>
+  c.pl === '~' ? { head: 'Always plural', end: '' } : c.pl ? { head: 'Plural', end: c.pl } : c.deck === 'w' && /^(der|die|das) /.test(c.say) ? { head: 'No plural', end: '' } : null;

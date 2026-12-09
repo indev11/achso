@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { CARDS } from '../lib/data';
   import { ui } from '../lib/store.svelte';
-  import { upd, applyUpdate } from '../lib/update.svelte';
+  import { upd, applyUpdate, checkUpdate, VERSION } from '../lib/update.svelte';
   import { isDesktop } from '../lib/kv';
 
   // The bar across the top of the content. In the desktop app the window has no system title bar, so this bar is the title bar:
@@ -36,7 +36,10 @@
   </form>
   <div class="tright" data-tauri-drag-region>
     {#if isDesktop}
-      <button class="upill" class:ready={upd.ready} onclick={() => upd.ready ? applyUpdate() : (ui.tab = 'settings')} aria-label={upd.ready ? 'Update ready, install' : 'Up to date'}>{upd.ready ? 'Update ready' : 'Up to date'}</button>
+      <button class="upill" class:ready={upd.ready} title="Version {VERSION}. Click to check for updates." disabled={upd.checking || upd.installing}
+        onclick={() => upd.ready ? applyUpdate() : checkUpdate()}>
+        {upd.installing ? 'Installing…' : upd.ready ? 'Restart to update' : upd.downloading ? `Downloading ${upd.progress}%` : upd.checking ? 'Checking…' : upd.msg.startsWith('Could not') ? 'Check failed, retry' : 'Up to date'}
+      </button>
       <div class="wc">
         <button aria-label="Minimise" onclick={() => win?.minimize()}><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8"/></svg></button>
         <button aria-label={maximized ? 'Restore' : 'Maximise'} onclick={() => win?.toggleMaximize()}>

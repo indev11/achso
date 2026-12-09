@@ -10,7 +10,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Achso: learn German from A1 to C1</title>
-<script>document.documentElement.dataset.theme=localStorage.getItem("deutsch.theme")||"dark"</script>
+<script>document.documentElement.dataset.theme=["light","system"].includes(localStorage.getItem("deutsch.theme"))?localStorage.getItem("deutsch.theme"):"dark"</script>
 </head>
 <body>
 <div id="app"></div>

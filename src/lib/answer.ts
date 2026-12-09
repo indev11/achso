@@ -15,10 +15,17 @@ const dist = (a: string, b: string) => {
   return d[a.length][b.length];
 };
 export type Verdict = 'right' | 'close' | 'wrong';
+/** The article a German noun needs when you wrote it with the wrong one, or none. Gender is the hard part, so that is never "right". */
+export function articleSlip(typed: string, side: string): string | null {
+  const want = strip(side).match(/^(der|die|das)\s/)?.[1];
+  return want && !strip(typed).replace(/^(the|a|an)\s+/, '').startsWith(want + ' ') ? want : null;
+}
 export function check(typed: string, side: string): Verdict {
   const t = forms(typed).filter(Boolean); if (!t.length || !t[0]) return 'wrong';
-  const want = [side, ...alternatives(side)].flatMap(forms).filter(Boolean);
-  if (t.some(x => want.includes(x))) return 'right';
+  const alts = [side, ...alternatives(side)];
+  const hit = alts.find(a => forms(a).some(x => x && t.includes(x)));
+  if (hit) return articleSlip(typed, hit) ? 'close' : 'right';
+  const want = alts.flatMap(forms).filter(Boolean);
   return t.some(x => x.length >= 5 && want.some(w => dist(x, w) <= 1)) ? 'close' : 'wrong';
 }
 

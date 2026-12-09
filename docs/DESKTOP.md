@@ -1,15 +1,14 @@
 # Achso desktop app (Windows tested; Linux and macOS built but not tested yet)
 
-The desktop app is the same web app in a native window (Tauri 2). Rust is a thin shell (window, SQLite database, signed self-updates, restart) plus the Windows-only live features in `src-tauri/src/live/`: sound capture, speech recognition, screen reading, model download and global keys.
+The desktop app is the same web app in a native window (Tauri 2). Rust is a thin shell: window, SQLite database, signed self-updates and restart. Everything you see is the web app.
 Your progress lives in a SQLite file (`%APPDATA%\com.learnrealquick.app\lrq.db`). The browser/PWA version keeps using localStorage; `src/lib/kv.ts` hides the difference.
 
 ## One-time setup (Windows)
 1. **Rust:** install from <https://rustup.rs> (or `winget install Rustlang.Rustup`).
 2. **C++ build tools:** Visual Studio Installer → *Desktop development with C++* (MSVC + Windows 11 SDK). WebView2 is already part of Windows 11.
 3. `npm install`
-4. **Speech runtime** (live captions): `python tools/fetch_voice.py` downloads it into `src-tauri/vendor/` and checks its SHA-256. Without it the Windows build fails.
 
-Rust tests: `cargo test` in `src-tauri/`; add `-- --ignored` to also open the real sound device.
+Rust check: `cargo check` in `src-tauri/`.
 
 ## Everyday commands
 | | |
@@ -20,7 +19,7 @@ Rust tests: `cargo test` in `src-tauri/`; add `-- --ignored` to also open the re
 
 ## How updates work
 1. At launch (after 5 s) and every 4 hours the app asks `…/releases/latest/download/latest.json` for a newer version.
-2. If there is one, it downloads it in the background and shows **"Version X is ready. Update now"**.
+2. If there is one, it downloads it in the background, with a progress bar in Settings → About, and shows **"Version X is ready. Update now"**. *Check for updates* there does the same on demand.
 3. *Update now* runs the installer silently (per-user install, so no admin prompt) and restarts the app.
 Every update file is signed. The app only installs files signed with your private key; its public half is in `src-tauri/tauri.conf.json`.
 
@@ -43,6 +42,5 @@ The release workflow already builds a Linux `.deb` and `.AppImage` (Ubuntu 22.04
 Without an Apple Developer ID ($99/year) and notarization, macOS shows a warning on first open. Test on a real Mac before promising anything.
 
 ## Not done yet / known gaps
-- No Content-Security-Policy is set in `tauri.conf.json`.
 - Books you import still live in the web view's IndexedDB, not in SQLite. Profile pictures are small and are stored in SQLite.
 - The desktop build has not been compiled in CI yet.

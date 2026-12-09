@@ -1,11 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { check, alternatives } from '../../src/lib/answer';
+import { check, alternatives, articleSlip } from '../../src/lib/answer';
 
 describe('typed answers', () => {
-  it('ignores case, punctuation, articles and "to"', () => {
+  it('ignores case, punctuation and "to"', () => {
     expect(check('  DER tag! ', 'der Tag')).toBe('right');
-    expect(check('Tag', 'der Tag')).toBe('right');
     expect(check('be', 'to be')).toBe('right');
+    expect(check('the day', 'day')).toBe('right');
+  });
+  it('a noun with the wrong or missing article is only close: gender is the hard part', () => {
+    expect(check('Tag', 'der Tag')).toBe('close');
+    expect(check('die Tag', 'der Tag')).toBe('close');
+    expect(articleSlip('die Tag', 'der Tag')).toBe('der');
+    expect(articleSlip('der Tag', 'der Tag')).toBeNull();
+    expect(articleSlip('gehen', 'gehen')).toBeNull();
   });
   it('accepts any of several meanings', () => {
     expect(alternatives('to be able to, can')).toEqual(['to be able to', 'can']);

@@ -3,6 +3,13 @@
   import { randomName } from '../lib/names';
   import { setLevel, levelValue } from '../lib/study';
   import { langOf } from '../lib/langs';
+  import { sync, joinSync, canScan } from '../lib/sync.svelte';
+  import { setToured } from '../lib/store.svelte';
+  import Scan from './Scan.svelte';
+
+  let scanning = $state(false);
+  // joining brings the name, level and progress from the other device, so there is nothing left to ask
+  async function join(key: string) { scanning = false; if (await joinSync(key)) { setToured(true); setOnboarded(true); } }
 
   const L = $derived(langOf(S.set.lang));
   const LEVELS: [string, string, string][] = [
@@ -19,7 +26,7 @@
   const focus = (n: HTMLElement) => n.focus();
 </script>
 
-<svelte:window onkeydown={e => { if (e.key === 'Escape') done(); }} />
+<svelte:window onkeydown={e => { if (e.key === 'Escape' && !scanning) done(); }} />
 
 <div class="scrim">
   <div class="welcome glassy" role="dialog" aria-modal="true" aria-labelledby="wt">
@@ -34,6 +41,10 @@
       <label class="fld">What should we call you?
         <span class="namerow"><input class="txt" bind:value={name} placeholder="Your name" maxlength="24" autocomplete="off"><button class="btn sm" type="button" onclick={() => name = randomName()} aria-label="Suggest another name">Shuffle</button></span>
       </label>
+      {#if canScan}
+        <button class="link scanlink" onclick={() => scanning = true} disabled={sync.busy}>{sync.busy ? 'Connecting…' : 'Already use Achso? Scan its QR code'}</button>
+        {#if sync.err}<p class="foot" role="alert">{sync.err}</p>{/if}
+      {/if}
     {:else if step === 1}
       <h1 id="wt" use:focus tabindex="-1">Where are you starting?</h1>
       <p class="sub">You can change it any time.</p>
@@ -55,3 +66,5 @@
     </div>
   </div>
 </div>
+
+{#if scanning}<Scan onclose={() => scanning = false} onkey={join} />{/if}

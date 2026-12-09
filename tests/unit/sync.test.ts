@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, it, expect } from 'vitest';
 import { mergePayload, emptyPayload, sameData, type Payload } from '../../src/lib/syncmerge';
-import { newKey, validKey, cleanKey, prettyKey, deriveKeys, seal, open } from '../../src/lib/synccrypto';
+import { newKey, validKey, cleanKey, prettyKey, deriveKeys, seal, open, pairText, keyFromPair } from '../../src/lib/synccrypto';
 import worker, { type Env } from '../../server/src/index';
 
 const P = (x: Partial<Payload>): Payload => ({ ...emptyPayload(), ...x });
@@ -126,5 +126,13 @@ describe('the server', () => {
     limits.set('old:1', 3);
     await call({ DB: db }, '/v1/feedback', { method: 'POST', body: JSON.stringify({ kind: 'idea', message: 'a new idea here' }) });
     expect(limits.has('old:1')).toBe(false);
+  });
+});
+
+describe('pairing code', () => {
+  it('carries the key, and nothing else is taken for one', () => {
+    const k = newKey();
+    expect(keyFromPair(pairText(k))).toBe(k);
+    for (const bad of ['', k, 'https://example.com/#' + k, 'achso:pair:ABC', 'achso:pair:' + k + 'AAAA', 'otpauth://totp/x?secret=' + k]) expect(keyFromPair(bad)).toBeNull();
   });
 });

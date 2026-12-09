@@ -32,7 +32,7 @@ test.describe('pause, resume, undo and stars', () => {
     await expect(app.getByRole('button', { name: 'Undo last answer' })).toBeDisabled();
     const first = await app.locator('.face.front').innerText();
     await playSession(app, [false]);
-    await expect(app.getByText('2 of 3')).toBeVisible();
+    await expect(app.getByText('2 of 4')).toBeVisible();                // the missed card was put back in the queue
     await app.getByRole('button', { name: 'Undo last answer' }).click();
     await expect(app.getByText('1 of 3')).toBeVisible();
     expect(await app.locator('.face.front').innerText()).toBe(first);
@@ -41,20 +41,20 @@ test.describe('pause, resume, undo and stars', () => {
   });
 
   test('star a card while studying, then practise only starred cards', async ({ app }) => {
-    await expect(app.getByRole('button', { name: /^Starred/ })).toBeDisabled();
     await setCount(app, 2);
     await startBtn(app).click();
     await app.getByRole('button', { name: /^Flip card/ }).click();
     await app.getByRole('button', { name: /Star this card/ }).click();
     await expect(app.getByRole('button', { name: 'Remove star' })).toBeVisible();
     await app.getByRole('button', { name: 'Menu' }).click();
-    await nav(app, 'Home').click();
-    await app.getByRole('button', { name: 'Discard' }).click();
-    await app.getByRole('button', { name: /^Starred/ }).click();
+    await nav(app, 'Revise').click();
+    await app.getByLabel('Cards', { exact: true }).selectOption('starred');
+    await startBtn(app).click();
     await expect(app.getByText('1 of 1')).toBeVisible();
   });
 
-  test('the brand takes you home', async ({ app }) => {
+  test('the brand takes you home', async ({ app, isMobile }) => {
+    test.skip(isMobile, 'phones have no brand bar: the Today tab goes home');
     await nav(app, 'Progress').click();
     await app.getByRole('button', { name: 'Achso, home' }).click();
     await expect(app.getByRole('heading', { level: 1 })).toContainText('Guten');
@@ -153,7 +153,7 @@ test.describe('type mode', () => {
     await app.keyboard.press('Enter');                                    // Enter in the box = Check
     await expect(app.getByRole('status').filter({ hasText: 'Not quite' })).toBeVisible();
     await app.keyboard.press('Enter');                                    // continues as Missed
-    await expect(app.getByText('3 of 3')).toBeVisible();
+    await expect(app.getByText('3 of 4')).toBeVisible();
     await app.getByRole('button', { name: 'Reveal answer' }).click();     // giving up shows the card, you decide
     await expect(app.getByRole('button', { name: /Got it/ })).toBeVisible();
     const cards = await app.evaluate(() => Object.values(JSON.parse(localStorage.getItem('deutsch.u.u1')!).cards) as { last: number }[]);
@@ -176,19 +176,18 @@ test.describe('profile', () => {
     await expect(app.locator('.profile .avatar img')).toHaveCount(0);       // no picture: the initial is shown
   });
 
-  test('five pictures up front, the rest under More', async ({ app }) => {
+  test('six pictures; one saved by an older version still shows', async ({ app }) => {
     await nav(app, 'Settings').click();
-    const has = await app.evaluate(async () => (await fetch('pfps/p1.jpg')).ok && (await fetch('pfps/p1.jpg')).headers.get('content-type')?.startsWith('image'));
-    test.skip(!has, 'picture files missing: run tools/make_pfps.py');
-    await app.getByRole('radio', { name: 'Picture 3', exact: true }).click();
+    const group = app.getByRole('radiogroup', { name: 'Profile picture' });
+    await expect(group.getByRole('radio')).toHaveCount(6);
+    await group.getByRole('radio', { name: 'Picture 3', exact: true }).click();
     expect((await profile(app)).avatar).toBe('preset:p3');
-    await app.getByRole('button', { name: 'More pictures' }).click();
-    const dlg = app.getByRole('dialog', { name: 'All pictures' });
-    await expect(dlg.getByRole('radio')).toHaveCount(22);
-    await dlg.getByRole('radio', { name: 'Picture 17 of 22' }).click();
-    await expect(dlg).toBeHidden();
-    expect((await profile(app)).avatar).toBe('preset:p17');
-    await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p17\.jpg/);
+    await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p3\.svg/);
+    expect(await app.evaluate(() => fetch('pfps/p6.svg').then(r => r.headers.get('content-type')))).toContain('image/svg');
+    await app.evaluate(() => localStorage.setItem('deutsch.profiles', JSON.stringify({ list: [{ id: 'u1', name: 'Asha', avatar: 'preset:p17' }], current: 'u1' })));
+    await app.reload();
+    await nav(app, 'Settings').click();
+    await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p5\.svg/);
   });
 
   test('upload your own image, then go back to the initial', async ({ app }) => {
@@ -324,6 +323,36 @@ test.describe('sync and feedback', () => {
     await ctx.close();
   });
 
+  test('a new phone joins by scanning the code on the computer', async ({ app, browser, browserName }) => {
+    test.skip(browserName !== 'chromium', 'the stand-in camera needs canvas.captureStream');
+    const srv = server();
+    await app.route('http://sync.test/**', srv.handler);
+    await app.evaluate(p => localStorage.setItem('deutsch.u.u1', JSON.stringify(p)), card(4)); await app.reload();
+    await nav(app, 'Sync').click();
+    await app.getByRole('button', { name: 'Turn on sync' }).click();
+    await expect(app.getByText('Synced.')).toBeVisible();
+    await app.getByRole('button', { name: 'Show QR code' }).click();
+    const png = (await app.getByRole('img', { name: 'Pairing code for your phone' }).screenshot()).toString('base64');
+
+    const ctx = await browser.newContext();
+    const b = await ctx.newPage();
+    await b.addInitScript(data => {                                          // a camera that sees the other screen
+      navigator.mediaDevices.getUserMedia = async () => {
+        const img = new Image(); img.src = 'data:image/png;base64,' + data; await img.decode();
+        const c = document.createElement('canvas'); c.width = c.height = 600;
+        const draw = () => { const g = c.getContext('2d')!; g.fillStyle = '#fff'; g.fillRect(0, 0, 600, 600); g.drawImage(img, 50, 50, 500, 500); };
+        draw(); setInterval(draw, 100);
+        return c.captureStream(10);
+      };
+    }, png);
+    await b.route('http://sync.test/**', srv.handler);
+    await b.goto('/');
+    await b.getByRole('button', { name: /Scan its QR code/ }).click({ timeout: 20_000 });
+    await expect(b.getByRole('dialog', { name: /Learn German/ })).toBeHidden({ timeout: 20_000 });
+    await expect.poll(() => b.evaluate(() => JSON.parse(localStorage.getItem('deutsch.u.u1') ?? '{}').cards?.w1)).toEqual({ ok: 4, no: 0, last: 1 });
+    await ctx.close();
+  });
+
   test('name, picture and study settings travel with the key, and a later change goes back', async ({ app, browser }) => {
     const srv = server();
     await app.route('http://sync.test/**', srv.handler);
@@ -417,5 +446,28 @@ test.describe('folded sidebar', () => {
     await expect(item).toBeVisible();
     const box = await item.boundingBox(); const vw = app.viewportSize()!.width;
     expect(box!.x).toBeGreaterThan(70); expect(box!.x + box!.width).toBeLessThan(vw);      // not hidden behind the sidebar or off the screen
+  });
+});
+
+test.describe('1.6: reading, themes and saying a word', () => {
+  test('"Sentences for you" opens a page of sentences with translations', async ({ app }) => {
+    await go(app, 'Read');
+    await app.getByRole('button', { name: 'Read them' }).click();
+    await expect(app.getByRole('button', { name: 'Translate this sentence' }).first()).toBeVisible();
+  });
+
+  test('an old OLED or Grey theme choice opens as Dark', async ({ app }) => {
+    await app.evaluate(() => localStorage.setItem('deutsch.theme', 'oled'));
+    await app.reload();
+    await expect(app.locator('html')).toHaveAttribute('data-theme', 'dark');
+  });
+
+  test('Say it tells you when no microphone can be opened', async ({ app, browserName }) => {
+    test.skip(browserName !== 'chromium', 'only Chromium has a predictable answer without a microphone');
+    await setCount(app, 2);
+    await startBtn(app).click();
+    await app.getByRole('button', { name: /^Flip card/ }).click();
+    await app.getByRole('button', { name: 'Say it' }).click();
+    await expect(app.getByRole('alert').filter({ hasText: /microphone/i })).toBeVisible();
   });
 });

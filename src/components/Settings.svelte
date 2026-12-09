@@ -1,5 +1,4 @@
 <script lang="ts">
-  import { bridge } from '../lib/bridge';
   import { CARDS } from '../lib/data';
   import { S, prefs, profiles, currentProfile, importBackup, resetProgress, addProfile, renameProfile, deleteProfile, switchProfile, protectStorage } from '../lib/store.svelte';
   import { sayBoth } from '../lib/audio';
@@ -7,8 +6,11 @@
   import { langOf } from '../lib/langs';
   import Seg from './Seg.svelte';
   import Avatar from './Avatar.svelte';
-  import { saveCustom, avatarSrc, PRESETS, FEATURED } from '../lib/avatar.svelte';
-  import { sync, syncOn, available, startSync, joinSync, syncNow, stopSync, deleteCloud } from '../lib/sync.svelte';
+  import { saveCustom, avatarSrc, presetSrc, PRESETS } from '../lib/avatar.svelte';
+  import { sync, syncOn, available, startSync, joinSync, syncNow, stopSync, deleteCloud, canScan } from '../lib/sync.svelte';
+  import { pairText } from '../lib/synccrypto';
+  import PairQr from './PairQr.svelte';
+  import Scan from './Scan.svelte';
   import { SYNC_URL, ISSUES_URL } from '../lib/config';
   import { isDesktop } from '../lib/kv';
   import { isNative, nativeName } from '../lib/native';
@@ -23,7 +25,8 @@
   const SECTIONS: [string, string][] = [['profile', 'Profile'], ['appearance', 'Appearance'], ['learning', 'Learning'], ['data', 'Your data'], ['sync', 'Sync'], ['feedback', 'Feedback'], ['about', 'About']];
   let section = $state('profile');
   // sync
-  let joinKey = $state(''), showKey = $state(false), copied = $state(false);
+  let joinKey = $state(''), showKey = $state(false), copied = $state(false), showQr = $state(false), scanning = $state(false);
+  $effect(() => { if (section !== 'sync') showQr = false; });     // the code is a secret: gone once you look elsewhere
   const ago = (t: number) => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : new Date(t).toLocaleDateString('en', { month: 'short', day: 'numeric' }); };
   async function copyKey() { try { await navigator.clipboard.writeText(sync.key); copied = true; setTimeout(() => copied = false, 2000); } catch { showKey = true; } }
   // feedback
@@ -45,10 +48,8 @@
     } catch { fbMsg = 'Could not reach the server. Check your connection and try again.'; }
     fbBusy = false;
   }
-  let picMsg = $state(''), moreEl: HTMLDialogElement;
-  const setPreset = (p: string) => { me.avatar = `preset:${p}`; picMsg = ''; moreEl?.close(); };
-  const src = (p: string) => `${import.meta.env.BASE_URL}pfps/${p}.jpg`;
-  const hide = (e: Event) => { (e.currentTarget as HTMLElement).closest('button')?.setAttribute('hidden', ''); };
+  let picMsg = $state('');
+  const setPreset = (p: string) => { me.avatar = `preset:${p}`; picMsg = ''; };
   async function onPic(e: Event) {
     const inp = e.currentTarget as HTMLInputElement, f = inp.files?.[0]; if (!f) return;
     picMsg = (await saveCustom(me, f)) ?? 'Picture updated.'; inp.value = '';
@@ -92,9 +93,8 @@
       </label>
       <div class="pick"><span>Picture</span>
         <div class="pfps" role="radiogroup" aria-label="Profile picture">
-          {#each FEATURED as p}<button class="pfp" role="radio" aria-checked={me.avatar === `preset:${p}`} aria-label="Picture {p.slice(1)}" onclick={() => setPreset(p)}><img src={src(p)} alt="" draggable="false" onerror={hide}></button>{/each}
+          {#each PRESETS as p, i}<button class="pfp" role="radio" aria-checked={!!me.avatar?.startsWith('preset:') && presetSrc(me.avatar.slice(7)) === presetSrc(p)} aria-label="Picture {i + 1}" onclick={() => setPreset(p)}><img src={presetSrc(p)} alt="" draggable="false"></button>{/each}
           {#if me.avatar === 'custom' && avatarSrc(me)}<button class="pfp" role="radio" aria-checked="true" aria-label="Your own picture"><img src={avatarSrc(me)} alt="" draggable="false"></button>{/if}
-          <button class="pfp more" onclick={() => moreEl.showModal()} aria-label="More pictures">More</button>
         </div>
         <div class="acts">
           <button class="btn sm" onclick={() => picEl?.click()}>Upload an image or GIF</button>
@@ -125,12 +125,12 @@
 {:else if section === 'appearance'}
   <section class="panel"><h2>Appearance</h2>
     <div class="row"><span>Theme</span>
-      <Seg label="Theme" items={[['dark', 'Dark'], ['oled', 'OLED'], ['grey', 'Grey'], ['light', 'Light'], ['system', 'System']]} value={prefs.theme} onpick={v => prefs.theme = v as Theme} /></div>
+      <Seg label="Theme" items={[['dark', 'Dark'], ['light', 'Light'], ['system', 'System']]} value={prefs.theme} onpick={v => prefs.theme = v as Theme} /></div>
     <div class="row"><span>Text size</span>
       <Seg label="Text size" items={[['0.9', 'Small'], ['1', 'Normal'], ['1.1', 'Large'], ['1.25', 'Larger']]} value={String(prefs.zoom)} onpick={v => prefs.zoom = +v} /></div>
     <div class="row"><label for="mot">Reduce motion</label><input class="sw" id="mot" type="checkbox" role="switch" checked={prefs.motion === 'reduce'} onchange={e => prefs.motion = e.currentTarget.checked ? 'reduce' : 'auto'}></div>
-    <div class="row"><span>Full screen</span><button class="link" onclick={toggleFullscreen}>Toggle (F11)</button></div>
-    <div class="row"><label for="hnt">Show keyboard shortcuts</label><input class="sw" id="hnt" type="checkbox" role="switch" bind:checked={prefs.hints}></div>
+    <div class="row pconly"><span>Full screen</span><button class="link" onclick={toggleFullscreen}>Toggle (F11)</button></div>
+    <div class="row pconly"><label for="hnt">Show keyboard shortcuts</label><input class="sw" id="hnt" type="checkbox" role="switch" bind:checked={prefs.hints}></div>
   </section>
 {:else if section === 'learning'}
   <section class="panel"><h2>Learning</h2>
@@ -163,13 +163,24 @@
   {:else if !syncOn()}
     <p class="muted">Keep your name, picture, study settings and progress the same on your phone and your computer. They are locked on this device with a key that only you have, so the server stores a copy it cannot read. No account and no email.</p>
     <div class="row"><button class="btn primary" onclick={startSync} disabled={sync.busy}>{sync.busy ? 'Setting up…' : 'Turn on sync'}</button></div>
-    <p class="muted small">Already turned it on on another device? Type its key here:</p>
+    {#if canScan}
+      <p class="muted small">Already on another device? There, open Settings, Sync, Show QR code, then scan it here.</p>
+      <div class="row"><button class="btn block" onclick={() => scanning = true} disabled={sync.busy}>Scan QR code</button></div>
+      <p class="muted small">Or type its key:</p>
+    {:else}
+      <p class="muted small">Already turned it on on another device? Type its key here:</p>
+    {/if}
     <form class="row" onsubmit={e => { e.preventDefault(); joinSync(joinKey); }}>
       <input class="num" style="flex:1;width:auto;text-align:left;padding:0 16px;font:500 15px var(--mono)" bind:value={joinKey} placeholder="ABCDE-FGHIJ-KLMNO-PQRST-UVWXYZ" autocomplete="off" spellcheck="false" aria-label="Sync key">
       <button class="btn" type="submit" disabled={sync.busy}>Connect</button>
     </form>
   {:else}
-    <p class="muted">Sync is on for <b>{currentProfile().name}</b>. On another device, open Settings, then Sync, and enter this key. That device then takes this name, picture and study settings, and adds this progress to its own. Theme, text size and your own books stay on each device.</p>
+    <p class="muted">Sync is on for <b>{currentProfile().name}</b>. On your phone, open Settings, then Sync, and scan the QR code (or type the key). That device then takes this name, picture and study settings, and adds this progress to its own. Theme, text size and your own books stay on each device.</p>
+    <div class="row"><button class="btn block" aria-expanded={showQr} onclick={() => showQr = !showQr}>{showQr ? 'Hide QR code' : 'Show QR code'}</button></div>
+    {#if showQr}
+      <PairQr text={pairText(sync.key)} />
+      <p class="muted small">Anyone who scans this can read and change your synced progress. Hide it when your phone is connected.</p>
+    {/if}
     <div class="row"><span>Your sync key</span><span class="keybox" aria-label="Your sync key">{showKey ? sync.key : '•••••-•••••-•••••-•••••-••••••'}</span></div>
     <div class="row"><button class="link" onclick={() => showKey = !showKey}>{showKey ? 'Hide key' : 'Show key'}</button><button class="link" onclick={copyKey}>{copied ? 'Copied' : 'Copy key'}</button></div>
     <p class="foot">Save this key somewhere safe, such as a password manager. If you lose every device and the key, the online copy cannot be recovered.</p>
@@ -198,28 +209,15 @@
     <div class="row"><span>Version</span><span class="muted">{VERSION}</span></div>
     <div class="row"><span>Updates</span><button class="link" onclick={checkUpdate} disabled={upd.checking}>{upd.checking ? 'Checking…' : 'Check for updates'}</button></div>
     {#if upd.msg}<p class="foot" role="status">{upd.msg}</p>{/if}
-    {#if upd.ready}<button class="btn primary block" onclick={applyUpdate}>Install update and reload</button>{/if}
+    {#if upd.downloading}<progress class="dl" max="100" value={upd.progress} aria-label="Downloading version {upd.version}"></progress>{/if}
+    {#if upd.ready}<button class="btn primary block" onclick={applyUpdate} disabled={upd.installing}>{upd.installing ? 'Installing…' : isDesktop ? `Restart and update to ${upd.version}` : 'Install update and reload'}</button>{/if}
+    {#if isDesktop}<p class="muted small">New versions download by themselves and are signed. Nothing changes until you restart.</p>{/if}
     <details class="more"><summary>What's new</summary>
       {#each CHANGES as [v, items]}<div class="chg"><b>{v}</b><ul>{#each items as it}<li>{it}</li>{/each}</ul></div>{/each}
     </details>
-    {#if bridge}
-      <details class="more"><summary>Live captions and lens: credits</summary>
-        <div class="chg"><ul>
-          <li>Speech recognition: NVIDIA Nemotron 3.5 ASR streaming (OpenMDW-1.1), run by sherpa-onnx (Apache-2.0) and ONNX Runtime (MIT)</li>
-          <li>Speech detection: Silero VAD (MIT)</li>
-          <li>Translation: Mozilla Firefox Translations model and Bergamot engine (MPL-2.0)</li>
-          <li>Screen reading: the text recognition built into Windows</li>
-        </ul></div>
-      </details>
-    {/if}
   </section>
 {/if}
   </div>
 </div>
 
-<dialog class="pfpdlg" bind:this={moreEl} aria-label="All pictures" onclick={e => { if (e.target === moreEl) moreEl.close(); }}>
-  <div class="pdh"><b>Choose a picture</b><button class="btn sm" onclick={() => moreEl.close()}>Close</button></div>
-  <div class="pfps" role="radiogroup" aria-label="All pictures">
-    {#each PRESETS as p}<button class="pfp" role="radio" aria-checked={me.avatar === `preset:${p}`} aria-label="Picture {p.slice(1)} of {PRESETS.length}" onclick={() => setPreset(p)}><img src={src(p)} alt="" loading="lazy" draggable="false" onerror={hide}></button>{/each}
-  </div>
-</dialog>
+{#if scanning}<Scan onclose={() => scanning = false} onkey={k => { scanning = false; joinSync(k); }} />{/if}

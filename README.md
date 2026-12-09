@@ -19,21 +19,21 @@
 
 </div>
 
-A free course from A1 to C1, plus live captions and a screen lens on Windows. It runs on your own device, works offline after setup, and keeps everything private. No account needed. Optional sync between your devices uses a key only you hold.
+A free course from A1 to C1 with a daily session that spaces your reviews. It runs on your own device, works offline after setup, and keeps everything private. No account needed. Optional sync between your devices uses a key only you hold: show its QR code on the computer and scan it with your phone. The phone and the computer have their own interfaces and the same progress.
 
 I built this for my own German learning journey. I'm sharing it in the hope that other learners find it useful too.
 
-<p align="center"><img src="docs/img/home-desktop.png" alt="Home screen on desktop" width="100%"></p>
+<p align="center"><img src="docs/img/home-desktop.png?v=1.6.0" alt="Home screen on desktop" width="100%"></p>
 
 <p align="center">
-  <img src="docs/img/learn-path.png" alt="Course path with a unit open" width="32%">
-  <img src="docs/img/reader.png" alt="Reader with the translation below the paragraph" width="32%">
-  <img src="docs/img/practice.png" alt="Practice: translating a sentence" width="32%">
+  <img src="docs/img/learn-path.png?v=1.6.0" alt="Course path with a unit open" width="32%">
+  <img src="docs/img/reader.png?v=1.6.0" alt="Reader with the translation below the paragraph" width="32%">
+  <img src="docs/img/practice.png?v=1.6.0" alt="Practice: translating a sentence" width="32%">
 </p>
 
 <p align="center">
-  <img src="docs/img/phone-home.png" alt="Home screen on a phone" width="220">
-  <img src="docs/img/phone-reader.png" alt="Reader on a phone" width="220">
+  <img src="docs/img/phone-home.png?v=1.6.0" alt="Home screen on a phone" width="220">
+  <img src="docs/img/phone-reader.png?v=1.6.0" alt="Reader on a phone" width="220">
 </p>
 
 > [!IMPORTANT]
@@ -45,13 +45,13 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 <tr>
 <td width="50%" valign="top">
 
-### 🎧 Live <sub>Windows app</sub>
+### 🔁 Today's session
 
-- Live captions for whatever the PC is playing: German large, English underneath, in a bar that stays on top.
-- A screen lens: take a picture of the screen, drag a box around German text, read it in English.
-- Click a word for its meaning and forms.
-- Speech recognition and translation run on your PC, after a one-time download of about 480 MB.
-- Works on its own: it does not read or change your study progress.
+- One button on Today. It plays what is due first, then ten new cards. You can still choose your own cards from Study, Review.
+- Reviews space themselves: a card you get right comes back after 1, 3, 7, 15 and 33 days. A card you miss comes back a few cards later in the same session.
+- **Known** means you got it right again after three weeks.
+- On cards you have already met you type the answer instead of marking yourself. The article counts: leaving out or mixing up der, die and das gives a hint instead of a pass. Any of several English meanings is accepted.
+- **Say it:** record yourself for up to six seconds and hear it right after the German clip. The recording stays in memory and is never saved or sent.
 
 </td>
 <td width="50%" valign="top">
@@ -59,9 +59,9 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 ### 📚 Learn
 
 - A 114-unit course path, A1 to C1. About half the units start with a short grammar note; each has about 25 cards, a typing round and a test.
-- 3,957 cards with audio: words, irregular verbs (Präteritum and Perfekt), phrases, slang and sentences.
-- A word list you can browse, with example sentences.
-- A reader for stories and your own books (.txt, .epub, .pdf with real text), with the translation under each sentence, below the paragraph, or as small meanings above words. Tap a word to see what it means and star it.
+- More than 3,700 cards with audio: words with their plurals, irregular verbs (Präteritum and Perfekt), phrases, slang and sentences. The first A1 cards teach the words you need first.
+- A word list you can browse, with example sentences and plurals.
+- A reader for stories and your own books (.txt, .epub, .pdf with real text), with the translation under each sentence, below the paragraph, or as small meanings above words. Tap a word to see what it means and star it. *Sentences for you* is a short reader built from the course sentences, with the words you already know first.
 
 </td>
 </tr>
@@ -70,7 +70,7 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 
 ### 🔁 Revise
 
-- Flashcards in both directions, or mixed.
+- Flashcards in both directions, or mixed, in your own selection (level, starred, missed).
 - A cover-and-test word list.
 
 ### ✍️ Practice
@@ -84,6 +84,8 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 ### 🌍 Everywhere
 
 - Offline after the first load. Backup and restore your data to a file.
+- Six profile pictures. Pair a phone by scanning a QR code from the computer.
+- Dark, Light or follow the system.
 - Pre-generated audio, with your system voice as a fallback.
 
 </td>
@@ -130,17 +132,18 @@ No account, no analytics, no ads. Progress and settings are stored in your brows
 - **Sync is off by default.** If you turn it on, a copy of your name, picture, study settings and progress, encrypted with your key, is stored on a small online server that cannot read it. You can delete that copy in Settings. See [server/README.md](server/README.md).
 - **Feedback is sent only when you send it.** A bug report or idea from Settings goes to the same server.
 - **Updates.** The Windows app asks GitHub whether a newer version exists.
+- **Camera and microphone.** Only when you tap Scan QR code or Say it, and nothing is saved or sent.
 
 Details: [docs/PRIVACY.md](docs/PRIVACY.md).
 
 ## Status, warnings and limitations
 
 - **Early beta.** Expect rough edges.
-- **Live captions are machine made** and are sometimes wrong. They cannot appear over a game in exclusive full screen, and how anti-cheat software reacts to them is untested. Ask before captioning a private call.
+- **Spacing is simple.** Five fixed gaps (1, 3, 7, 15, 33 days), not a learned model. Anki users will find it plain. Known counts from earlier versions fell because Known now means remembered for three weeks.
 - **Course content is unreviewed.** Written with AI assistance, not taken from a textbook, and not checked by a native speaker or teacher. It may contain mistakes. See [docs/CONTENT.md](docs/CONTENT.md).
 - **Windows installer is unsigned.** SmartScreen will warn you the first time. Automatic updates are signed with the project's own key.
 - **Linux and macOS builds exist but are not tested yet.** The release workflow builds a Linux `.deb` and `.AppImage` and a macOS `.dmg`, but nobody has run them. They are unsigned, so macOS will warn on first open. Windows is the tested desktop app.
-- **No app store.** The phone apps are installed by hand (APK) or through AltStore. They have been started on an emulator and a simulator, not yet on a real phone. Live captions and the screen lens are Windows only.
+- **No app store.** The phone apps are installed by hand (APK) or through AltStore. They have been started on an emulator and a simulator, not yet on a real phone. Scanning a pairing QR code and recording with Say it were only tried with simulated camera and microphone, not on a real phone. The computer shows the code; it cannot scan one.
 - **Back up your progress.** Unless you turn sync on, it exists only on your device. Sync does not carry your own books. Backups are manual JSON files from Settings. If you use the web version and do not add it to the Home Screen, Safari can clear its storage.
 - **Audio is machine-generated**, made ahead of time (Piper for German, Kokoro for English). The system voice is used where a clip is missing. Voices and their licences are listed in [CREDITS.md](CREDITS.md).
 - **Reader.** .txt, .epub and .pdf files that contain real text. Scanned PDFs without a text layer will not work. A translation file next to your book is optional; without one you still get word meanings. Rewriting a book at an easier level and translating it for you are not built.
@@ -148,17 +151,17 @@ Details: [docs/PRIVACY.md](docs/PRIVACY.md).
 
 ## 🧱 Tech stack
 
-Svelte 5, TypeScript and Vite. PWA through vite-plugin-pwa (Workbox). Windows desktop app with Tauri 2 (Rust shell, SQLite through `tauri-plugin-sql`, signed self-updates). Android and iPhone apps with Capacitor, built by `.github/workflows/mobile.yml`. PDF text with pdf.js, EPUB with fflate. Tests with Vitest and Playwright. Type: Inter, Source Serif 4, JetBrains Mono.
+Svelte 5, TypeScript and Vite. PWA through vite-plugin-pwa (Workbox). Windows desktop app with Tauri 2 (a thin Rust shell: SQLite through `tauri-plugin-sql`, signed self-updates). Android and iPhone apps with Capacitor, built by `.github/workflows/mobile.yml`. PDF text with pdf.js, EPUB with fflate. Tests with Vitest and Playwright. Type: Inter, Source Serif 4, JetBrains Mono.
 
 <details>
 <summary><b>Project structure</b></summary>
 
 ```
 src/components/   Svelte screens and widgets
-src/lib/          logic: storage (kv.ts), reader, audio, course
+src/lib/          logic: storage (kv.ts), spacing (srs.ts), answer checking, reader, audio, course
 src/data/         course text: words, verbs, phrases, slang, sentences, stories (plain .txt)
 public/           icons and pre-generated audio (public/audio/{de,en})
-src-tauri/        Windows desktop shell (Rust)
+src-tauri/        desktop shell (Rust): window, SQLite, updater
 tools/            gen_audio.py (audio), make_icons.py, mobile.py, altstore.py, shots.mjs (screenshots)
 landing/          static landing page (GitHub Pages)
 docs/             desktop, privacy and content notes
@@ -175,11 +178,12 @@ Corrections to the course content are the most useful contribution: wrong or unn
 
 ## 🗺️ Roadmap
 
-- Spaced repetition scheduling.
+- Gentler spacing that learns from how hard each card is for you.
 - Content review by a native speaker or teacher.
 - Optional accounts, friends or groups. Offline use stays fully supported, and nothing will be on by default.
 - Testing the Linux and macOS builds.
 - Rewriting books at an easier level.
+- Live captions and a screen lens moved out of Achso. They will come back as a separate app.
 
 No dates.
 

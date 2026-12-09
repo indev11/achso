@@ -1,7 +1,8 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte';
-  import { LV, cleanDe, spokenEn } from '../lib/data';
+  import { LV, cleanDe, pluralOf, spokenEn } from '../lib/data';
   import { S } from '../lib/store.svelte';
+  import { gradedBook, GRADED_SIZE } from '../lib/graded';
   import { STARTERS, FREE_SOURCES, twin, epubText, pdfText, mainContent, lookup, coverage, isKnown, type Book, type Sent } from '../lib/reader';
   import { listBooks, saveBook, removeBook } from '../lib/bookdb';
   import { kvGet, kvSet } from '../lib/kv';
@@ -120,6 +121,12 @@
     <h1>Read</h1>
     <p class="status"><i></i><span>{L.name} · stories with translations · your own books</span><i></i></p>
   </header>{/if}
+
+  <section class="panel lib" aria-labelledby="gr">
+    <h2 id="gr">Sentences for you</h2>
+    <p class="muted small">{GRADED_SIZE} sentences from the course at your level. The ones made of words you have already studied come first, with a translation under each.</p>
+    <button class="btn primary" onclick={() => openBook(gradedBook())}>Read them</button>
+  </section>
 
   <section class="panel lib" aria-labelledby="st">
     <h2 id="st">Starter stories</h2>
@@ -250,7 +257,7 @@
         <button class="iconbtn" onclick={() => gloss = null} aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
       {#if gloss.card}
         <p class="gm">{gloss.card.en}</p>
-        {#if gloss.card.pl}<p class="small muted">Plural {gloss.card.pl}</p>{/if}
+        {#if pluralOf(gloss.card)}<p class="small muted">{pluralOf(gloss.card)!.head} {pluralOf(gloss.card)!.end}</p>{/if}
         {#if gloss.card.deck === 'v'}<p class="small muted" lang={S.set.lang}>{gloss.card.forms.join(' · ')}</p>{/if}
       {:else}<p class="gm muted">"{gloss.word}" is not in the course lists yet.</p>{/if}
       <div class="acts">

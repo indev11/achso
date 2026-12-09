@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { CARDS } from '../../src/lib/data';
 import { S, ui, profiles, addProfile, switchProfile, deleteProfile, renameProfile, resetProgress, currentProfile } from '../../src/lib/store.svelte';
-import { LEVEL_OPTIONS, levelValue, setLevel, pool, selection, nSel, startSession, flip, mark, status, streak, today } from '../../src/lib/study';
+import { LEVEL_OPTIONS, levelValue, setLevel, pool, selection, nSel, startSession, flip, mark, undo, status, streak, today, todaysSession, dueCards } from '../../src/lib/study';
 
 beforeEach(() => { resetProgress(); S.set.levels = ['A1']; S.set.deck = 'w'; S.set.count = 20; S.set.shuffle = false; S.set.filter = 'all'; ui.sess = null; ui.sum = null; });
 
@@ -35,17 +35,41 @@ describe('selecting cards', () => {
 
 describe('marking and status', () => {
   const run = (ids: string[], marks: boolean[]) => { startSession(ids); marks.forEach(m => { flip(); mark(m); }); };
-  it('a card is Known after 2 hits with the last one right', () => {
+  it('a card is Known only once it has been remembered for three weeks', () => {
     const c = CARDS[0]; expect(status(c)).toBe('New');
     run([c.id], [true]); expect(status(c)).toBe('Learning');
-    run([c.id], [true]); expect(status(c)).toBe('Known');
+    run([c.id], [true]); expect(status(c)).toBe('Learning');          // the second tap on the same day changes nothing
+    S.cards[c.id].ivl = 40; expect(status(c)).toBe('Known');
     run([c.id], [false]); expect(status(c)).toBe('Learning');
   });
+  it('a missed card comes back a few cards later and is counted missed once', () => {
+    const [a, b, c, d, e] = CARDS; startSession([a.id, b.id, c.id, d.id, e.id]);
+    flip(); mark(false);
+    expect(ui.sess!.q).toEqual([b.id, c.id, d.id, a.id, e.id]); expect(ui.sess!.total).toBe(6);
+    for (const [i, ok] of [true, true, true].entries()) { flip(); mark(ok); void i; }
+    flip(); mark(true);                                        // a, shown again
+    flip(); mark(true);
+    expect(ui.sum).toMatchObject({ total: 5, got: 4, missed: [a.id] });
+  });
+  it('undo takes back a miss, its schedule and the card that was put back', () => {
+    const [a, b, c] = CARDS; startSession([a.id, b.id, c.id]); flip(); mark(false); undo();
+    expect(ui.sess!.q).toEqual([a.id, b.id, c.id]); expect(ui.sess!.total).toBe(3); expect(ui.sess!.res).toHaveLength(3);
+    expect(S.cards[a.id]).toBeUndefined(); expect(ui.sess!.missed).toEqual([]);
+  });
+  it("today's session is what is due, then a few new cards of the next unit", () => {
+    expect(dueCards()).toEqual([]);
+    const fresh = todaysSession(); expect(fresh.length).toBe(10);
+    const [a, b] = fresh; startSession([a.id, b.id]); flip(); mark(false); flip(); mark(true); flip(); mark(true);
+    expect(dueCards()).toEqual([]);                                // both are right now, so both come back tomorrow
+    expect(todaysSession().length).toBe(8);                        // and only 8 new ones are left for today
+    S.cards[a.id].due = today() - 2;
+    expect(todaysSession().map(c => c.id).slice(0, 1)).toEqual([a.id]);
+  });
   it('summary lists the missed cards and logs activity', () => {
-    const [a, b, c] = CARDS; run([a.id, b.id, c.id], [true, false, true]);
+    const [a, b, c] = CARDS; run([a.id, b.id, c.id], [true, false, true, true]);
     expect(ui.sess).toBeNull();
     expect(ui.sum).toMatchObject({ total: 3, got: 2, missed: [b.id] });
-    const day = S.log[today()]; expect(day.n).toBe(3); expect(day.nw).toBe(3);
+    const day = S.log[today()]; expect(day.n).toBe(4); expect(day.nw).toBe(3);
   });
   it('new-word count only counts first-time cards', () => {
     const c = CARDS[0]; run([c.id], [true]); run([c.id], [true]);

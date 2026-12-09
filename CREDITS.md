@@ -31,22 +31,6 @@ Confirmed with `npm ls --omit=dev --all` and each package's licence field.
 
 [Tauri](https://tauri.app/) 2, `tauri-plugin-sql` (SQLite through sqlx), `tauri-plugin-process`, `tauri-plugin-updater`, `serde`, `serde_json`. Tauri and its official plugins are MIT or Apache-2.0. The Windows installer also contains many transitive Rust crates. Their licences can be listed with `cargo about` or `cargo license` in `src-tauri/`; the full list is in [docs/RUST_LICENSES.md](docs/RUST_LICENSES.md).
 
-## Live captions and screen lens (Windows)
-
-| What | By | Licence | How it reaches you |
-|---|---|---|---|
-| [Nemotron 3.5 ASR streaming 0.6B](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b), speech to German text (int8 export from the [sherpa-onnx model releases](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models)) | NVIDIA | [OpenMDW-1.1](https://openmdw.ai/license/1-1/) | downloaded when you ask for it |
-| [Firefox Translations German to English model](https://github.com/mozilla/translations) | Mozilla | MPL-2.0 | downloaded when you ask for it |
-| [Bergamot translator](https://github.com/browsermt/bergamot-translator) (WASM engine, unchanged) | Bergamot project | MPL-2.0 | in the Windows installer |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), runs the speech model | k2-fsa | Apache-2.0 | in the Windows installer |
-| [ONNX Runtime](https://github.com/microsoft/onnxruntime) | Microsoft | MIT | in the Windows installer |
-| [Silero VAD](https://github.com/snakers4/silero-vad), finds the speech | Silero Team | MIT | in the Windows installer |
-| Windows OCR (`Windows.Media.Ocr`), reads text for the lens | Microsoft | part of Windows | already on your PC |
-
-The Rust crates behind these features: `wasapi`, `windows`, `ureq`, `tar`, `bzip2`, `sha2`, `sherpa-onnx` (MIT or Apache-2.0).
-
-The test recording `src-tauri/tests/fixtures/speech_de.wav` is from FLEURS (CC BY 4.0).
-
 ## Build tools (not shipped)
 
 Vite, vite-plugin-pwa, TypeScript, svelte-check, Vitest, jsdom, Playwright, @axe-core/playwright, Tauri CLI. Open source under MIT, Apache-2.0 or MPL-2.0. None of them ends up in the app.
@@ -76,6 +60,8 @@ The app icon (an o with two dots, a surprised little face) is original artwork f
 ## Profile pictures
 
 The ready-made pictures in `public/pfps/` are original artwork drawn by `tools/make_pfps.py`. Same MIT licence as the code.
+
+The pairing QR code is drawn with [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT) and read with [jsQR](https://github.com/cozmo/jsQR) (Apache-2.0).
 
 ## Flags
 

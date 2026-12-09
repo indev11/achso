@@ -8,11 +8,14 @@ import '@fontsource/jetbrains-mono/latin-400.css';
 import '@fontsource/jetbrains-mono/latin-500.css';
 import '@fontsource/jetbrains-mono/latin-700.css';
 import './app.css';
+import './phone.css';
+import { startUiMode } from './lib/uimode';
 import { mount } from 'svelte';
 import { startUpdates } from './lib/update.svelte';
 import App from './App.svelte';
 import { startTimeTracking } from './lib/study';
 
+startUiMode();
 startUpdates();
 startTimeTracking();
 mount(App, { target: document.getElementById('app')! });

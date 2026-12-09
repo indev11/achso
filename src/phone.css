@@ -1,0 +1,124 @@
+/* The phone interface. Everything here is scoped to :root[data-ui=phone] (lib/uimode.ts), so the computer layout in app.css is untouched.
+   Soft clay: solid surfaces, big round shapes, keys with a bottom edge that sink when pressed. One thumb: main actions low, nothing under 48px. */
+
+:root[data-ui=phone] {
+  --edge: rgb(0 0 0 / .55); --edge-hi: rgb(255 255 255 / .07); --tabbar: calc(68px + env(safe-area-inset-bottom));
+}
+:root[data-ui=phone][data-theme=light] { --edge: rgb(30 45 90 / .14); --edge-hi: rgb(255 255 255 / .9); --bg: #eef1f8; --ink2: #494d5c; --accent: #07609d; --accent-rgb: 7 96 157; }
+@media (prefers-color-scheme: light) { :root[data-ui=phone][data-theme=system] { --edge: rgb(30 45 90 / .14); --edge-hi: rgb(255 255 255 / .9); --bg: #eef1f8; --ink2: #494d5c; --accent: #07609d; --accent-rgb: 7 96 157; } }
+:root[data-ui=phone]:is([data-theme=dark], :not([data-theme])) { --ink2: #b4b4bf; }
+:root[data-ui=phone][data-theme=dark] { --bg: #101116; --surface: #1b1c23; --raised: #23242d; --paper: #1d1e26; }
+
+:root[data-ui=phone] { -webkit-tap-highlight-color: transparent; }
+:root[data-ui=phone] body { background: var(--bg); font-size: 16px; line-height: 1.5; overscroll-behavior-y: none; }
+:root[data-ui=phone] button { touch-action: manipulation; }
+
+/* ---------- shell: no brand bar; the title and your picture share one line, tabs docked at the bottom ---------- */
+:root[data-ui=phone] .app { display: block; }
+:root[data-ui=phone] :is(.side, .titlebar) { display: none; }
+:root[data-ui=phone] body::before { content: ""; position: fixed; z-index: 50; inset: 0 0 auto; height: env(safe-area-inset-top); background: var(--bg); }
+:root[data-ui=phone] .topbar { display: flex; position: absolute; top: env(safe-area-inset-top); right: 12px; left: auto; width: auto; min-height: 0; padding: 12px 0 0; background: none; z-index: 35; }
+:root[data-ui=phone] .topbar::before { display: none; }
+:root[data-ui=phone] .topbar .brand { display: none; }
+:root[data-ui=phone] .topbar .userchip { height: 48px; min-width: 48px; justify-content: center; padding: 0 4px; }
+:root[data-ui=phone] .topbar .avatar { border-radius: 50%; box-shadow: 0 3px 0 var(--edge); }
+:root[data-ui=phone] main { max-width: 640px; padding: calc(env(safe-area-inset-top) + 14px) 16px calc(var(--tabbar) + 24px); }
+:root[data-ui=phone] .dh { margin-bottom: 14px; }
+:root[data-ui=phone] main .dh h1 { font-size: 30px; line-height: 1.2; margin: 0; padding: 4px 56px 4px 0; min-height: 48px; }
+
+:root[data-ui=phone] .bottom { display: flex; left: 0; right: 0; bottom: 0; transform: none; width: auto; padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); border: 0; border-top: 1px solid var(--line); border-radius: 22px 22px 0 0; background: var(--surface); box-shadow: 0 -8px 24px -16px rgb(0 0 0 / .45); }
+:root[data-ui=phone] .bottom .tab { min-height: 56px; font-size: 12.5px; border-radius: 16px; box-shadow: none; }
+:root[data-ui=phone] .bottom .tab svg { width: 24px; height: 24px; }
+:root[data-ui=phone] .bottom .tab[aria-current=page] { background: rgb(var(--accent-rgb) / .18); color: var(--ink); }
+:root[data-ui=phone] :is(.update, .gloss) { bottom: calc(var(--tabbar) + 10px); }
+
+/* ---------- surfaces and keys ---------- */
+:root[data-ui=phone] .panel { padding: 20px 18px; }
+:root[data-ui=phone] .hero2 { background: linear-gradient(135deg, rgb(var(--accent-rgb) / .2), transparent 75%), var(--surface); padding: 22px 20px; }
+:root[data-ui=phone] .btn.sm { min-height: 48px; font-size: 15px; }
+:root[data-ui=phone] .chip { min-height: 48px; font-size: 15px; }
+:root[data-ui=phone] .btn.primary { background: var(--accent); box-shadow: 0 5px 0 color-mix(in srgb, var(--accent), #000 38%); }
+:root[data-ui=phone] :is(select, .txt, .num, .search, .typeline, .typebox input) { min-height: 52px; font-size: 16px; border-radius: 16px; }
+:root[data-ui=phone] .seg { border-radius: 18px; box-shadow: none; background: var(--fill); }
+:root[data-ui=phone] .seg button { border-radius: 14px; min-height: 46px; font-size: 15px; }
+:root[data-ui=phone] .setnav button { min-height: 46px; font-size: 15px; border-radius: 14px; }
+:root[data-ui=phone] :is(.link, .pick, .lab, .muted.small, .small, .foot) { font-size: 14.5px; }
+:root[data-ui=phone] .link { min-height: 44px; }
+
+/* ---------- Today: what to do, how far you are, then the extras ---------- */
+:root[data-ui=phone] .home1 { display: flex; flex-direction: column; gap: 16px; }
+:root[data-ui=phone] :is(.hcols, .hmain) { display: contents; }
+:root[data-ui=phone] .home1 .dh { display: block; margin: 0; order: -3; }
+:root[data-ui=phone] .home1 .status { font-size: 14.5px; }
+:root[data-ui=phone] .home1 .learning { display: block; margin: 10px 0 0; }
+:root[data-ui=phone] .home1 .learning .pick { display: flex; flex-direction: row; align-items: center; gap: 10px; }
+:root[data-ui=phone] .home1 .learning select { min-height: 46px; min-width: 130px; }
+:root[data-ui=phone] .note-bar { order: -2; padding: 14px 18px; }
+:root[data-ui=phone] .hero2 { order: -1; }
+:root[data-ui=phone] .hero2 h2 { font-size: 26px; }
+:root[data-ui=phone] .hero2 .acts { display: grid; gap: 6px; }
+:root[data-ui=phone] .hero2 .btn.primary { width: 100%; min-height: 58px; font-size: 17px; }
+:root[data-ui=phone] .overall { order: 2; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+:root[data-ui=phone] .strip { order: 4; grid-template-columns: 1fr 1fr; }
+:root[data-ui=phone] .strip > div { padding: 14px 18px; }
+
+/* ---------- session: nothing but the card; answers under the thumb ---------- */
+:root[data-ui=phone] .app:has(.stage:not(.blind)) > :is(.topbar, .bottom) { display: none; }
+:root[data-ui=phone] .app:has(.stage:not(.blind)) main { padding-bottom: calc(env(safe-area-inset-bottom) + 18px); }
+:root[data-ui=phone] .stage:not(.blind) { display: flex; flex-direction: column; min-height: calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 36px) / var(--zoom, 1)); }
+:root[data-ui=phone] .stage:not(.blind) .flip { flex: 1; margin-top: 14px; }
+:root[data-ui=phone] .face { min-height: 300px; padding: 64px 20px 28px; gap: 18px; }
+:root[data-ui=phone] .face .term { font-size: clamp(40px, 13vw, 58px); }
+:root[data-ui=phone] .face .term.long { font-size: clamp(26px, 7.5vw, 34px); }
+:root[data-ui=phone] .face .mean { font-size: 22px; }
+:root[data-ui=phone] .face .mean.big:not(.long) { font-size: 36px; }
+:root[data-ui=phone] .face .ask { font-size: 15px; }
+:root[data-ui=phone] .ctl { margin-top: 20px; }
+:root[data-ui=phone] .ctl .btn.reveal { min-height: 64px; font-size: 18px; }
+:root[data-ui=phone] .mark .btn { min-height: 72px; font-size: 18px; }
+:root[data-ui=phone] .mark .miss { background: color-mix(in srgb, var(--bad) 18%, var(--surface)); border: 1px solid var(--bad); }
+:root[data-ui=phone] .mark .got { background: color-mix(in srgb, var(--good) 20%, var(--surface)); border: 1px solid var(--good); }
+:root[data-ui=phone] :is(kbd, .hints, .pconly) { display: none !important; }
+@media (max-height: 520px) { :root[data-ui=phone] .face { min-height: 190px; padding-top: 48px; gap: 8px; } }
+
+/* ---------- reading text: full ink, room between lines ---------- */
+:root[data-ui=phone] .gnote p { color: var(--ink); font-size: 16.5px; line-height: 1.7; }
+:root[data-ui=phone] .gnote li > span:first-child { font-size: 19px; }
+:root[data-ui=phone] .gnote li { padding: 4px 0; }
+:root[data-ui=phone] .uwords { display: grid; gap: 8px; }
+:root[data-ui=phone] .ut b { font-size: 16px; }
+:root[data-ui=phone] .uh { min-height: 58px; }
+
+/* ---------- word list: search and decks on top, the rest behind Filters ---------- */
+:root[data-ui=phone] .wfilters { padding: 14px; }
+:root[data-ui=phone] .wfilters .search { width: 100%; }
+:root[data-ui=phone] .decks { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 10px 0; }
+:root[data-ui=phone] .decks button { flex: none; min-height: 46px; font-size: 15px; }
+:root[data-ui=phone] .ftoggle { display: flex; width: 100%; }
+:root[data-ui=phone] .fcol:not(.open) { display: none; }
+:root[data-ui=phone] .fcol { margin-top: 14px; }
+:root[data-ui=phone] .say.de { font-size: 21px; }
+:root[data-ui=phone] .say.en { font-size: 16px; }
+
+/* ---------- settings: every section visible, no sideways scrolling ---------- */
+:root[data-ui=phone] .setnav { flex-wrap: wrap; overflow: visible; width: auto; border-radius: 20px; }
+:root[data-ui=phone] .setnav button { flex: 1 0 auto; }
+:root[data-ui=phone] .setnav button[aria-pressed=true] { background: var(--accent); color: var(--on-accent); }
+
+/* ---------- forms: nothing wider than the screen, Start always within reach ---------- */
+:root[data-ui=phone] .namerow { display: flex; gap: 8px; width: 100%; }
+:root[data-ui=phone] .namerow .txt { flex: 1; min-width: 0; width: auto; }
+:root[data-ui=phone] .namerow .btn { flex: none; }
+:root[data-ui=phone] .pfcol { min-width: 0; width: 100%; }
+:root[data-ui=phone] .pfp { width: 64px; height: 64px; border-radius: 18px; }
+:root[data-ui=phone] .modebody .panel { overflow: visible; }
+:root[data-ui=phone] .modebody .panel .btn.primary.block { position: sticky; bottom: calc(var(--tabbar) + 12px); z-index: 5; min-height: 58px; }
+
+/* ---------- menus and the welcome come up from the bottom ---------- */
+:root[data-ui=phone] .topbar:has(.menu) { z-index: 70; }
+:root[data-ui=phone] .topbar .menu { position: fixed; top: auto; left: 10px; right: 10px; bottom: calc(env(safe-area-inset-bottom) + 10px); width: auto; max-width: none; padding: 10px; border-radius: 26px; box-shadow: 0 0 0 100vmax rgb(0 0 0 / .55); animation: sheet .25s both; }
+:root[data-ui=phone] .topbar .menu .item { min-height: 56px; font-size: 16px; }
+:root[data-ui=phone] .scrim { align-items: flex-end; padding: 0; }
+:root[data-ui=phone] .scrim .welcome { width: 100%; max-width: none; border-radius: 28px 28px 0 0; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+:root[data-ui=phone] .welcome .wacts .btn.primary { flex: 1; margin-left: 12px; }
+:root[data-ui=phone] :is(.pfrow, .pfcol, .fld, .pfcol .pick) { grid-template-columns: minmax(0, 1fr); }

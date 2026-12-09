@@ -13,9 +13,6 @@
   import Result from './components/Result.svelte';
   import Settings from './components/Settings.svelte';
   import Study from './components/Study.svelte';
-  import Live from './components/Live.svelte';
-  import { bridge } from './lib/bridge';
-  import { initLive, live } from './lib/live.svelte';
   import Library from './components/Library.svelte';
   import Onboarding from './components/Onboarding.svelte';
   import Tour from './components/Tour.svelte';
@@ -23,22 +20,21 @@
   import Avatar from './components/Avatar.svelte';
   import TitleBar from './components/TitleBar.svelte';
 
-  // Navigation: three places, plus Live in the Windows app. Settings and user switching sit behind the profile picture.
+  // Navigation: three places. Settings and user switching sit behind the profile picture.
   type Place = Exclude<Tab, 'settings'>;
   const ICON: Record<Place, string> = {
-    live: '<path d="M4 6h16v12H4z"/><path d="M7 11h6M16 11h1M7 14.5h3M13 14.5h4"/>',
     home: '<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>',
     study: '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
     library: '<path d="M4 5.5C4 5 8 4.5 12 7c4-2.5 8-2 8-1.5V18c0-.5-4-1-8 1.5C8 17 4 17.5 4 18z"/><path d="M12 7v12.5"/>',
   };
-  const ORDER: Place[] = bridge ? ['home', 'live', 'study', 'library'] : ['home', 'study', 'library'];
-  const TITLES: Record<Tab, string> = { home: 'Today', live: 'Live', study: 'Study', library: 'Library', settings: 'Settings' };
+  const ORDER: Place[] = ['home', 'study', 'library'];
+  const TITLES: Record<Tab, string> = { home: 'Today', study: 'Study', library: 'Library', settings: 'Settings' };
 
   const sessionOn = $derived(!!ui.sess && !ui.paused);
   const view = $derived(ui.tab + (sessionOn ? ':session' : ''));
   let ready = false;
   onMount(() => {
-    protectStorage(); startAutoSync(); void initLive();
+    protectStorage(); startAutoSync();
     // the landing page sends "?q=word": open the Words list on that word, then tidy the address
     const q = new URLSearchParams(location.search).get('q')?.trim();
     if (q) { ui.query = q.slice(0, 60); ui.tab = 'library'; ui.library = 'words'; history.replaceState(null, '', location.pathname + location.hash); }
@@ -67,7 +63,7 @@
   }
   function pop(e: PopStateEvent) {
     const [tab, s] = String(e.state?.v ?? 'home').split(':');
-    ui.tab = tab in TITLES && (tab !== 'live' || bridge) ? (tab as Tab) : 'home';
+    ui.tab = tab in TITLES ? (tab as Tab) : 'home';
     if (ui.sess) ui.paused = !s;
   }
 
@@ -111,7 +107,7 @@
 
 {#snippet navbtn(t: Place)}
   <button class="tab" title={TITLES[t]} aria-current={ui.tab === t ? 'page' : 'false'} onclick={() => to(t)}>
-    <svg viewBox="0 0 24 24" aria-hidden="true">{@html ICON[t]}</svg><span>{TITLES[t]}</span>{#if t === 'live' && live.running}<i class="rec" aria-hidden="true"></i>{/if}
+    <svg viewBox="0 0 24 24" aria-hidden="true">{@html ICON[t]}</svg><span>{TITLES[t]}</span>
   </button>
 {/snippet}
 
@@ -141,7 +137,6 @@
     {:else}
       {#key ui.tab}<div class="page">
         {#if ui.tab === 'home'}<Home />
-        {:else if ui.tab === 'live'}<Live />
         {:else if ui.tab === 'study'}<Study />
         {:else if ui.tab === 'library'}<Library />
         {:else}<Settings />{/if}
@@ -168,11 +163,10 @@
 
   {#if upd.ready}
     <div class="update" role="status"><span>{upd.version ? `Version ${upd.version} is ready.` : 'A new version is ready.'}</span>
-      <span class="acts"><button class="btn primary sm" onclick={applyUpdate}>Update now</button><button class="link muted" onclick={() => upd.ready = false}>Later</button></span></div>
+      <span class="acts"><button class="btn primary sm" onclick={applyUpdate} disabled={upd.installing}>{upd.installing ? 'Installing…' : 'Update now'}</button><button class="link muted" onclick={() => upd.ready = false}>Later</button></span></div>
   {/if}
 </div>
 
 <style>
   .tab { position: relative; }
-  .rec { position: absolute; top: 8px; right: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--bad); }
 </style>

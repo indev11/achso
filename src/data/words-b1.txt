@@ -1,31 +1,13 @@
-erhalten|to receive
-entstehen|to arise, to come into being
 bedeuten|to mean
-bestehen|to exist, to pass (an exam)
 betreffen|to concern
-erreichen|to reach, to achieve
 erleben|to experience
-erfahren|to learn, to find out
-entwickeln|to develop
 verändern|to change
 verbessern|to improve
-verhindern|to prevent
-vermeiden|to avoid
 verwenden|to use
-vorbereiten|to prepare
-vorschlagen|to suggest
 beschreiben|to describe
 berichten|to report
-behaupten|to claim
-bestätigen|to confirm
 bemerken|to notice
-beobachten|to observe
 beachten|to pay attention to
-beweisen|to prove
-vergleichen|to compare
-unterscheiden|to distinguish
-zustimmen|to agree
-widersprechen|to contradict
 diskutieren|to discuss
 besprechen|to discuss
 verhandeln|to negotiate
@@ -37,68 +19,32 @@ sich bewerben|to apply
 sich interessieren|to be interested
 sich ärgern|to be annoyed
 sich sorgen|to worry
-sich erinnern|to remember
 sich gewöhnen|to get used to
-sich vorstellen|to imagine, to introduce oneself
 sich verabschieden|to say goodbye
-sich entscheiden|to make a decision
-sich treffen|to meet up
 sich streiten|to argue
 sich kümmern|to take care of
-sich beeilen|to hurry
 sich verlieben|to fall in love
-sich verspäten|to be late
-sich ausruhen|to rest
-sich erholen|to recover
-unterstützen|to support
-fördern|to promote, to encourage
-überzeugen|to convince
 überraschen|to surprise
 enttäuschen|to disappoint
 ablehnen|to reject
-annehmen|to accept, to assume
 auswählen|to select
-ausgeben|to spend
 sparen|to save
-verdienen|to earn
-leihen|to lend, to borrow
-mieten|to rent
 vermieten|to rent out
-umziehen|to move (house)
-einziehen|to move in
-ausziehen|to move out
 reparieren|to repair
-herstellen|to produce
 liefern|to deliver
-erledigen|to take care of, to finish
-abgeben|to hand in
 absagen|to cancel
-verschieben|to postpone
 verpassen|to miss
 verspäten|to delay
-verlängern|to extend
 kündigen|to quit, to terminate
 einstellen|to hire, to adjust
-entlassen|to dismiss
 organisieren|to organize
 planen|to plan
 leiten|to lead, to manage
-teilnehmen|to take part
 mitmachen|to join in
 zusammenarbeiten|to cooperate
-eintreten|to enter, to join
 austreten|to leave (a club)
 vorkommen|to occur, to seem
-zunehmen|to increase, to gain weight
-abnehmen|to decrease, to lose weight
-wachsen|to grow
-steigen|to rise
-sinken|to sink, to fall
-fallen|to fall
-ziehen|to pull
 drücken|to press
-werfen|to throw
-fangen|to catch
 schützen|to protect
 retten|to save, to rescue
 verletzen|to injure
@@ -111,15 +57,8 @@ träumen|to dream
 vermuten|to assume, to suspect
 zweifeln|to doubt
 schätzen|to estimate, to value
-bedauern|to regret
 bewundern|to admire
 vertrauen|to trust
-verzeihen|to forgive
-versprechen|to promise
-erlauben|to allow
-verbieten|to forbid
-zwingen|to force
-raten|to advise, to guess
 warnen|to warn
 drohen|to threaten
 die Gelegenheit, -en|opportunity
@@ -153,8 +92,8 @@ der Stolz|pride
 die Hoffnung, -en|hope
 die Sorge, -n|worry
 der Stress|stress
-der Druck|pressure
-die Verantwortung|responsibility
+der Druck, ¨e|pressure
+die Verantwortung, -en|responsibility
 die Pflicht, -en|duty
 das Recht, -e|right, law
 die Freiheit, -en|freedom
@@ -168,12 +107,12 @@ der Misserfolg, -e|failure
 die Leistung, -en|performance, achievement
 die Anstrengung, -en|effort
 die Fähigkeit, -en|ability
-die Kenntnisse|knowledge, skills
+die Kenntnisse, ~|knowledge, skills
 das Wissen|knowledge
 die Bildung|education
-die Forschung|research
+die Forschung, -en|research
 die Wissenschaft, -en|science
-die Technik|technology
+die Technik, -en|technology
 die Technologie, -n|technology
 die Erfindung, -en|invention
 die Umwelt|environment
@@ -193,7 +132,7 @@ der Verkäufer, -|salesperson
 der Hersteller, -|manufacturer
 die Ware, -n|goods
 das Produkt, -e|product
-der Service|service
+der Service, -s|service
 die Qualität, -en|quality
 die Menge, -n|amount
 der Durchschnitt, -e|average
@@ -234,8 +173,8 @@ der Ausländer, -|foreigner
 der Einwanderer, -|immigrant
 die Integration|integration
 die Gleichberechtigung|equality
-die Medien|media
-die Werbung|advertising
+die Medien, ~|media
+die Werbung, -en|advertising
 das Fernsehen|television
 das Programm, -e|programme
 die Sendung, -en|broadcast
@@ -266,18 +205,18 @@ die Zukunft|future
 der Zeitpunkt, -e|point in time
 der Zeitraum, ¨e|period
 die Dauer|duration
-das Tempo|pace
+das Tempo, -s|pace
 die Pause, -n|break
 die Verspätung, -en|delay
 die Entfernung, -en|distance
 die Richtung, -en|direction
 die Strecke, -n|route, distance
 das Ausland|abroad
-der Zoll|customs
+der Zoll, ¨e|customs
 die Grenze, -n|border
 die Verbindung, -en|connection
 der Anschluss, ¨e|connection
-die Haltung|attitude
+die Haltung, -en|attitude
 die Ernährung|nutrition
 das Gewicht, -e|weight
 die Diät, -en|diet
@@ -288,11 +227,11 @@ die Vorspeise, -n|starter
 das Gericht, -e|dish
 das Getränk, -e|drink
 die Gaststätte, -n|restaurant, pub
-die Bedienung|service, waiter
+die Bedienung, -en|service, waiter
 das Trinkgeld, -er|tip
 die Wohngemeinschaft, -en|shared flat
 die Einrichtung, -en|furnishings, facility
-die Möbel|furniture
+die Möbel, ~|furniture
 das Gerät, -e|device
 die Maschine, -n|machine
 das Werkzeug, -e|tool
@@ -374,7 +313,6 @@ zuständig|responsible
 verantwortlich|responsible
 abhängig|dependent
 unabhängig|independent
-erfahren|experienced
 gewöhnlich|ordinary
 ehrlich|honest
 höflich|polite

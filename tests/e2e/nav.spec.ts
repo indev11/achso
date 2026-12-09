@@ -39,14 +39,17 @@ test.describe('simpler navigation', () => {
     await expect(app.getByLabel('Language you are learning')).toHaveCount(0);
   });
 
-  test('Today offers review first when cards were missed', async ({ app }) => {
+  test("Today's session: what is due first, then new cards", async ({ app }) => {
     await setCount(app, 2);
     await startBtn(app).click();
-    await playSession(app, [false, false]);
+    await playSession(app, [true, true]);
     await go(app, 'Home');
-    await expect(app.getByRole('heading', { name: '2 missed cards to review' })).toBeVisible();
-    await app.getByRole('button', { name: 'Continue →' }).click();
-    await expect(app.getByText('1 of 2')).toBeVisible();
+    await expect(app.getByRole('heading', { name: '8 new' })).toBeVisible();      // both cards come back tomorrow
+    await app.evaluate(() => { const k = 'deutsch.u.u1', s = JSON.parse(localStorage.getItem(k)!); for (const c of Object.values(s.cards) as { due?: number }[]) c.due = 0; localStorage.setItem(k, JSON.stringify(s)); });
+    await app.reload();
+    await expect(app.getByRole('heading', { name: '2 cards to review and 8 new' })).toBeVisible();
+    await app.getByRole('button', { name: 'Start', exact: true }).click();
+    await expect(app.getByText('1 of 10')).toBeVisible();
   });
 
   test('keyboard: digits switch, Escape goes back, Enter runs the main action, ? shows the keys', async ({ app, isMobile }) => {
@@ -64,7 +67,7 @@ test.describe('simpler navigation', () => {
     await expect(app.locator('dialog.help')).toHaveCount(0);   // gone from the page, not just closed: only then do keys work again
     await app.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
     await app.keyboard.press('Enter');
-    await expect(h1(app)).toHaveText('Study');
+    await expect(app.getByText('1 of 10')).toBeVisible();                // the main action on Today is the daily session
   });
 
   test('Escape closes a book or a drill without also leaving the screen', async ({ app, isMobile }) => {

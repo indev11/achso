@@ -45,6 +45,15 @@ export async function go(page: Page, name: Name) {
     await page.getByRole('menuitem', { name: 'Settings', exact: true }).click();
   } else await bar.getByRole('button', { name: main, exact: true }).click();
   for (const [group, button] of steps) await page.getByRole('group', { name: group }).getByRole('button', { name: button, exact: true }).click();
+  if (name === 'Study' || name === 'Revise') {                          // most tests use the custom card setup, which is folded under today's session
+    const own = page.locator('details.more');
+    if (!(await own.evaluate(d => (d as HTMLDetailsElement).open))) await own.locator('summary').click();
+  }
+  if (name === 'Words') {                                               // on phones the extra filters start folded
+    await expect(page.getByRole('group', { name: 'Library section' })).toBeVisible();
+    const more = page.locator('.ftoggle');
+    if (await more.isVisible() && await more.getAttribute('aria-expanded') !== 'true') await more.click();
+  }
   if (name === 'Progress') {
     const all = page.getByRole('button', { name: 'All progress' });
     if (await all.getAttribute('aria-expanded') !== 'true') await all.click();
@@ -52,7 +61,7 @@ export async function go(page: Page, name: Name) {
 }
 /** Call sites read nav(page, 'Words').click(). */
 export const nav = (page: Page, name: Name) => ({ click: () => go(page, name) });
-export const startBtn = (page: Page) => page.getByRole('button', { name: /^Start \d+ cards?$/ }).first();
+export const startBtn = (page: Page) => page.locator('details.more').getByRole('button', { name: /^Start \d+ cards?$/ });
 
 /** Set the "How many" amount (custom field commits on change). */
 export async function setCount(page: Page, n: number) {

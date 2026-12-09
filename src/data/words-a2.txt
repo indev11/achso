@@ -1,87 +1,33 @@
-dürfen|to be allowed to
-sollen|to be supposed to, should
 möchten|would like to
-lassen|to let, to leave
-gehören|to belong to
-bekommen|to get, to receive
 meinen|to mean, to think
-halten|to hold, to stop
 stellen|to put (upright), to place
 legen|to lay, to put down
 setzen|to set, to seat
-hängen|to hang
-beginnen|to begin
-anfangen|to start
-aufhören|to stop, to quit
 enden|to end
 folgen|to follow
-treffen|to meet
-besuchen|to visit
-einladen|to invite
-anrufen|to call (phone)
 telefonieren|to phone
 schicken|to send
-bestellen|to order
-bezahlen|to pay
-kosten|to cost
 verkaufen|to sell
-öffnen|to open
 benutzen|to use
 nutzen|to use, to utilize
-erklären|to explain
-erzählen|to tell, to narrate
 erinnern|to remind
-vergessen|to forget
-verlieren|to lose
-gewinnen|to win
 versuchen|to try
 probieren|to try, to taste
-entscheiden|to decide
 wählen|to choose, to vote
 wünschen|to wish
-hoffen|to hope
 freuen|to make happy, to be glad
 lachen|to laugh
 weinen|to cry
 lächeln|to smile
-sich fühlen|to feel
-sich waschen|to wash oneself
 sich anziehen|to get dressed
-aufstehen|to get up
-einkaufen|to shop
-kochen|to cook
 backen|to bake
 putzen|to clean
-aufräumen|to tidy up
-reisen|to travel
-fliegen|to fly
-ankommen|to arrive
-abfahren|to depart
-umsteigen|to change (trains)
-einsteigen|to get on
-aussteigen|to get off
-mitbringen|to bring along
-mitkommen|to come along
-zurückkommen|to come back
-abholen|to pick up
-passieren|to happen
-geschehen|to happen
-stattfinden|to take place
-gefallen|to please, to like
-schmecken|to taste
-riechen|to smell
 wehtun|to hurt
-brauchen|to need
 fehlen|to be missing
-regnen|to rain
-scheinen|to shine, to seem
 ändern|to change
 wechseln|to change, to exchange
-verbinden|to connect
 anmelden|to register
-ausfüllen|to fill in
 unterschreiben|to sign
-lernen|to learn
 üben|to practise
 wiederholen|to repeat
 prüfen|to check, to test
@@ -91,7 +37,7 @@ buchstabieren|to spell
 übersetzen|to translate
 die Reise, -n|journey, trip
 der Urlaub, -e|vacation, holiday
-die Ferien|school holidays
+die Ferien, ~|school holidays
 der Ausflug, ¨e|excursion
 das Ticket, -s|ticket
 die Fahrkarte, -n|ticket (transport)
@@ -128,18 +74,18 @@ das Pferd, -e|horse
 die Blume, -n|flower
 der Baum, ¨e|tree
 die Luft|air
-die Erde|earth, ground
-die Welt|world
+die Erde, -n|earth, ground
+die Welt, -en|world
 das Feuer, -|fire
-der Himmel|sky, heaven
+der Himmel, -|sky, heaven
 die Wolke, -n|cloud
 das Gewitter, -|thunderstorm
 die Temperatur, -en|temperature
-der Grad|degree
-der Sommer|summer
-der Winter|winter
-der Frühling|spring
-der Herbst|autumn
+der Grad, -e|degree
+der Sommer, -|summer
+der Winter, -|winter
+der Frühling, -e|spring
+der Herbst, -e|autumn
 die Jahreszeit, -en|season
 der Geburtstag, -e|birthday
 das Fest, -e|party, festival
@@ -155,7 +101,7 @@ die Verabredung, -en|date, arrangement
 die Gesundheit|health
 die Krankheit, -en|illness
 der Schmerz, -en|pain
-die Kopfschmerzen|headache
+die Kopfschmerzen, ~|headache
 das Fieber|fever
 die Erkältung, -en|cold (illness)
 der Husten|cough
@@ -165,7 +111,7 @@ das Rezept, -e|prescription, recipe
 die Praxis, Praxen|doctor's practice
 der Patient, -en|patient
 der Unfall, ¨e|accident
-die Hilfe|help
+die Hilfe, -n|help
 der Notfall, ¨e|emergency
 die Polizei|police
 der Körper, -|body
@@ -176,7 +122,7 @@ der Rücken, -|back
 der Bauch, ¨e|stomach, belly
 der Finger, -|finger
 das Herz, -en|heart
-die Zahnschmerzen|toothache
+die Zahnschmerzen, ~|toothache
 der Zahn, ¨e|tooth
 der Beruf, -e|profession
 die Firma, Firmen|company
@@ -227,11 +173,11 @@ der Unterschied, -e|difference
 der Fehler, -|mistake
 die Lösung, -en|solution
 der Plan, ¨e|plan
-die Erlaubnis|permission
+die Erlaubnis, -se|permission
 der Wunsch, ¨e|wish
 die Angst, ¨e|fear
 die Liebe|love
-die Freude|joy
+die Freude, -n|joy
 das Glück|luck, happiness
 das Leben, -|life
 der Tod|death
@@ -239,12 +185,12 @@ die Gesellschaft, -en|society
 die Regierung, -en|government
 das Gesetz, -e|law
 der Staat, -en|state
-die Wirtschaft|economy
+die Wirtschaft, -en|economy
 der Verkehr|traffic
 der Lärm|noise
 die Ruhe|quiet, peace
 der Müll|rubbish
-der Strom|electricity
+der Strom, ¨e|electricity
 die Heizung, -en|heating
 die Miete, -n|rent
 der Vermieter, -|landlord
@@ -253,7 +199,7 @@ die Treppe, -n|stairs
 der Aufzug, ¨e|elevator
 der Balkon, -e|balcony
 der Keller, -|cellar
-das Erdgeschoss|ground floor
+das Erdgeschoss, -e|ground floor
 der Schlüssel, -|key
 die Lampe, -n|lamp
 der Schrank, ¨e|cupboard, wardrobe
@@ -281,7 +227,7 @@ die Kasse, -n|checkout
 die Größe, -n|size
 die Farbe, -n|colour
 das Stück, -e|piece
-die Mitte|middle
+die Mitte, -n|middle
 das Ende, -n|end
 der Anfang, ¨e|beginning
 der Rest, -e|rest

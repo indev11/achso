@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5f5dc"/><stop offset="1" stop-color="#93dfab"/></linearGradient>
+<radialGradient id="ball" cx=".36" cy=".3" r=".8"><stop stop-color="#9beab4"/><stop offset=".55" stop-color="#3fc47c"/><stop offset="1" stop-color="#1f8751"/></radialGradient>
+<radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="floor"><stop stop-color="#1f8751" stop-opacity=".55"/><stop offset="1" stop-color="#1f8751" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="256" height="256" fill="url(#bg)"/>
+<ellipse cx="128" cy="226" rx="92" ry="22" fill="url(#floor)"/>
+<circle cx="101" cy="34" r="15" fill="url(#ball)"/><circle cx="97" cy="29" r="4" fill="#fff" opacity=".7"/><circle cx="155" cy="34" r="15" fill="url(#ball)"/><circle cx="151" cy="29" r="4" fill="#fff" opacity=".7"/>
+<path d="M128 58c56 0 90 34 90 82s-34 84-90 84-90-36-90-84 34-82 90-82z" fill="url(#ball)"/>
+<ellipse cx="90" cy="92" rx="38" ry="24" transform="rotate(-32 90 92)" fill="url(#shine)"/>
+<ellipse cx="98" cy="118" rx="8" ry="10.0" fill="#16213a"/><circle cx="102" cy="113" r="2.72" fill="#fff"/><ellipse cx="158" cy="118" rx="8" ry="10.0" fill="#16213a"/><circle cx="162" cy="113" r="2.72" fill="#fff"/><circle cx="97" cy="118" r="26" fill="#fff" fill-opacity=".16" stroke="#16213a" stroke-width="7"/><circle cx="159" cy="118" r="26" fill="#fff" fill-opacity=".16" stroke="#16213a" stroke-width="7"/><path d="M123 116q5 -7 10 0" fill="none" stroke="#16213a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 160q16 12 32 0" fill="none" stroke="#16213a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

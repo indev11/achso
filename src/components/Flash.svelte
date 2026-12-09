@@ -1,20 +1,31 @@
 <script lang="ts">
   import { DECKS, type Deck } from '../lib/data';
   import { S } from '../lib/store.svelte';
-  import { FILTERS, LEVEL_OPTIONS, basePool, isMissed, isStarred, levelValue, nSel, setLevel, shuf, startSession, status } from '../lib/study';
+  import { FILTERS, LEVEL_OPTIONS, dueCards, levelValue, newCards, nSel, setLevel, startSession, todaysSession } from '../lib/study';
+  import { plural } from '../lib/view';
   import { langOf } from '../lib/langs';
   import Seg from './Seg.svelte';
 
   const L = $derived(langOf(S.set.lang)), CODE = $derived(L.code.toUpperCase());
-  const base = $derived(basePool()), n = $derived(nSel());
-  const missed = $derived(base.filter(isMissed));
-  const unseen = $derived(base.filter(c => status(c) === 'New'));
-  const starred = $derived(base.filter(isStarred));
+  const n = $derived(nSel());
+  const due = $derived(dueCards().length), fresh = $derived(newCards().length), todo = $derived(todaysSession());
   const quick: (number | 'all')[] = [10, 20, 50, 'all'];
 </script>
 
 <div class="flashgrid">
-  <section class="panel cmd" aria-label="Flashcard setup">
+  <section class="panel cmd today" aria-label="Today's session">
+    <h2>Today's session</h2>
+    {#if todo.length}
+      <p class="muted">{due ? `${plural(due, 'card')} to review` : ''}{due && fresh ? ' and ' : ''}{fresh ? (due ? `${fresh} new` : plural(fresh, 'new card')) : ''}. Cards you miss come back a few cards later, and cards you know come back less and less often.</p>
+      <button class="btn primary block go" onclick={() => startSession(todo.map(c => c.id), { daily: true })}>Start {todo.length} card{todo.length > 1 ? 's' : ''}</button>
+    {:else}
+      <p class="muted">Nothing is due and today's new cards are done. Come back tomorrow, or choose your own cards below.</p>
+    {/if}
+  </section>
+
+  <details class="panel more" aria-label="Choose your own cards">
+    <summary>Choose your own cards</summary>
+    <div class="cmd">
     <div class="cmdrow">
       <label class="pick">Level
         <select value={levelValue()} onchange={e => setLevel(e.currentTarget.value)} aria-label="Level">
@@ -42,20 +53,10 @@
         </div></div>
     </div>
     {#if n}
-      <button class="btn primary block go" onclick={() => startSession()}>Start {n} card{n > 1 ? 's' : ''}</button>
+      <button class="btn block go" onclick={() => startSession()}>Start {n} card{n > 1 ? 's' : ''}</button>
     {:else}
       <p class="muted">No cards match. Try another level or set Cards to All.</p>
     {/if}
-  </section>
-
-  <aside class="panel quickp" aria-label="Quick start">
-    <h2>Quick start</h2>
-    <div class="qrow">
-      <button class="qs" onclick={() => startSession(shuf([...base]).slice(0, 10).map(c => c.id))} disabled={!base.length}>Random 10</button>
-      <button class="qs" onclick={() => startSession(missed.map(c => c.id))} disabled={!missed.length}>Missed <span>{missed.length}</span></button>
-      <button class="qs" onclick={() => startSession(unseen.slice(0, 10).map(c => c.id))} disabled={!unseen.length}>Next 10 new</button>
-      <button class="qs" onclick={() => startSession(starred.map(c => c.id))} disabled={!starred.length}>Starred <span>{starred.length}</span></button>
     </div>
-    <p class="muted small">{S.set.shuffle ? 'Random pick' : 'Most common first'} from {base.length} {DECKS.find(d => d[0] === S.set.deck)?.[1].toLowerCase()} at your level.</p>
-  </aside>
+  </details>
 </div>

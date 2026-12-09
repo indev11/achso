@@ -7,12 +7,12 @@ const settled = (p: Page) => p.waitForFunction(() => document.getAnimations().ev
 
 const TABS = ['Home', 'Study', 'Blind', 'Path', 'Read', 'Words', 'Progress', 'Settings'] as const;
 
-for (const theme of ['dark', 'oled', 'grey', 'light'] as const) {
+for (const theme of ['dark', 'light'] as const) {
   test.describe(`accessibility, ${theme} @a11y`, () => {
     test.beforeEach(async ({ app }) => {
       if (theme !== 'dark') {
         await nav(app, 'Appearance').click();
-        await app.getByRole('group', { name: 'Theme' }).getByRole('button', { name: { oled: 'OLED', grey: 'Grey', light: 'Light' }[theme], exact: true }).click();
+        await app.getByRole('group', { name: 'Theme' }).getByRole('button', { name: 'Light', exact: true }).click();
         await expect(app.locator('html')).toHaveAttribute('data-theme', theme);
         await nav(app, 'Study').click();
       }

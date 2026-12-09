@@ -8,8 +8,8 @@ This is a free project kept by one person. Expect an answer within about two wee
 
 ## What the app is allowed to do
 
-- **Windows:** captions capture what the PC is playing (not the microphone), and the lens takes a picture of the screen when you open it. Both stay on the PC. The web view runs under a content security policy that only allows the app's own scripts.
-- **Phones and web:** no camera, microphone, contacts or location. Network is used for audio files, optional sync and optional feedback.
+- **Windows:** the web view runs under a content security policy that only allows the app's own scripts.
+- **Phones and web:** no contacts or location. The camera is asked for only when you tap Scan QR code to pair sync, and the microphone only when you tap Say it on a card. Frames and recordings stay on the device in memory and are not saved or sent. Network is used for audio files, optional sync and optional feedback.
 - **Sync:** progress is encrypted on your device. The server stores a locked copy it cannot read, limits how many new copies one connection can create, and keeps only an hourly hash of your address for that limit.
 - **Updates (desktop):** update files are signed; the app refuses a file whose signature does not match.
 

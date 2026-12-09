@@ -10,7 +10,7 @@
   // Study: the course teaches in order, review goes back over cards, practice makes you produce the answer.
   const SUBS: [StudySub, string, string][] = [
     ['course', 'Course', 'Units in order: grammar, words, writing, a test'],
-    ['review', 'Review', 'Flashcards, missed and starred first'],
+    ['review', 'Review', "Today's session and your own cards"],
     ['practice', 'Practice', 'Translate, fill the blanks, dictation'],
   ];
   const MODES: [Mode, string][] = [['translate', 'Translate'], ['cloze', 'Fill the blanks'], ['dictation', 'Dictation']];

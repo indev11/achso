@@ -1,5 +1,6 @@
 import { kvGet, kvSet, kvRemove } from './kv';
 import { SYNC_URL } from './config';
+import { isDesktop } from './kv';
 import { profiles, progressPayload, applyPayload, profileFields, applyProfileFields, currentProfile } from './store.svelte';
 import { mergePayload, sameData, emptyPayload, type Payload, type Stamped } from './syncmerge';
 import { newKey, prettyKey, validKey, deriveKeys, seal, open } from './synccrypto';
@@ -12,6 +13,8 @@ function load(): Saved | null { try { const s = JSON.parse(kvGet(KEY) ?? 'null')
 const saved = load();
 
 export const available = !!SYNC_URL;
+/** Phones and phone browsers can read a pairing code with the camera; the computer shows one. */
+export const canScan = !!SYNC_URL && !isDesktop && !!globalThis.navigator?.mediaDevices?.getUserMedia;
 export const sync = $state({ key: saved?.key ?? '', profile: saved?.profile ?? '', last: saved?.last ?? 0, busy: false, msg: '', err: '' });
 let marks: Marks = saved?.marks ?? {};
 const persist = () => { try { kvSet(KEY, JSON.stringify({ key: sync.key, profile: sync.profile, last: sync.last, marks })); } catch { /* ignore */ } };

@@ -32,7 +32,6 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        globIgnores: ['bergamot/**'],                       // the translator is only for the Windows app
         // audio is cached the first time it plays; rangeRequests lets iOS Safari seek/stream from the cache
         runtimeCaching: [{
           urlPattern: /\/audio\/.*\.mp3$/,

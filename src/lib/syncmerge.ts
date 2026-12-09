@@ -1,7 +1,7 @@
 // Merging two copies of one learner. Progress only goes up (counts, passed units, pages read, stars), so "take the larger"
 // is safe: the result is the same whichever device merges first, and nothing is lost.
 // Name, picture and study settings can change either way, so for each of those the newest change wins.
-export interface CardRec { ok: number; no: number; last: 0 | 1 }
+export interface CardRec { ok: number; no: number; last: 0 | 1; due?: number; ivl?: number }
 export interface DayRec { n: number; nw?: number; sec?: number }
 export interface UnitRec { best: number; passed: boolean; steps?: Record<string, 1> }
 export interface Stamped { v: unknown; at: number }                     // at: when it was changed, 0 if never changed since sync began
@@ -19,7 +19,10 @@ export function mergePayload(a: Payload, b: Payload): Payload {
   for (const id of new Set([...Object.keys(a.cards), ...Object.keys(b.cards)])) {
     const x = a.cards[id], y = b.cards[id];
     if (!x || !y) { out.cards[id] = { ...(x ?? y) }; continue; }
-    out.cards[id] = { ok: max(x.ok, y.ok), no: max(x.no, y.no), last: (y.ok + y.no > x.ok + x.no ? y.last : x.last) };   // the side that has tried it more knows the latest result
+    // the side that has tried it more (then the one due later) knows the latest result and the schedule
+    const lead = y.ok + y.no > x.ok + x.no || (y.ok + y.no === x.ok + x.no && (y.due ?? 0) > (x.due ?? 0)) ? y : x, other = lead === x ? y : x;
+    const sched = lead.ivl !== undefined ? lead : other;
+    out.cards[id] = { ok: max(x.ok, y.ok), no: max(x.no, y.no), last: lead.last, ...(sched.ivl !== undefined ? { ivl: sched.ivl, due: sched.due } : {}) };
   }
   out.stars = { ...a.stars, ...b.stars };
   for (const d of new Set([...Object.keys(a.log), ...Object.keys(b.log)])) {

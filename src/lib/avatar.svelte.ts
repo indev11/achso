@@ -1,15 +1,17 @@
 import { kvGet, kvSet, kvRemove } from './kv';
 import type { Profile } from './store.svelte';
 
-// Profile pictures: ready-made ones in public/pfps (p1.jpg ...), or your own image or GIF. With none, the avatar shows your initial.
-export const PRESETS = Array.from({ length: 22 }, (_, i) => `p${i + 1}`);
-export const FEATURED = ['p1', 'p3', 'p8', 'p13', 'p21'];   // shown first; the rest are under More
+// Profile pictures: ready-made ones in public/pfps (p1.svg ...), or your own image or GIF. With none, the avatar shows your initial.
+export const PRESETS = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
 export const MAX_GIF = 600_000;
 const custom = $state<Record<string, string>>({});
 const key = (id: string) => `deutsch.av.${id}`;
 
+// versions up to 1.5 had 22 pictures: a saved p7 or later shows one of the six
+export const presetSrc = (name: string) => `${import.meta.env.BASE_URL}pfps/p${((Number(name.slice(1)) || 1) - 1) % PRESETS.length + 1}.svg`;
+
 export function avatarSrc(p: Profile): string | undefined {
-  if (p.avatar?.startsWith('preset:')) return `${import.meta.env.BASE_URL}pfps/${p.avatar.slice(7)}.jpg`;
+  if (p.avatar?.startsWith('preset:')) return presetSrc(p.avatar.slice(7));
   if (p.avatar === 'custom') {
     // runs while the screen is drawn, so it may only read: writing state here blanks the whole app
     try { return (custom[p.id] ?? kvGet(key(p.id))) || undefined; } catch { return undefined; }

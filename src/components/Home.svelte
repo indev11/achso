@@ -1,30 +1,21 @@
 <script lang="ts">
   import { CARDS } from '../lib/data';
   import { S, ui, prefs } from '../lib/store.svelte';
-  import { basePool, isMissed, isStarred, levelValue, LEVEL_OPTIONS, setLevel, resume, discard, shuf, startSession, status, streak, today } from '../lib/study';
+  import { dueCards, levelValue, LEVEL_OPTIONS, moreNew, newCards, setLevel, resume, discard, startSession, status, streak, today } from '../lib/study';
   import { UNITS } from '../lib/syllabus';
-  import { artOf, isLong, plural } from '../lib/view';
+  import { plural } from '../lib/view';
   import { langOf } from '../lib/langs';
   import { syncOn } from '../lib/sync.svelte';
   import { downloadBackup } from '../lib/backup';
-  import { count } from '../lib/motion';
-  import Flag from './Flag.svelte';
-  import Term from './Term.svelte';
-  import Spk from './Spk.svelte';
   import Progress from './Progress.svelte';
 
-  const L = $derived(langOf(S.set.lang)), CODE = $derived(L.code.toUpperCase());
+  const L = $derived(langOf(S.set.lang));
   const hi = $derived(L.greeting(new Date().getHours()));
-  const base = $derived(basePool());
-  const missed = $derived(base.filter(isMissed)), starred = $derived(base.filter(isStarred));
-  const words = $derived(CARDS.filter(c => c.deck === 'w' && S.set.levels.includes(c.lvl)));
-  const wod = $derived(words[today() % words.length]);
+  const due = $derived(dueCards()), fresh = $derived(newCards());
   const st = $derived(streak());
   const day = $derived(S.log[today()] ?? { n: 0 });
-  const mins = $derived(Math.round((day.sec ?? 0) / 60));
   const goalPct = $derived(S.set.goal ? Math.min(100, Math.round(100 * day.n / S.set.goal)) : 0);
-  const known = (cs: typeof CARDS) => cs.filter(c => status(c) === 'Known').length;
-  const knownAll = $derived(known(CARDS));
+  const knownAll = $derived(CARDS.filter(c => status(c) === 'Known').length);
   const activeDays = $derived(Object.values(S.log).filter(x => x.n > 0).length);
   let nudgeHidden = $state(false);
   const needsBackup = $derived(!nudgeHidden && !syncOn() && activeDays >= 3 && (!prefs.lastBackup || Date.now() - prefs.lastBackup > 14 * 864e5));
@@ -42,16 +33,15 @@
 
   const go = (mode: typeof ui.mode) => { ui.tab = 'study'; ui.study = 'practice'; ui.mode = mode; scrollTo(0, 0); };
   const openUnit = (lvl: string) => { ui.pathLvl = lvl; ui.tab = 'study'; ui.study = 'course'; scrollTo(0, 0); };
-  // ten or more missed cards are worth a round of their own; fewer still beat a new unit
-  const review = () => startSession(shuf(missed.map(c => c.id)).slice(0, 20));
-  const toReview = $derived(Math.min(20, missed.length));
+  const sessionIds = () => [...due.slice(0, 40), ...fresh].map(c => c.id);
+  const todo = $derived(due.length + fresh.length);
   let allProgress = $state(false);
 </script>
 
 <div class="home1">
   <header class="dh">
     <h1>{hi}.</h1>
-    <p class="status" aria-label="Course status"><i></i><span>{L.name} · {levelValue()} · {passed} of {UNITS.length} units{st ? ` · ${st} day streak` : ''}</span><i></i></p>
+    <p class="status" aria-label="Course status"><i></i><span>{L.name} · {levelValue()} · {passed} of {UNITS.length} units · {knownAll} cards known{st ? ` · ${st} day streak` : ''}</span><i></i></p>
     <div class="learning" role="group" aria-label="Course settings">
       <label class="pick">Level
         <select value={levelValue()} onchange={e => setLevel(e.currentTarget.value)} aria-label="Level">
@@ -77,45 +67,25 @@
             <h2>{plural(left, 'card')} left in your session</h2>
           </div>
           <div class="acts"><button class="btn primary" data-main onclick={resume}>Resume</button><button class="link red" onclick={discard}>Discard</button></div>
-        {:else if missed.length}
+        {:else if todo}
           <div class="h2l">
-            <span class="eyebrow">Review first</span>
-            <h2>{plural(toReview, 'missed card')} to review</h2>
+            <span class="eyebrow">Today's session</span>
+            <h2>{due.length ? plural(due.length, 'card') + ' to review' : ''}{due.length && fresh.length ? ' and ' : ''}{fresh.length ? (due.length ? `${fresh.length} new` : plural(fresh.length, 'new card')) : ''}</h2>
             {#if next}<button class="link" style="justify-self:start;padding:0" onclick={() => openUnit(next.lvl)}>Or continue {next.lvl} · Unit {next.n}</button>{/if}
           </div>
-          <div class="acts"><button class="btn primary" data-main onclick={review}>Continue →</button></div>
+          <div class="acts"><button class="btn primary" data-main onclick={() => startSession(sessionIds(), { daily: true })}>Start</button></div>
         {:else if next}
           <div class="h2l">
-            <span class="eyebrow">Next in the course · {next.stage}</span>
-            <h2>{next.lvl} · Unit {next.n}: {next.title}</h2>
-            <p class="muted">{next.sub}</p>
+            <span class="eyebrow">Done for today</span>
+            <h2>Nothing is due. Next in the course: {next.lvl} · Unit {next.n}</h2>
+            <p class="muted">{next.title}: {next.sub}</p>
           </div>
-          <div class="acts"><button class="btn primary" data-main onclick={() => openUnit(next.lvl)}>Continue →</button></div>
+          <div class="acts"><button class="btn primary" data-main onclick={() => openUnit(next.lvl)}>Open the unit</button><button class="link" onclick={() => startSession(moreNew().map(c => c.id), { daily: true })}>Learn {moreNew().length} more new cards</button></div>
         {:else}
           <div class="h2l"><span class="eyebrow">Course complete</span><h2>You passed every unit.</h2></div>
           <div class="acts"><button class="btn primary" data-main onclick={() => go('translate')}>Keep practising</button></div>
         {/if}
       </section>
-      <section class="qpanel" data-tour="quick" aria-label="Practise now">
-        <div class="qrow">
-          <button class="qs" onclick={() => startSession(shuf([...base]).slice(0, 10).map(c => c.id))} disabled={!base.length}>Random 10</button>
-          <button class="qs" onclick={() => startSession(missed.map(c => c.id))} disabled={!missed.length}>Missed <span>{missed.length}</span></button>
-          <button class="qs" onclick={() => startSession(starred.map(c => c.id))} disabled={!starred.length}>Starred <span>{starred.length}</span></button>
-        </div>
-      </section>
-      <div class="strip" aria-label="Totals">
-        <div><b use:count={knownAll}></b><span>cards known</span></div>
-        <div><b use:count={st}></b><span>day streak</span></div>
-        <div><b>{passed}<small>/{UNITS.length}</small></b><span>units passed</span></div>
-        <div><b use:count={mins}></b><span>min today</span></div>
-      </div>
-    </div>
-    <div class="paper {artOf(wod)} hero-card wod">
-      <span class="cap">Word of the day</span><span class="lang"><Flag code={L.code} /></span>
-      <div class="term" class:long={isLong(wod)}><Term c={wod} /></div>
-      {#if wod.pl}<div class="pl">Plural <span class="pn">{wod.pl}</span></div>{/if}
-      <div class="mean">{wod.en}</div>
-      <div class="spks"><Spk c={wod} lang="target" /><Spk c={wod} lang="en" /></div>
     </div>
   </div>
 

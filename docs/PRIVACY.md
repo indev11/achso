@@ -12,22 +12,17 @@ Achso has no account, no analytics and no ads. Your profile and progress are not
 
 Unless you turn on sync, your data stays on your device. Settings has a button to save a backup file and one to restore it. Backups are manual. If you clear your browser data, uninstall, or Safari evicts the storage of a site that is not added to the Home Screen, the data is gone unless you saved a backup.
 
-## Live captions and screen lens (Windows)
+## Microphone and camera
 
-- **Captions** listen to what the PC is playing, not to the microphone. The sound is turned into text on your PC and thrown away. It is never recorded or uploaded.
-- **The transcript** lives in memory until you close the app or start again. It is written to disk only if you press *Save transcript*.
-- **The lens** takes one picture of your main screen when you open it, keeps it in memory, and forgets it when you close the lens.
-- **Separate from the course.** Live translation does not read or change your study progress, and nothing from it is synced.
-- **Language models** are kept in `%APPDATA%\com.learnrealquick.app\models\`. The Live page can delete them.
-- Captioning a call or a stream may need the other people's agreement where you live. Ask first.
+- **Say it** (the button on a card) opens the microphone only while you hold a recording of up to 6 seconds. The recording stays in memory, plays back once next to the German clip, and is dropped when the card changes. It is never saved or uploaded. If you refuse the permission, nothing is recorded and the rest of the app works as before.
+- **Scan QR code** (sync pairing, phone) opens the camera only on that screen. Frames are read on the device and not kept.
 
 ## What goes over the network
 
 - The browser version downloads the app and the audio from wherever it is hosted. The host sees an ordinary web request, including your IP address, as with any website.
 - The Windows app asks GitHub for `latest.json` at start and every few hours to look for a newer version. No data about you is included. Update files are signed and only installed if the signature matches.
-- When you press *Download* on the Live page, the Windows app fetches the language models from GitHub (speech) and Mozilla (translation) and checks every file against a fixed fingerprint. Like any download, those hosts see your IP address. Nothing else is sent.
 - Links in the reader's free-sources list open external sites in your browser, only when you click them.
-- Optional: **sync between your devices.** If you turn it on, your name, profile picture, study settings and progress are locked on your device with a key only you have, and the locked copy is stored on a small server (Cloudflare). The server cannot read it and there is no account or email. You can delete the online copy any time in Settings, Sync.
+- Optional: **sync between your devices.** If you turn it on, your name, profile picture, study settings and progress are locked on your device with a key only you have, and the locked copy is stored on a small server (Cloudflare). The server cannot read it and there is no account or email. You can delete the online copy any time in Settings, Sync. To pair a phone you can scan a QR code that holds your key; the camera picture is read on the phone and never saved or sent, and anyone who scans your code can read your synced data.
 - Optional: **feedback.** If you send a bug report or idea from Settings, your message, the optional contact you type, the app version and your device type go to the same Cloudflare server and are copied into the developer's private Discord channel. Nothing about your progress or name. Reports are kept until the developer deletes them; ask through the feedback form to have yours removed.
 - To limit abuse, the server keeps a hash of your connection (not the address itself) with a counter, and removes it after the hour has passed.
 - The iPhone and Android apps contain the course audio, so studying needs no network at all.
@@ -43,4 +38,4 @@ Optional accounts and friends or groups are planned. If they are built they will
 
 Open an issue at <https://github.com/indev11/achso/issues>. Security problems: see [SECURITY.md](../SECURITY.md).
 
-Last changed: 8 December 2026.
+Last changed: 9 December 2026.

@@ -36,9 +36,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libssl-dev libgtk-3-dev
       - run: npm ci
-      - name: Speech runtime and voice model (checksum checked)
-        if: startsWith(matrix.os, 'windows')
-        run: python tools/fetch_voice.py
       - uses: tauri-apps/tauri-action@v0
         env:
           VITE_SYNC_URL: ${{ vars.SYNC_URL }}
@@ -51,7 +48,7 @@ jobs:
           releaseBody: |
             Windows installer: Achso_*_x64-setup.exe (unsigned: Windows SmartScreen will warn).
             Android: Achso_*.apk. iPhone: Achso_*.ipa, through AltStore.
-            New in the Windows app: live German captions over any video, and a screen lens. Both download their language models once.
+            New: a daily session built from what is due, review that spaces itself, and a phone pairing code you scan.
             Linux (.deb, .AppImage) and macOS (.dmg) builds are experimental and have not been tested yet.
             See the changelog in Settings → App → What's new.
           releaseDraft: false

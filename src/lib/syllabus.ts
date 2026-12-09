@@ -94,7 +94,7 @@ export const UNITS: Unit[] = [];
 for (const lvl of LV) {
   const at = (d: string) => CARDS.filter(c => c.deck === d && c.lvl === lvl);
   const words = at('w'), verbs = at('v'), phrases = at('p');
-  const count = Math.max(1, Math.ceil(words.length / 20));
+  const count = Math.max(1, Math.ceil(words.length / 20), (NOTES[lvl] ?? []).length);   // every grammar note gets a unit
   const slice = <T,>(a: T[], k: number) => a.slice(Math.round((a.length * k) / count), Math.round((a.length * (k + 1)) / count));
   const notes = NOTES[lvl] ?? [];
   // spread the notes evenly over the level's units (never bunched at the start)

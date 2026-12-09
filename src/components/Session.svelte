@@ -1,6 +1,8 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
   import { ui, S } from '../lib/store.svelte';
+  import { synonymsOf } from '../lib/data';
+  import { examplesOf } from '../lib/examples';
   import { cur, flip, mark, undo, pause, toggleStar, isStarred } from '../lib/study';
   import { sayBoth, stop } from '../lib/audio';
   import { artOf, isLong, CHECK, CROSS } from '../lib/view';
@@ -9,7 +11,9 @@
   import Spk from './Spk.svelte';
   import Forms from './Forms.svelte';
   import Flag from './Flag.svelte';
-  import { check, type Verdict } from '../lib/answer';
+  import Pl from './Pl.svelte';
+  import { check, articleSlip, type Verdict } from '../lib/answer';
+  import Shadow from './Shadow.svelte';
 
   const SPEEDS = [0.6, 0.8, 1, 1.2];
   onDestroy(stop);
@@ -21,10 +25,13 @@
   const starred = $derived(isStarred(c));
 
   // type mode: you type the answer, the app checks it, Enter moves on with the suggested mark
-  const typing = $derived(S.set.mode === 'type' || !!s.test || !!s.write);
+  // in today's session a card you have met before is typed, so you cannot just tell yourself "got it"; a brand-new card is shown first
+  const typing = $derived(S.set.mode === 'type' || !!s.test || !!s.write || (!!s.daily && !!S.cards[c.id]));
   let typed = $state(''), verdict = $state<Verdict | null>(null);
   $effect(() => { void s.done; typed = ''; verdict = null; });
-  const expected = $derived(target ? c.en : c.say);
+  const expected = $derived(target ? c.en : [c.say, ...synonymsOf(c)].join(';'));
+  const slip = $derived(verdict === 'close' && !target ? articleSlip(typed, c.say) : null);
+  const example = $derived(verdict && verdict !== 'right' ? examplesOf(c, 1)[0] : undefined);
   function submit() { if (s.rev) return; verdict = check(typed, expected); flip(); }
   const focusIn = (n: HTMLElement) => { n.focus({ preventScroll: true }); };
   const VERDICT = { right: 'Correct', close: 'Almost, check the spelling', wrong: 'Not quite' };
@@ -84,7 +91,7 @@
       </div>
       <div class="face back paper {artOf(c)}" inert={!s.rev}>
         <span class="lang"><Flag code={L.code} /><Flag code="en" /></span>
-        {#if verdict}<div class="verdict v-{verdict}" role="status">{VERDICT[verdict]}{typed.trim() ? ` · you typed “${typed.trim()}”` : ''}</div>{/if}
+        {#if verdict}<div class="verdict v-{verdict}" role="status">{slip ? `Right word, check the article: ${c.say}` : VERDICT[verdict]}{typed.trim() ? ` · you typed “${typed.trim()}”` : ''}</div>{/if}
         <button class="star" aria-pressed={starred} aria-label={starred ? 'Remove star' : 'Star this card to practise it later'} onclick={() => toggleStar(c)}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>
         </button>
@@ -92,11 +99,13 @@
           <Forms {c} big />
         {:else}
           <div class="term" class:long><Term {c} /></div>
-          {#if c.pl}<div class="pl" title="Plural ending (¨ = umlaut)">Plural <span class="pn">{c.pl}</span></div>{/if}
+          <Pl {c} />
         {/if}
         <div class="mean" class:long>{c.en}</div>
         {#if c.note}<span class="note">{c.note}</span>{/if}
+        {#if example}<p class="ex1"><span lang={S.set.lang}>{example.say}</span><br><span class="muted">{example.en}</span></p>{/if}
         <div class="spks"><Spk {c} lang="target" /><Spk {c} lang="en" /></div>
+        {#if s.rev}<Shadow {c} />{/if}
       </div>
     </div>
   {/key}

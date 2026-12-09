@@ -1,7 +1,7 @@
 import { kvGet, kvSet, kvRemove } from './kv';
-import type { Deck } from './data';
+import { ALIAS, type Deck } from './data';
 import { forgetAvatar, pictureOf, usePicture } from './avatar.svelte';
-import type { Payload, DayRec } from './syncmerge';
+import type { Payload, DayRec, CardRec } from './syncmerge';
 
 export interface Settings {
   lang: string; levels: string[]; count: number | 'all'; shuffle: boolean; filter: string; dir: 'target-en' | 'en-target' | 'mixed';
@@ -12,16 +12,16 @@ export interface Settings {
 // per day: n = cards studied, nw = cards seen for the first time, sec = seconds spent in sessions
 export interface Day { n: number; nw?: number; sec?: number }
 export interface UnitResult { best: number; passed: boolean; steps?: Record<string, 1> }
-export interface Progress { cards: Record<string, { ok: number; no: number; last: 0 | 1 }>; stars: Record<string, 1>; log: Record<number, Day>; set: Settings; path: Record<string, UnitResult>; read: Record<string, number> }
-export interface Answer { id: string; prev?: { ok: number; no: number; last: 0 | 1 }; first: boolean; dir: 'target-en' | 'en-target' }
+export interface Progress { cards: Record<string, CardRec>; stars: Record<string, 1>; log: Record<number, Day>; set: Settings; path: Record<string, UnitResult>; read: Record<string, number> }
+export interface Answer { id: string; prev?: CardRec; first: boolean; dir: 'target-en' | 'en-target'; retry?: boolean; req?: number }
 export interface Session {
-  q: string[]; total: number; done: number; got: number; missed: string[]; res: (0 | 1 | undefined)[]; hist: Answer[]; sec: number;
-  rev: boolean; dir: 'target-en' | 'en-target'; unit?: string; test?: boolean; write?: boolean; step?: 'learn' | 'write';
+  q: string[]; total: number; first?: number; done: number; got: number; missed: string[]; res: (0 | 1 | undefined)[]; hist: Answer[]; sec: number;
+  rev: boolean; dir: 'target-en' | 'en-target'; unit?: string; test?: boolean; write?: boolean; daily?: boolean; step?: 'learn' | 'write';
 }
 export interface Profile { id: string; name: string; avatar?: string }   // avatar: 'custom' (the picture itself is kept under deutsch.av.<id>)
-export type Theme = 'dark' | 'oled' | 'grey' | 'light' | 'system';
+export type Theme = 'dark' | 'light' | 'system';
 // Three places: Today (what to do now), Study (course, review, practice) and Library (words, reader). Settings sits behind the profile.
-export type Tab = 'home' | 'live' | 'study' | 'library' | 'settings';   // 'live' only in the Windows app
+export type Tab = 'home' | 'study' | 'library' | 'settings';
 export type StudySub = 'course' | 'review' | 'practice';
 export type LibrarySub = 'words' | 'read';
 export type Mode = 'translate' | 'cloze' | 'dictation';
@@ -31,13 +31,20 @@ const PKEY = 'deutsch.profiles', TKEY = 'deutsch.theme', BKEY = 'deutsch.backup'
 const userKey = (id: string) => `deutsch.u.${id}`, sessKey = (id: string) => `deutsch.s.${id}`;
 const def = (): Progress => ({ cards: {}, stars: {}, log: {}, path: {}, read: {}, set: { lang: 'de', levels: ['A1'], count: 20, shuffle: true, filter: 'all', dir: 'mixed', auto: true, autoEn: true, rate: 1, deck: 'w', goal: 20, mode: 'flip', bdir: 'en-target', bmode: 'bank', cmode: 'choose' } });
 
+/** Cards that were merged into another (a word that is also a verb) keep their progress under the new id. */
+function moveAliases(cards: Record<string, CardRec>, stars: Record<string, 1>) {
+  for (const [from, to] of Object.entries(ALIAS)) {
+    const a = cards[from]; if (a) { const b = cards[to]; if (!b || b.ok + b.no < a.ok + a.no) cards[to] = a; delete cards[from]; }
+    if (stars[from]) { stars[to] = 1; delete stars[from]; }
+  }
+}
 const normDir = (d: string): Settings['dir'] => (d === 'de-en' ? 'target-en' : d === 'en-de' ? 'en-target' : d) as Settings['dir'];
 function loadProgress(id: string): Progress {
   try {
     const s = JSON.parse(kvGet(userKey(id)) ?? (id === 'u1' ? kvGet(LEGACY) : null) ?? 'null');
     if (s?.cards) {
       for (const k in s.cards) if (s.cards[k].ok === undefined) delete s.cards[k];
-      const set = { ...def().set, ...s.set }; set.dir = normDir(set.dir);
+      const set = { ...def().set, ...s.set }; set.dir = normDir(set.dir); moveAliases(s.cards, s.stars ??= {});
       return { ...def(), ...s, set };
     }
   } catch { /* first run or blocked storage */ }
@@ -58,7 +65,8 @@ export const S: Progress = $state(loadProgress(profiles.current));
 const OKEY = 'deutsch.onboarded', TOKEY = 'deutsch.toured';
 try { if (kvGet(OKEY) === null && (kvGet(PKEY) || kvGet(LEGACY))) { kvSet(OKEY, '1'); kvSet(TOKEY, '1'); } } catch { /* blocked storage */ }
 export const prefs = $state<{ theme: Theme; lastBackup: number; persisted: boolean | null; onboarded: boolean; toured: boolean; zoom: number; motion: 'auto' | 'reduce'; hints: boolean }>({
-  theme: (kvGet(TKEY) as Theme) || 'dark', lastBackup: +(kvGet(BKEY) ?? 0), persisted: null, onboarded: kvGet(OKEY) === '1', toured: kvGet(TOKEY) === '1',
+  theme: ((t: string | null) => (t === 'light' || t === 'system' ? t : 'dark'))(kvGet(TKEY)),   // the old OLED and Grey themes are now Dark
+  lastBackup: +(kvGet(BKEY) ?? 0), persisted: null, onboarded: kvGet(OKEY) === '1', toured: kvGet(TOKEY) === '1',
   zoom: +(kvGet('deutsch.zoom') ?? 1) || 1, motion: kvGet('deutsch.motion') === 'reduce' ? 'reduce' : 'auto', hints: kvGet('deutsch.hints') !== '0',
 });
 export function setToured(v: boolean) { prefs.toured = v; try { kvSet(TOKEY, v ? '1' : '0'); } catch { /* ignore */ } }
@@ -117,7 +125,7 @@ export function progressPayload(): Payload {
   const x = $state.snapshot(S) as Progress;
   return { v: 1, cards: x.cards, stars: x.stars, log: x.log as Record<string, DayRec>, path: x.path, read: x.read as Record<string, number> };
 }
-export function applyPayload(p: Payload) { S.cards = p.cards; S.stars = p.stars; S.log = p.log as Progress['log']; S.path = p.path; S.read = p.read as Progress['read']; }
+export function applyPayload(p: Payload) { moveAliases(p.cards, p.stars); S.cards = p.cards; S.stars = p.stars; S.log = p.log as Progress['log']; S.path = p.path; S.read = p.read as Progress['read']; }
 export const resetProgress = () => { replaceProgress(def()); ui.sess = null; ui.sum = null; };
 
 export const currentProfile = () => profiles.list.find(p => p.id === profiles.current) ?? profiles.list[0];

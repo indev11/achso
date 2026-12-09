@@ -5,8 +5,7 @@
   // A short, skippable walk through the real screen. Steps whose element is not on screen are dropped.
   const ALL = [
     ['nav', 'Find your way', 'Study has the course, review and practice. Library has the word list and the reader.'],
-    ['continue', 'Your next step', 'Today always shows what to do next: your paused session, cards to review or the next unit.'],
-    ['quick', 'Practise now', 'Quick starts: ten random cards, the ones you missed, or your starred ones.'],
+    ['continue', 'Your next step', 'Today has one button: cards that are due, then a few new ones. Cards you know come back less and less often.'],
   ] as const;
   let steps = $state<(typeof ALL)[number][]>([]), i = $state(0), box = $state({ x: 0, y: 0, w: 0, h: 0 }), W = $state(innerWidth), H = $state(innerHeight);
   const el = (k: string) => [...document.querySelectorAll<HTMLElement>(`[data-tour=${k}]`)].find(e => e.getBoundingClientRect().width > 0);

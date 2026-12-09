@@ -5,7 +5,6 @@ landing/fonts/
 src-tauri/icons/
 src-tauri/gen/
 test-results/
-legacy/
 src/data/
 graphify-out/
 public/*.png

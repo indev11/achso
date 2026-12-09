@@ -1,29 +1,12 @@
-abwägen|to weigh up
-anprangern|to denounce
-ansprechen|to address
-aufdecken|to uncover
-ausschöpfen|to exhaust, to make full use of
 befürworten|to support, to advocate
 beheben|to remedy
-beschönigen|to gloss over
-bewirken|to cause, to bring about
-einräumen|to concede
 entgegenwirken|to counteract
-erörtern|to discuss in detail
-hinterfragen|to question
-hinnehmen|to accept, to put up with
 konfrontieren|to confront
 relativieren|to put into perspective
 revidieren|to revise
 sanieren|to renovate, to restructure
 schildern|to depict, to describe
-untermauern|to underpin
-veranschaulichen|to illustrate
 verdeutlichen|to clarify
-verkörpern|to embody
-vermitteln|to convey, to mediate
-verschärfen|to intensify, to tighten
-vorantreiben|to push forward
 zuspitzen|to come to a head
 die Abgrenzung, -en|demarcation
 die Ambivalenz|ambivalence
@@ -61,15 +44,15 @@ der Einwand, ¨e|objection
 der Gegenpol, -e|counterpart
 der Grundstein, -e|foundation stone
 der Kompromiss, -e|compromise
-der Konsens|consensus
+der Konsens, -e|consensus
 der Missbrauch, ¨e|abuse
 der Missstand, ¨e|grievance, abuse
 der Rückschlag, ¨e|setback
-der Stellenwert|significance, status
+der Stellenwert, -e|significance, status
 der Umbruch, ¨e|upheaval
-der Verzicht|renunciation
+der Verzicht, -e|renunciation
 der Vorbehalt, -e|reservation
-der Zwiespalt|dilemma, conflict
+der Zwiespalt, -e|dilemma, conflict
 das Dilemma, -s|dilemma
 das Gefälle, -|gradient, disparity
 das Spannungsfeld, -er|area of tension
@@ -180,7 +163,7 @@ die Chancengleichheit|equal opportunities
 die Ausgrenzung, -en|exclusion
 die Zivilgesellschaft|civil society
 das Ehrenamt, ¨er|voluntary position
-das Engagement|commitment, involvement
+das Engagement, -s|commitment, involvement
 das Gemeinwohl|common good
 der Zusammenhalt|cohesion
 die Solidarität|solidarity
@@ -201,18 +184,18 @@ die Unschuldsvermutung|presumption of innocence
 das Plädoyer, -s|plea, closing argument
 der Freispruch, ¨e|acquittal
 die Verjährung|statute of limitations
-die Schuld|guilt, debt
-der Vorsatz|intent
+die Schuld, -en|guilt, debt
+der Vorsatz, ¨e|intent
 die Fahrlässigkeit|negligence
 die Ordnungswidrigkeit, -en|administrative offence
 die Straftat, -en|criminal offence
 der Straftäter, -|offender
 die Strafverfolgung|prosecution
 die Ermittlung, -en|investigation
-der Verdacht|suspicion
+der Verdacht, ¨e|suspicion
 die Beschlagnahmung, -en|seizure
 die Abschiebung, -en|deportation
-das Asyl|asylum
+das Asyl, -e|asylum
 der Flüchtling, -e|refugee
 die Staatsangehörigkeit, -en|nationality
 die Einbürgerung, -en|naturalisation
@@ -339,14 +322,14 @@ der Neid|envy
 der Groll|resentment
 die Rücksichtnahme|consideration
 der Anstand|decency
-die Etikette|etiquette
-der Umgang|dealings, handling
+die Etikette, -n|etiquette
+der Umgang, ¨e|dealings, handling
 das Auftreten|demeanour
-die Ausstrahlung|charisma, aura
+die Ausstrahlung, -en|charisma, aura
 das Ansehen|reputation
-der Ruf|reputation
+der Ruf, -e|reputation
 das Prestige|prestige
-die Würde|dignity
+die Würde, -n|dignity
 die Schlüsselrolle, -n|key role
 die Vorreiterrolle, -n|pioneering role
 die Vorbildfunktion, -en|role-model function
@@ -363,7 +346,7 @@ das Hindernis, -se|obstacle
 der Engpass, ¨e|bottleneck
 die Notlage, -n|plight, emergency
 die Zwangslage, -n|predicament
-die Misere|plight, mess
+die Misere, -n|plight, mess
 der Fehlschlag, ¨e|failure
 das Scheitern|failure
 das Versäumnis, -se|omission, failing
@@ -385,8 +368,8 @@ die Entschärfung|defusing
 die Annäherung, -en|rapprochement
 die Verständigung|communication, understanding
 die Versöhnung|reconciliation
-die Vermittlung|mediation
-die Schlichtung|arbitration
+die Vermittlung, -en|mediation
+die Schlichtung, -en|arbitration
 die Absage, -n|refusal, cancellation
 die Zusage, -n|acceptance, promise
 die Zumutung, -en|imposition
@@ -422,7 +405,7 @@ das Ideal, -e|ideal
 der Grundwert, -e|fundamental value
 die Moral|morality
 die Ethik|ethics
-das Gewissen|conscience
+das Gewissen, -|conscience
 die Weltanschauung, -en|world view, ideology
 die Ideologie, -n|ideology
 die Utopie, -n|utopia
@@ -434,7 +417,7 @@ die Unsicherheit, -en|uncertainty
 die Willkür|arbitrariness
 die Unverhältnismäßigkeit|disproportion
 das Ungleichgewicht, -e|imbalance
-das Gleichgewicht|balance
+das Gleichgewicht, -e|balance
 die Angemessenheit|appropriateness
 die Zweckmäßigkeit|expediency
 die Wirksamkeit|effectiveness
