@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Known holes in what ships
+        run: |
+          npm audit --omit=dev
+          cargo install cargo-audit --locked
+          # Ignored on purpose, look again when tauri-plugin-sql moves to a newer sqlx:
+          #   RUSTSEC-2026-0459 SQLite: needs a crafted database already planted in the app's own data folder
+          #   RUSTSEC-2023-0071 rsa: listed in the lock file by sqlx's MySQL driver, which is never built
+          cargo audit --file src-tauri/Cargo.lock --ignore RUSTSEC-2026-0459 --ignore RUSTSEC-2023-0071
+      - run: npm run check
+      - run: npx vitest run
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright test

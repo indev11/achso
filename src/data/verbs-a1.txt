@@ -1,0 +1,62 @@
+sein|to be|war|ist gewesen
+haben|to have|hatte|hat gehabt
+werden|to become|wurde|ist geworden
+können|can, to be able to|konnte|hat gekonnt
+müssen|must, to have to|musste|hat gemusst
+wollen|to want|wollte|hat gewollt
+dürfen|may, to be allowed to|durfte|hat gedurft
+sollen|should, to be supposed to|sollte|hat gesollt
+mögen|to like|mochte|hat gemocht
+gehen|to go, to walk|ging|ist gegangen
+kommen|to come|kam|ist gekommen
+sehen|to see|sah|hat gesehen
+geben|to give|gab|hat gegeben
+nehmen|to take|nahm|hat genommen
+essen|to eat|aß|hat gegessen
+trinken|to drink|trank|hat getrunken
+schlafen|to sleep|schlief|hat geschlafen
+lesen|to read|las|hat gelesen
+schreiben|to write|schrieb|hat geschrieben
+sprechen|to speak|sprach|hat gesprochen
+fahren|to drive, to go|fuhr|ist gefahren
+laufen|to run, to walk|lief|ist gelaufen
+helfen|to help|half|hat geholfen
+finden|to find|fand|hat gefunden
+bleiben|to stay|blieb|ist geblieben
+stehen|to stand|stand|hat gestanden
+sitzen|to sit|saß|hat gesessen
+liegen|to lie, to be located|lag|hat gelegen
+wissen|to know (a fact)|wusste|hat gewusst
+denken|to think|dachte|hat gedacht
+bringen|to bring|brachte|hat gebracht
+kennen|to know (someone)|kannte|hat gekannt
+heißen|to be called|hieß|hat geheißen
+tun|to do|tat|hat getan
+singen|to sing|sang|hat gesungen
+anfangen|to begin|fing an|hat angefangen
+aufstehen|to get up|stand auf|ist aufgestanden
+anrufen|to call (phone)|rief an|hat angerufen
+mitkommen|to come along|kam mit|ist mitgekommen
+einladen|to invite|lud ein|hat eingeladen
+machen|to do, to make|machte|hat gemacht
+arbeiten|to work|arbeitete|hat gearbeitet
+lernen|to learn|lernte|hat gelernt
+spielen|to play|spielte|hat gespielt
+kaufen|to buy|kaufte|hat gekauft
+wohnen|to live (reside)|wohnte|hat gewohnt
+brauchen|to need|brauchte|hat gebraucht
+sagen|to say|sagte|hat gesagt
+fragen|to ask|fragte|hat gefragt
+antworten|to answer|antwortete|hat geantwortet
+hören|to hear, to listen|hörte|hat gehört
+öffnen|to open|öffnete|hat geöffnet
+kochen|to cook|kochte|hat gekocht
+leben|to live (be alive)|lebte|hat gelebt
+suchen|to look for|suchte|hat gesucht
+besuchen|to visit|besuchte|hat besucht
+bezahlen|to pay|bezahlte|hat bezahlt
+warten|to wait|wartete|hat gewartet
+zeigen|to show|zeigte|hat gezeigt
+reisen|to travel|reiste|ist gereist
+einkaufen|to shop|kaufte ein|hat eingekauft
+aufmachen|to open (up)|machte auf|hat aufgemacht

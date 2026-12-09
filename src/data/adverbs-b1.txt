@@ -1,0 +1,44 @@
+offensichtlich|obviously|adverb
+unverzüglich|immediately|adverb
+grundsätzlich|basically, in principle|adverb
+im Grunde|basically|adverb
+hauptsächlich|mainly|adverb
+ausschließlich|exclusively|adverb
+möglicherweise|possibly|adverb
+vermutlich|presumably|adverb
+keinesfalls|by no means|adverb
+keineswegs|not at all|adverb
+allmählich|gradually|adverb
+schrittweise|step by step|adverb
+vorübergehend|temporarily|adverb
+dauerhaft|permanently|adverb
+nach und nach|little by little|adverb
+im Voraus|in advance|adverb
+rechtzeitig|in time|adverb
+zudem|moreover|connector
+obendrein|on top of that|connector
+demnach|according to that|connector
+ansonsten|otherwise|connector
+andernfalls|otherwise, if not|connector
+stattdessen|instead|connector
+immerhin|at least, after all|connector
+letztendlich|ultimately|adverb
+zweifellos|undoubtedly|adverb
+womöglich|possibly|adverb
+sozusagen|so to speak|adverb
+beziehungsweise|or rather, respectively|connector
+insbesondere|in particular|adverb
+vor allem|above all|adverb
+beispielsweise|for example|adverb
+hingegen|on the other hand|connector
+derzeit|currently|time
+momentan|at the moment|time
+zurzeit|currently|time
+künftig|in future|time
+vorerst|for now|time
+plötzlich|suddenly|adverb
+schließlich|eventually, after all|adverb
+eigentlich|actually, basically|adverb
+tatsächlich|actually, indeed|adverb
+wahrscheinlich|probably|adverb
+

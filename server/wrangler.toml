@@ -1,0 +1,13 @@
+name = "lrq-sync"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# After `npx wrangler d1 create lrq-sync`, paste the database_id it prints here.
+[[d1_databases]]
+binding = "DB"
+database_name = "lrq-sync"
+database_id = "19095754-fa85-48d4-9421-3d98fe697f11"
+
+# Optional: restrict which sites may call the server (comma separated). The default allows this project's pages and the desktop app.
+# [vars]
+# ALLOWED_ORIGINS = "https://indev11.github.io,http://localhost:5173"

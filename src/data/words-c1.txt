@@ -1,0 +1,462 @@
+abwägen|to weigh up
+anprangern|to denounce
+ansprechen|to address
+aufdecken|to uncover
+ausschöpfen|to exhaust, to make full use of
+befürworten|to support, to advocate
+beheben|to remedy
+beschönigen|to gloss over
+bewirken|to cause, to bring about
+einräumen|to concede
+entgegenwirken|to counteract
+erörtern|to discuss in detail
+hinterfragen|to question
+hinnehmen|to accept, to put up with
+konfrontieren|to confront
+relativieren|to put into perspective
+revidieren|to revise
+sanieren|to renovate, to restructure
+schildern|to depict, to describe
+untermauern|to underpin
+veranschaulichen|to illustrate
+verdeutlichen|to clarify
+verkörpern|to embody
+vermitteln|to convey, to mediate
+verschärfen|to intensify, to tighten
+vorantreiben|to push forward
+zuspitzen|to come to a head
+die Abgrenzung, -en|demarcation
+die Ambivalenz|ambivalence
+die Auseinandersetzung, -en|debate, confrontation
+die Bandbreite, -n|range
+die Befugnis, -se|authority, power
+die Beharrlichkeit|persistence
+die Benachteiligung, -en|disadvantage
+die Bilanz, -en|balance, outcome
+die Brisanz|explosiveness
+die Differenzierung, -en|differentiation
+die Dringlichkeit|urgency
+die Ernüchterung|disillusionment
+die Gesetzmäßigkeit, -en|regularity, law
+die Gewichtung, -en|weighting
+die Inanspruchnahme|use, claim
+die Kluft, ¨e|gap, chasm
+die Legitimität|legitimacy
+die Nuance, -n|nuance
+die Rechtfertigung, -en|justification
+die Schnittstelle, -n|interface
+die Sensibilität|sensitivity
+die Tragweite|scope, significance
+die Umwälzung, -en|upheaval
+die Verflechtung, -en|interconnection
+die Verhältnismäßigkeit|proportionality
+die Verknappung|scarcity
+die Wechselwirkung, -en|interaction
+der Anspruch, ¨e|claim, demand
+der Ausgleich, -e|balance, compensation
+der Befund, -e|finding, diagnosis
+der Beweggrund, ¨e|motive
+der Diskurs, -e|discourse
+der Einwand, ¨e|objection
+der Gegenpol, -e|counterpart
+der Grundstein, -e|foundation stone
+der Kompromiss, -e|compromise
+der Konsens|consensus
+der Missbrauch, ¨e|abuse
+der Missstand, ¨e|grievance, abuse
+der Rückschlag, ¨e|setback
+der Stellenwert|significance, status
+der Umbruch, ¨e|upheaval
+der Verzicht|renunciation
+der Vorbehalt, -e|reservation
+der Zwiespalt|dilemma, conflict
+das Dilemma, -s|dilemma
+das Gefälle, -|gradient, disparity
+das Spannungsfeld, -er|area of tension
+das Selbstverständnis|self-image
+das Vorhaben, -|project, plan
+das Zugeständnis, -se|concession
+abstrakt|abstract
+aufschlussreich|revealing
+augenscheinlich|apparent
+bedenklich|questionable, worrying
+beiläufig|casual, incidental
+bündig|concise
+differenziert|nuanced
+eindringlich|urgent, insistent
+eloquent|eloquent
+fadenscheinig|flimsy
+folgenschwer|momentous
+gravierend|serious, grave
+heikel|delicate, tricky
+hinreichend|sufficient
+irreführend|misleading
+maßgeblich|decisive
+mühsam|laborious
+nachvollziehbar|comprehensible
+naheliegend|obvious
+schlüssig|conclusive
+stichhaltig|valid, sound
+tiefgreifend|far-reaching
+unerlässlich|essential
+unmissverständlich|unmistakable
+vielschichtig|multi-layered
+widersprüchlich|contradictory
+zwangsläufig|inevitable
+zweifelhaft|dubious
+ausgewogen|balanced
+kontrovers|controversial
+pauschal|blanket, sweeping
+prägnant|concise, succinct
+subtil|subtle
+ohnehin|anyway
+mitunter|sometimes
+gleichsam|as it were
+allenfalls|at most
+geschweige denn|let alone
+nichtsdestotrotz|nonetheless
+vielmehr|rather
+zusehends|visibly
+fortan|henceforth
+seinerzeit|at that time
+bislang|so far
+hierzulande|in this country
+die Errungenschaft, -en|achievement
+die Gegebenheit, -en|circumstance, given condition
+die Rahmenbedingung, -en|general conditions
+der Handlungsbedarf|need for action
+der Handlungsspielraum, ¨e|scope for action
+der Spielraum, ¨e|leeway
+die Reichweite, -n|reach, range
+die Mehrdeutigkeit, -en|ambiguity
+die Widersprüchlichkeit, -en|inconsistency
+der Dissens, -e|disagreement
+die Grauzone, -n|grey area
+der Paradigmenwechsel, -|paradigm shift
+der Strukturwandel|structural change
+die Kehrtwende, -n|U-turn
+die Trendwende, -n|turnaround
+der Anstieg, -e|rise
+der Einbruch, ¨e|slump, collapse
+der Aufschwung, ¨e|upswing, boom
+der Abschwung, ¨e|downturn
+die Rezession, -en|recession
+die Konjunktur, -en|economic cycle
+die Marktwirtschaft|market economy
+die Wertschöpfung|value creation
+die Wettbewerbsfähigkeit|competitiveness
+das Bruttoinlandsprodukt, -e|gross domestic product
+das Haushaltsdefizit, -e|budget deficit
+die Staatsverschuldung|national debt
+die Haushaltskonsolidierung|fiscal consolidation
+die Steuerhinterziehung|tax evasion
+die Steuerlast|tax burden
+die Subvention, -en|subsidy
+die Umverteilung|redistribution
+die Ungleichheit, -en|inequality
+die Armutsgrenze, -n|poverty line
+die Sozialleistung, -en|social benefit
+der Sozialstaat, -en|welfare state
+der Fachkräftemangel|skilled-labour shortage
+die Arbeitsmarktpolitik|labour market policy
+der Tarifvertrag, ¨e|collective agreement
+die Gewerkschaft, -en|trade union
+der Aufsichtsrat, ¨e|supervisory board
+der Vorstand, ¨e|executive board
+die Geschäftsführung, -en|management
+der Aktionär, -e|shareholder
+die Beteiligung, -en|participation, stake
+die Fusion, -en|merger
+die Insolvenz, -en|insolvency
+der Konkurs, -e|bankruptcy
+die Abfindung, -en|severance pay
+die Entlassung, -en|dismissal
+die Beförderung, -en|promotion
+die Fluktuation|turnover (staff)
+die Work-Life-Balance|work-life balance
+die Gleichstellung|equality (of the sexes)
+die Teilhabe|participation, inclusion
+die Chancengleichheit|equal opportunities
+die Ausgrenzung, -en|exclusion
+die Zivilgesellschaft|civil society
+das Ehrenamt, ¨er|voluntary position
+das Engagement|commitment, involvement
+das Gemeinwohl|common good
+der Zusammenhalt|cohesion
+die Solidarität|solidarity
+die Obrigkeit, -en|authorities
+die Gewaltenteilung|separation of powers
+die Rechtsstaatlichkeit|rule of law
+der Rechtsstaat, -en|state under the rule of law
+die Gesetzesvorlage, -n|bill
+die Novelle, -n|amendment
+die Verordnung, -en|ordinance, decree
+die Richtlinie, -n|directive, guideline
+die Gerichtsbarkeit|jurisdiction
+die Instanz, -en|instance
+die Berufung, -en|appeal, calling
+die Revision, -en|appeal on points of law
+die Beweislast|burden of proof
+die Unschuldsvermutung|presumption of innocence
+das Plädoyer, -s|plea, closing argument
+der Freispruch, ¨e|acquittal
+die Verjährung|statute of limitations
+die Schuld|guilt, debt
+der Vorsatz|intent
+die Fahrlässigkeit|negligence
+die Ordnungswidrigkeit, -en|administrative offence
+die Straftat, -en|criminal offence
+der Straftäter, -|offender
+die Strafverfolgung|prosecution
+die Ermittlung, -en|investigation
+der Verdacht|suspicion
+die Beschlagnahmung, -en|seizure
+die Abschiebung, -en|deportation
+das Asyl|asylum
+der Flüchtling, -e|refugee
+die Staatsangehörigkeit, -en|nationality
+die Einbürgerung, -en|naturalisation
+die Parallelgesellschaft, -en|parallel society
+der Populismus|populism
+der Extremismus|extremism
+die Radikalisierung|radicalisation
+die Propaganda|propaganda
+die Desinformation, -en|disinformation
+die Falschmeldung, -en|false report, fake news
+die Manipulation, -en|manipulation
+die Zensur, -en|censorship
+die Pressefreiheit|freedom of the press
+die Meinungsbildung|opinion formation
+die Meinungsvielfalt|diversity of opinion
+die Medienlandschaft|media landscape
+die Auflage, -n|circulation, condition
+die Recherche, -n|research, investigation
+der Leitartikel, -|editorial
+der Kommentator, -en|commentator
+die Glaubwürdigkeit|credibility
+die Objektivität|objectivity
+die Voreingenommenheit|bias
+die Stimmungsmache|stirring up sentiment
+die Empörung|outrage
+die Sensationslust|sensationalism
+die Überwachung, -en|surveillance
+die Privatsphäre|privacy
+die Cyberkriminalität|cybercrime
+die Verschlüsselung, -en|encryption
+der Algorithmus, Algorithmen|algorithm
+die Vernetzung, -en|networking
+die Automatisierung|automation
+der Datensatz, ¨e|data set
+die Rechenleistung, -en|computing power
+die Anwendungsmöglichkeit, -en|application possibility
+die Entwicklungsstufe, -n|stage of development
+der Durchbruch, ¨e|breakthrough
+der Forschungsstand|state of research
+die Hypothese, -n|hypothesis
+die Schlussfolgerung, -en|conclusion
+die Beobachtung, -en|observation
+die Kausalität|causality
+die Korrelation, -en|correlation
+die Stichprobe, -n|sample
+der Mittelwert, -e|mean, average
+die Abweichung, -en|deviation
+die Varianz, -en|variance
+die Genauigkeit|accuracy
+die Störung, -en|disturbance, disorder
+die Gentechnik|genetic engineering
+das Erbgut|genetic material
+der Klimaschutz|climate protection
+die Anpassung, -en|adaptation
+der Ausstoß|emissions, output
+die Emission, -en|emission
+der Artenschutz|species protection
+die Artenvielfalt|biodiversity
+das Ökosystem, -e|ecosystem
+die Rodung, -en|clearing, deforestation
+die Abholzung, -en|deforestation
+die Überfischung|overfishing
+die Ressourcenknappheit|scarcity of resources
+die Kreislaufwirtschaft|circular economy
+der Atomausstieg|nuclear phase-out
+die Energiewende|energy transition
+die Gesundheitsversorgung|healthcare provision
+das Gesundheitswesen|healthcare system
+die Krankenkasse, -n|health insurance fund
+die Vorerkrankung, -en|pre-existing condition
+die Nebenwirkung, -en|side effect
+die Genesung|recovery
+die Rehabilitation|rehabilitation
+die Prävention|prevention
+die Vorbeugung|prevention
+die Erkrankung, -en|illness, disease
+die Epidemie, -n|epidemic
+die Ansteckung, -en|infection
+die Abhängigkeit, -en|dependence
+die Überforderung|excessive demands
+die Erschöpfung|exhaustion
+die Belastbarkeit|resilience
+das Wohlbefinden|well-being
+die Bildungslandschaft|education landscape
+die Chancengerechtigkeit|equity of opportunity
+die Schulpflicht|compulsory schooling
+die Lehrkraft, ¨e|teacher
+die Schlüsselqualifikation, -en|key skill
+die Eigenverantwortung|personal responsibility
+die Leistungsbereitschaft|willingness to perform
+die Auffassungsgabe|grasp, comprehension
+die Wissbegierde|thirst for knowledge
+die Vorlesung, -en|lecture
+die Abhandlung, -en|treatise
+die Dissertation, -en|doctoral thesis
+die Fachliteratur|specialist literature
+das Fachgebiet, -e|field of expertise
+die Fachkenntnis, -se|expertise
+der Hintergedanke, -n|ulterior motive
+die Gesinnung, -en|attitude, conviction
+die Mentalität, -en|mentality
+die Gepflogenheit, -en|custom, habit
+das Selbstwertgefühl|self-esteem
+die Selbstständigkeit|independence, self-employment
+die Eigeninitiative|initiative
+die Verlässlichkeit|reliability
+die Aufrichtigkeit|sincerity
+die Überheblichkeit|arrogance
+die Bescheidenheit|modesty
+die Großzügigkeit|generosity
+die Gleichgültigkeit|indifference
+die Zurückhaltung|reticence, restraint
+die Besonnenheit|prudence
+die Entschlossenheit|determination
+die Zuversicht|confidence, optimism
+die Skepsis|scepticism
+die Verzweiflung|despair
+die Verbitterung|bitterness
+die Wehmut|wistfulness
+die Sehnsucht, ¨e|longing
+die Genugtuung|satisfaction
+die Missgunst|envy, resentment
+der Neid|envy
+der Groll|resentment
+die Rücksichtnahme|consideration
+der Anstand|decency
+die Etikette|etiquette
+der Umgang|dealings, handling
+das Auftreten|demeanour
+die Ausstrahlung|charisma, aura
+das Ansehen|reputation
+der Ruf|reputation
+das Prestige|prestige
+die Würde|dignity
+die Schlüsselrolle, -n|key role
+die Vorreiterrolle, -n|pioneering role
+die Vorbildfunktion, -en|role-model function
+der Auslöser, -|trigger
+die Triebfeder, -n|driving force
+die Wurzel, -n|root
+der Ursprung, ¨e|origin
+die Ausgangslage, -n|initial situation
+die Begleiterscheinung, -en|side effect, accompaniment
+die Kehrseite, -n|downside, flip side
+der Stolperstein, -e|stumbling block
+der Hemmschuh, -e|impediment
+das Hindernis, -se|obstacle
+der Engpass, ¨e|bottleneck
+die Notlage, -n|plight, emergency
+die Zwangslage, -n|predicament
+die Misere|plight, mess
+der Fehlschlag, ¨e|failure
+das Scheitern|failure
+das Versäumnis, -se|omission, failing
+das Versagen|failure
+die Unterlassung, -en|omission
+die Verfehlung, -en|misdemeanour
+die Fehlentwicklung, -en|undesirable development
+die Fehleinschätzung, -en|misjudgement
+die Verharmlosung, -en|trivialisation
+die Verklärung|idealisation
+die Beschönigung, -en|glossing over
+die Verzerrung, -en|distortion
+die Verallgemeinerung, -en|generalisation
+die Vereinfachung, -en|simplification
+die Zuspitzung, -en|escalation, sharpening
+die Eskalation, -en|escalation
+die Verschärfung, -en|tightening, aggravation
+die Entschärfung|defusing
+die Annäherung, -en|rapprochement
+die Verständigung|communication, understanding
+die Versöhnung|reconciliation
+die Vermittlung|mediation
+die Schlichtung|arbitration
+die Absage, -n|refusal, cancellation
+die Zusage, -n|acceptance, promise
+die Zumutung, -en|imposition
+die Anmaßung, -en|presumption
+die Einmischung, -en|interference
+die Bevormundung, -en|paternalism
+die Beeinträchtigung, -en|impairment
+die Zustimmung, -en|approval
+die Ablehnung, -en|rejection
+der Vorwurf, ¨e|reproach, accusation
+die Beschuldigung, -en|accusation
+die Begründung, -en|reasoning, justification
+die Argumentation, -en|argumentation
+der Beleg, -e|evidence, proof
+der Nachweis, -e|proof, verification
+die Überprüfung, -en|review, check
+die Bewertung, -en|evaluation
+die Einschätzung, -en|assessment
+die Beurteilung, -en|assessment
+die Abwägung, -en|weighing up
+die Unterscheidung, -en|distinction
+die Gegenüberstellung, -en|comparison, juxtaposition
+die Zuordnung, -en|assignment, classification
+die Einordnung, -en|classification
+die Auslegung, -en|interpretation
+die Deutung, -en|interpretation
+die Sichtweise, -n|point of view
+die Denkweise, -n|way of thinking
+das Weltbild, -er|worldview
+das Menschenbild, -er|view of humanity
+das Leitbild, -er|guiding principle
+das Ideal, -e|ideal
+der Grundwert, -e|fundamental value
+die Moral|morality
+die Ethik|ethics
+das Gewissen|conscience
+die Weltanschauung, -en|world view, ideology
+die Ideologie, -n|ideology
+die Utopie, -n|utopia
+die Illusion, -en|illusion
+die Täuschung, -en|deception
+die Enttäuschung, -en|disappointment
+die Ungewissheit|uncertainty
+die Unsicherheit, -en|uncertainty
+die Willkür|arbitrariness
+die Unverhältnismäßigkeit|disproportion
+das Ungleichgewicht, -e|imbalance
+das Gleichgewicht|balance
+die Angemessenheit|appropriateness
+die Zweckmäßigkeit|expediency
+die Wirksamkeit|effectiveness
+die Wirtschaftlichkeit|profitability, efficiency
+die Effizienz|efficiency
+die Praktikabilität|practicability
+die Machbarkeit|feasibility
+die Umsetzung, -en|implementation
+die Durchführung, -en|execution
+die Verwirklichung, -en|realisation
+die Bewältigung|coping, mastering
+die Abwicklung|handling, processing
+die Verknüpfung, -en|link, linking
+die Wechselbeziehung, -en|interrelation
+die Eigenart, -en|peculiarity
+die Besonderheit, -en|special feature
+das Merkmal, -e|characteristic
+das Kennzeichen, -|identifying feature
+das Kriterium, Kriterien|criterion
+der Maßstab, ¨e|standard, benchmark
+die Norm, -en|norm
+die Schwelle, -n|threshold
+der Grenzwert, -e|limit value
+der Richtwert, -e|guideline value
+die Obergrenze, -n|upper limit

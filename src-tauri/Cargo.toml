@@ -1,0 +1,40 @@
+[package]
+name = "learnrealquick"
+version = "1.5.0"
+description = "Achso: learn German from A1 to C1"
+license = "MIT"
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "learnrealquick_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+tauri-plugin-process = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-updater = "2"
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1
+strip = true
+
+# live captions are Windows only: system sound capture and voice detection (run tools/fetch_voice.py first)
+[target.'cfg(windows)'.dependencies]
+wasapi = "0.28"
+ureq = "2.12"
+tar = "0.4"
+bzip2 = "0.4"
+sha2 = "0.10"
+windows = { version = "0.62", features = ["Win32_Graphics_Gdi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging", "Media_Ocr", "Graphics_Imaging", "Security_Cryptography", "Storage_Streams", "Foundation_Collections", "Globalization"] }
+sherpa-onnx = { version = "=2.0.3", default-features = false, features = ["shared"] }

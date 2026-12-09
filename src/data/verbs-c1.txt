@@ -1,0 +1,97 @@
+abwägen|to weigh up|wog ab|hat abgewogen
+abschneiden|to cut off, to perform|schnitt ab|hat abgeschnitten
+anerkennen|to recognise, to acknowledge|erkannte an|hat anerkannt
+aufbrechen|to set off, to break open|brach auf|ist aufgebrochen
+ausbrechen|to break out|brach aus|ist ausgebrochen
+ausweichen|to evade|wich aus|ist ausgewichen
+befehlen|to command|befahl|hat befohlen
+beschließen|to decide, to resolve|beschloss|hat beschlossen
+einbringen|to contribute|brachte ein|hat eingebracht
+eingreifen|to intervene|griff ein|hat eingegriffen
+entsprechen|to correspond to|entsprach|hat entsprochen
+entziehen|to withdraw|entzog|hat entzogen
+erlöschen|to go out, to expire|erlosch|ist erloschen
+erweisen|to prove|erwies|hat erwiesen
+gedeihen|to thrive|gedieh|ist gediehen
+nachgeben|to give in|gab nach|hat nachgegeben
+überwinden|to overcome|überwand|hat überwunden
+umgehen|to avoid, to bypass|umging|hat umgangen
+unterliegen|to be subject to, to lose|unterlag|ist unterlegen
+verbergen|to hide|verbarg|hat verborgen
+vergeben|to forgive, to award|vergab|hat vergeben
+verkennen|to misjudge|verkannte|hat verkannt
+verschweigen|to conceal|verschwieg|hat verschwiegen
+vollziehen|to carry out|vollzog|hat vollzogen
+widerstehen|to resist|widerstand|hat widerstanden
+beitreten|to join|trat bei|ist beigetreten
+beibringen|to teach, to bring about|brachte bei|hat beigebracht
+verwerfen|to reject, to discard|verwarf|hat verworfen
+sich abfinden mit|to come to terms with|fand sich ab|hat sich abgefunden
+absehen von|to refrain from|sah ab|hat abgesehen
+abstreiten|to deny|stritt ab|hat abgestritten
+anfechten|to contest, to challenge|focht an|hat angefochten
+anknüpfen an|to build on, to pick up|knüpfte an|hat angeknüpft
+aufdecken|to uncover|deckte auf|hat aufgedeckt
+aufgreifen|to take up (a topic)|griff auf|hat aufgegriffen
+aufrechterhalten|to maintain, to uphold|erhielt aufrecht|hat aufrechterhalten
+aufschieben|to postpone|schob auf|hat aufgeschoben
+ausklammern|to exclude, to leave aside|klammerte aus|hat ausgeklammert
+ausloten|to sound out, to explore|lotete aus|hat ausgelotet
+ausschöpfen|to exhaust, to make full use of|schöpfte aus|hat ausgeschöpft
+ausgrenzen|to exclude, to marginalize|grenzte aus|hat ausgegrenzt
+anheben|to raise, to increase|hob an|hat angehoben
+anprangern|to denounce|prangerte an|hat angeprangert
+bekräftigen|to reaffirm|bekräftigte|hat bekräftigt
+beschönigen|to gloss over|beschönigte|hat beschönigt
+bewerkstelligen|to manage, to bring about|bewerkstelligte|hat bewerkstelligt
+beanstanden|to object to, to complain about|beanstandete|hat beanstandet
+beeinträchtigen|to impair, to affect negatively|beeinträchtigte|hat beeinträchtigt
+bemängeln|to criticize, to find fault with|bemängelte|hat bemängelt
+beschwichtigen|to placate|beschwichtigte|hat beschwichtigt
+bezichtigen|to accuse (of)|bezichtigte|hat bezichtigt
+begünstigen|to favour, to facilitate|begünstigte|hat begünstigt
+belegen|to prove, to document|belegte|hat belegt
+bezwecken|to aim at, to intend|bezweckte|hat bezweckt
+durchsetzen|to enforce, to push through|setzte durch|hat durchgesetzt
+einräumen|to concede|räumte ein|hat eingeräumt
+einschränken|to restrict, to limit|schränkte ein|hat eingeschränkt
+einwenden|to object|wandte ein|hat eingewandt
+einbüßen|to lose, to forfeit|büßte ein|hat eingebüßt
+entkräften|to refute, to invalidate|entkräftete|hat entkräftet
+erörtern|to discuss in detail|erörterte|hat erörtert
+erschließen|to open up, to develop|erschloss|hat erschlossen
+erschweren|to make more difficult|erschwerte|hat erschwert
+gewähren|to grant|gewährte|hat gewährt
+gutheißen|to approve of|hieß gut|hat gutgeheißen
+heraufbeschwören|to conjure up, to provoke|beschwor herauf|hat heraufbeschworen
+hinterfragen|to question, to scrutinize|hinterfragte|hat hinterfragt
+nachvollziehen|to understand, to follow|vollzog nach|hat nachvollzogen
+offenbaren|to reveal|offenbarte|hat offenbart
+resultieren aus|to result from|resultierte|ist resultiert
+umsetzen|to implement, to put into practice|setzte um|hat umgesetzt
+unterlassen|to refrain from, to omit|unterließ|hat unterlassen
+unterstellen|to insinuate, to assume (wrongly)|unterstellte|hat unterstellt
+untermauern|to underpin, to substantiate|untermauerte|hat untermauert
+veranschaulichen|to illustrate|veranschaulichte|hat veranschaulicht
+verdrängen|to displace; to repress|verdrängte|hat verdrängt
+verharmlosen|to play down|verharmloste|hat verharmlost
+verkörpern|to embody|verkörperte|hat verkörpert
+verleihen|to award, to lend (quality)|verlieh|hat verliehen
+vernachlässigen|to neglect|vernachlässigte|hat vernachlässigt
+verschärfen|to intensify, to tighten|verschärfte|hat verschärft
+versäumen|to miss, to neglect|versäumte|hat versäumt
+verstoßen gegen|to violate, to infringe|verstieß|hat verstoßen
+vorantreiben|to push forward|trieb voran|hat vorangetrieben
+vorwerfen|to reproach, to accuse of|warf vor|hat vorgeworfen
+zugrunde liegen|to underlie, to be the basis of|lag zugrunde|hat zugrunde gelegen
+zurückhalten|to hold back|hielt zurück|hat zurückgehalten
+sich anmaßen|to presume, to take upon oneself|maßte sich an|hat sich angemaßt
+sich auszeichnen durch|to be characterized by|zeichnete sich aus|hat sich ausgezeichnet
+sich beschränken auf|to limit oneself to|beschränkte sich|hat sich beschränkt
+sich berufen auf|to invoke, to refer to|berief sich|hat sich berufen
+sich bewähren|to prove one's worth|bewährte sich|hat sich bewährt
+sich widersetzen|to resist, to oppose|widersetzte sich|hat sich widersetzt
+sich abzeichnen|to emerge, to loom|zeichnete sich ab|hat sich abgezeichnet
+sich zuspitzen|to escalate, to come to a head|spitzte sich zu|hat sich zugespitzt
+sich niederschlagen in|to be reflected in|schlug sich nieder|hat sich niedergeschlagen
+sich erübrigen|to be unnecessary|erübrigte sich|hat sich erübrigt

@@ -1,0 +1,17 @@
+# anna-a1 | Anna und der Hund | A1 | anna
+Das ist Anna. || This is Anna.
+Anna wohnt in Berlin. || Anna lives in Berlin.
+Sie hat einen Hund. || She has a dog.
+Der Hund heißt Max. || The dog is called Max.
+Max ist klein und braun. || Max is small and brown.
+
+Jeden Morgen geht Anna mit Max spazieren. || Every morning Anna goes for a walk with Max.
+Sie gehen in den Park. || They go to the park.
+Max läuft schnell. || Max runs fast.
+Anna ruft: „Max, komm hier!“ || Anna calls: "Max, come here!"
+Max kommt zu Anna. || Max comes to Anna.
+
+Dann kauft Anna ein Brot. || Then Anna buys some bread.
+Zu Hause bekommt Max ein Stück Wurst. || At home Max gets a piece of sausage.
+Max ist glücklich. || Max is happy.
+Anna ist auch glücklich. || Anna is happy too.

@@ -1,0 +1,94 @@
+abnehmen|to lose weight, to decrease|nahm ab|hat abgenommen
+annehmen|to accept, to assume|nahm an|hat angenommen
+ausgeben|to spend|gab aus|hat ausgegeben
+beitragen|to contribute|trug bei|hat beigetragen
+bestehen|to pass, to exist|bestand|hat bestanden
+beweisen|to prove|bewies|hat bewiesen
+bieten|to offer|bot|hat geboten
+binden|to tie|band|hat gebunden
+eintreten|to enter, to join|trat ein|ist eingetreten
+entstehen|to arise|entstand|ist entstanden
+erhalten|to receive|erhielt|hat erhalten
+erscheinen|to appear|erschien|ist erschienen
+ertragen|to bear|ertrug|hat ertragen
+erfahren|to learn, to find out|erfuhr|hat erfahren
+gelten|to be valid|galt|hat gegolten
+greifen|to grab|griff|hat gegriffen
+hängen|to hang|hing|hat gehangen
+heben|to lift|hob|hat gehoben
+klingen|to sound|klang|hat geklungen
+leiden|to suffer|litt|hat gelitten
+leihen|to lend, to borrow|lieh|hat geliehen
+lügen|to lie, to tell a lie|log|hat gelogen
+messen|to measure|maß|hat gemessen
+reiten|to ride|ritt|ist geritten
+riechen|to smell|roch|hat gerochen
+schaffen|to create, to manage|schuf|hat geschaffen
+schieben|to push|schob|hat geschoben
+schweigen|to be silent|schwieg|hat geschwiegen
+sinken|to sink|sank|ist gesunken
+sterben|to die|starb|ist gestorben
+streiten|to argue|stritt|hat gestritten
+teilnehmen|to take part|nahm teil|hat teilgenommen
+unterbrechen|to interrupt|unterbrach|hat unterbrochen
+unternehmen|to undertake|unternahm|hat unternommen
+verbieten|to forbid|verbot|hat verboten
+verlassen|to leave|verließ|hat verlassen
+verschwinden|to disappear|verschwand|ist verschwunden
+verzeihen|to forgive|verzieh|hat verziehen
+vorschlagen|to suggest|schlug vor|hat vorgeschlagen
+wiegen|to weigh|wog|hat gewogen
+zwingen|to force|zwang|hat gezwungen
+sich entschuldigen für|to apologize for|entschuldigte sich|hat sich entschuldigt
+sich beschweren über|to complain about|beschwerte sich|hat sich beschwert
+sich bewerben um|to apply for|bewarb sich|hat sich beworben
+sich interessieren für|to be interested in|interessierte sich|hat sich interessiert
+sich ärgern über|to be annoyed about|ärgerte sich|hat sich geärgert
+sich vorstellen|to introduce oneself; to imagine|stellte sich vor|hat sich vorgestellt
+sich entscheiden|to decide|entschied sich|hat sich entschieden
+sich verabreden|to arrange to meet|verabredete sich|hat sich verabredet
+sich verlieben in|to fall in love with|verliebte sich|hat sich verliebt
+sich konzentrieren auf|to concentrate on|konzentrierte sich|hat sich konzentriert
+sich gewöhnen an|to get used to|gewöhnte sich|hat sich gewöhnt
+sich kümmern um|to take care of|kümmerte sich|hat sich gekümmert
+sich verspäten|to be late|verspätete sich|hat sich verspätet
+sich verändern|to change|veränderte sich|hat sich verändert
+sich erholen|to recover, to relax|erholte sich|hat sich erholt
+sich unterhalten über|to chat about|unterhielt sich|hat sich unterhalten
+sich bedanken für|to say thanks for|bedankte sich|hat sich bedankt
+sich vorbereiten auf|to prepare for|bereitete sich vor|hat sich vorbereitet
+sich erkundigen nach|to enquire about|erkundigte sich|hat sich erkundigt
+sich ernähren|to eat (a diet)|ernährte sich|hat sich ernährt
+warten auf|to wait for|wartete|hat gewartet
+denken an|to think of|dachte|hat gedacht
+sprechen über|to talk about|sprach|hat gesprochen
+träumen von|to dream of|träumte|hat geträumt
+glauben an|to believe in|glaubte|hat geglaubt
+lachen über|to laugh at|lachte|hat gelacht
+hoffen auf|to hope for|hoffte|hat gehofft
+fragen nach|to ask about|fragte|hat gefragt
+bitten um|to ask for|bat|hat gebeten
+danken für|to thank for|dankte|hat gedankt
+gehören zu|to be part of|gehörte|hat gehört
+abhängen von|to depend on|hing ab|hat abgehangen
+bestehen aus|to consist of|bestand|hat bestanden
+aufpassen auf|to look after, to watch out for|passte auf|hat aufgepasst
+achten auf|to pay attention to|achtete|hat geachtet
+verzichten auf|to do without|verzichtete|hat verzichtet
+sorgen für|to provide for, to take care of|sorgte|hat gesorgt
+aufhören|to stop|hörte auf|hat aufgehört
+stattfinden|to take place|fand statt|hat stattgefunden
+vorhaben|to plan, to intend|hatte vor|hat vorgehabt
+ausfallen|to be cancelled; to fail|fiel aus|ist ausgefallen
+einfallen|to occur to (an idea)|fiel ein|ist eingefallen
+auffallen|to stand out, to be noticed|fiel auf|ist aufgefallen
+zurückkommen|to come back|kam zurück|ist zurückgekommen
+mitnehmen|to take along|nahm mit|hat mitgenommen
+weitermachen|to carry on|machte weiter|hat weitergemacht
+ausfüllen|to fill out|füllte aus|hat ausgefüllt
+abschließen|to lock; to complete|schloss ab|hat abgeschlossen
+verbringen|to spend (time)|verbrachte|hat verbracht
+erreichen|to reach, to achieve|erreichte|hat erreicht
+behalten|to keep|behielt|hat behalten
+vermeiden|to avoid|vermied|hat vermieden
+aufwachsen|to grow up|wuchs auf|ist aufgewachsen

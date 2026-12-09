@@ -1,0 +1,51 @@
+# Publishes the landing page at https://indev11.github.io/achso/ and the web app at .../app/
+# One-time: repo Settings > Pages > Source = "GitHub Actions".
+name: Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:                 # run again after a release, so AltStore sees the new iPhone app
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run build   # base is './', so it works under /app/
+        env:
+          VITE_SYNC_URL: ${{ vars.SYNC_URL }}
+      - name: AltStore source for the iPhone app
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release view --json tagName,publishedAt,assets | python3 tools/altstore.py || echo "::warning::no iPhone build in the latest release; altstore.json not published"
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r landing/. _site/
+          cp -r dist _site/app
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+
+  # a separate job: the artifact is then always ready when deploy-pages looks for it
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,115 @@
+anbieten|to offer|bot an|hat angeboten
+anschließen|to connect, to join|schloss an|hat angeschlossen
+anwenden|to apply|wandte an|hat angewandt
+aufgeben|to give up|gab auf|hat aufgegeben
+aufnehmen|to record, to take in|nahm auf|hat aufgenommen
+ausschließen|to exclude|schloss aus|hat ausgeschlossen
+bergen|to recover, to rescue|barg|hat geborgen
+betreiben|to operate, to run|betrieb|hat betrieben
+betrügen|to deceive, to cheat|betrog|hat betrogen
+einschließen|to include|schloss ein|hat eingeschlossen
+erfinden|to invent|erfand|hat erfunden
+ergeben|to result in|ergab|hat ergeben
+erkennen|to recognise|erkannte|hat erkannt
+erziehen|to raise, to educate|erzog|hat erzogen
+fliehen|to flee|floh|ist geflohen
+genießen|to enjoy|genoss|hat genossen
+gelingen|to succeed|gelang|ist gelungen
+geraten|to get into|geriet|ist geraten
+geschehen|to happen|geschah|ist geschehen
+gleichen|to resemble|glich|hat geglichen
+hervorrufen|to cause, to evoke|rief hervor|hat hervorgerufen
+nachdenken|to think about|dachte nach|hat nachgedacht
+schmelzen|to melt|schmolz|ist geschmolzen
+unterhalten|to entertain, to maintain|unterhielt|hat unterhalten
+unterscheiden|to distinguish|unterschied|hat unterschieden
+verraten|to betray|verriet|hat verraten
+verschieben|to postpone|verschob|hat verschoben
+versprechen|to promise|versprach|hat versprochen
+vertreten|to represent|vertrat|hat vertreten
+vorgehen|to proceed|ging vor|ist vorgegangen
+vorziehen|to prefer|zog vor|hat vorgezogen
+zunehmen|to increase|nahm zu|hat zugenommen
+zurückgehen|to decline, to go back|ging zurück|ist zurückgegangen
+zusammenbrechen|to collapse|brach zusammen|ist zusammengebrochen
+bestreiten|to dispute|bestritt|hat bestritten
+erlassen|to issue (a decree)|erließ|hat erlassen
+erwägen|to consider|erwog|hat erwogen
+hinweisen|to point out|wies hin|hat hingewiesen
+vorschreiben|to prescribe|schrieb vor|hat vorgeschrieben
+beeinflussen|to influence|beeinflusste|hat beeinflusst
+bewältigen|to cope with, to manage|bewältigte|hat bewältigt
+bewerten|to assess, to rate|bewertete|hat bewertet
+bezweifeln|to doubt|bezweifelte|hat bezweifelt
+bedauern|to regret|bedauerte|hat bedauert
+befürchten|to fear|befürchtete|hat befürchtet
+behaupten|to claim|behauptete|hat behauptet
+beobachten|to observe|beobachtete|hat beobachtet
+bestätigen|to confirm|bestätigte|hat bestätigt
+betonen|to emphasize|betonte|hat betont
+bewirken|to bring about|bewirkte|hat bewirkt
+entwickeln|to develop|entwickelte|hat entwickelt
+erwähnen|to mention|erwähnte|hat erwähnt
+erledigen|to take care of, to finish|erledigte|hat erledigt
+ermöglichen|to make possible|ermöglichte|hat ermöglicht
+gewährleisten|to guarantee, to ensure|gewährleistete|hat gewährleistet
+herstellen|to produce, to establish|stellte her|hat hergestellt
+hinterlassen|to leave behind|hinterließ|hat hinterlassen
+nachweisen|to prove, to demonstrate|wies nach|hat nachgewiesen
+verfügen über|to have at one's disposal|verfügte|hat verfügt
+veranlassen|to cause, to arrange|veranlasste|hat veranlasst
+verhindern|to prevent|verhinderte|hat verhindert
+verlängern|to extend|verlängerte|hat verlängert
+verursachen|to cause|verursachte|hat verursacht
+vorbeugen|to prevent, to take precautions|beugte vor|hat vorgebeugt
+vortragen|to present, to recite|trug vor|hat vorgetragen
+widersprechen|to contradict|widersprach|hat widersprochen
+zustimmen|to agree|stimmte zu|hat zugestimmt
+zugeben|to admit|gab zu|hat zugegeben
+zugreifen|to help oneself; to access|griff zu|hat zugegriffen
+zurückführen auf|to trace back to|führte zurück|hat zurückgeführt
+umgehen mit|to deal with, to handle|ging um|ist umgegangen
+ableiten|to derive|leitete ab|hat abgeleitet
+abschaffen|to abolish|schaffte ab|hat abgeschafft
+anstreben|to strive for|strebte an|hat angestrebt
+ansprechen|to address, to appeal to|sprach an|hat angesprochen
+aufweisen|to show, to exhibit|wies auf|hat aufgewiesen
+ausgleichen|to balance out, to compensate|glich aus|hat ausgeglichen
+ausüben|to practise, to exercise|übte aus|hat ausgeübt
+bedürfen|to require, to need (+ Gen.)|bedurfte|hat bedurft
+beruhen auf|to be based on|beruhte|hat beruht
+berücksichtigen|to take into account|berücksichtigte|hat berücksichtigt
+beschleunigen|to speed up|beschleunigte|hat beschleunigt
+bestimmen|to determine, to decide|bestimmte|hat bestimmt
+durchführen|to carry out|führte durch|hat durchgeführt
+eingehen auf|to go into, to respond to|ging ein|ist eingegangen
+einhalten|to comply with, to keep to|hielt ein|hat eingehalten
+einsetzen|to use, to deploy|setzte ein|hat eingesetzt
+einschätzen|to assess|schätzte ein|hat eingeschätzt
+entlassen|to dismiss, to release|entließ|hat entlassen
+erheben|to raise; to levy|erhob|hat erhoben
+erfordern|to require, to demand|erforderte|hat erfordert
+ergreifen|to seize, to take (measures)|ergriff|hat ergriffen
+ersetzen|to replace|ersetzte|hat ersetzt
+festlegen|to set, to fix|legte fest|hat festgelegt
+festhalten|to hold on to; to record|hielt fest|hat festgehalten
+fördern|to promote, to support|förderte|hat gefördert
+herausfinden|to find out|fand heraus|hat herausgefunden
+herausfordern|to challenge|forderte heraus|hat herausgefordert
+hinnehmen|to accept, to put up with|nahm hin|hat hingenommen
+nachlassen|to ease off, to diminish|ließ nach|hat nachgelassen
+überprüfen|to check, to review|überprüfte|hat überprüft
+überzeugen|to convince|überzeugte|hat überzeugt
+unterstützen|to support|unterstützte|hat unterstützt
+vermitteln|to convey, to mediate|vermittelte|hat vermittelt
+verwirklichen|to realize, to make real|verwirklichte|hat verwirklicht
+voraussetzen|to presuppose, to require|setzte voraus|hat vorausgesetzt
+vorhersagen|to predict|sagte vorher|hat vorhergesagt
+sich auseinandersetzen mit|to deal with, to engage with|setzte sich auseinander|hat sich auseinandergesetzt
+sich befassen mit|to deal with, to be concerned with|befasste sich|hat sich befasst
+sich bemühen um|to make an effort for|bemühte sich|hat sich bemüht
+sich beziehen auf|to refer to|bezog sich|hat sich bezogen
+sich beteiligen an|to take part in|beteiligte sich|hat sich beteiligt
+sich verhalten|to behave|verhielt sich|hat sich verhalten
+sich auswirken auf|to affect, to have an effect on|wirkte sich aus|hat sich ausgewirkt
+sich verschlechtern|to get worse|verschlechterte sich|hat sich verschlechtert

@@ -1,0 +1,104 @@
+Wie heißt du?|What's your name?
+Ich heiße ...|My name is ...
+Freut mich!|Nice to meet you!
+Woher kommst du?|Where are you from?
+Ich komme aus ...|I come from ...
+Wie alt bist du?|How old are you?
+Ich spreche ein bisschen Deutsch.|I speak a little German.
+Sprechen Sie Englisch?|Do you speak English?
+Ich verstehe nicht.|I don't understand.
+Können Sie das bitte wiederholen?|Could you repeat that, please?
+Langsamer, bitte.|Slower, please.
+Wie bitte?|Pardon?
+Was bedeutet das?|What does that mean?
+Wie sagt man ... auf Deutsch?|How do you say ... in German?
+Wie schreibt man das?|How do you spell that?
+Bitte schön.|You're welcome. / Here you go.
+Vielen Dank!|Thank you very much!
+Gern geschehen.|You're welcome.
+Kein Problem.|No problem.
+Entschuldigung, wo ist die Toilette?|Excuse me, where is the toilet?
+Wo ist der Bahnhof?|Where is the train station?
+Ich hätte gern einen Kaffee.|I would like a coffee.
+Die Rechnung, bitte.|The bill, please.
+Zusammen oder getrennt?|Together or separately?
+Stimmt so.|Keep the change.
+Wie viel kostet das?|How much is that?
+Haben Sie ...?|Do you have ...?
+Ich nehme das.|I'll take that.
+Das ist zu teuer.|That is too expensive.
+Ich suche ...|I'm looking for ...
+Gute Besserung!|Get well soon!
+Viel Glück!|Good luck!
+Alles Gute zum Geburtstag!|Happy birthday!
+Herzlichen Glückwunsch!|Congratulations!
+Guten Appetit!|Enjoy your meal!
+Prost!|Cheers!
+Schönes Wochenende!|Have a nice weekend!
+Bis später!|See you later!
+Bis morgen!|See you tomorrow!
+Bis bald!|See you soon!
+Ich habe Hunger.|I'm hungry.
+Ich habe Durst.|I'm thirsty.
+Mir ist kalt.|I'm cold.
+Mir geht es gut, danke. Und dir?|I'm fine, thanks. And you?
+Wie spät ist es?|What time is it?
+Hilfe!|Help!
+Ich brauche einen Arzt.|I need a doctor.
+Guten Morgen!|Good morning!
+Guten Tag!|Hello! Good day!
+Guten Abend!|Good evening!
+Gute Nacht!|Good night!
+Hallo!|Hello!
+Auf Wiedersehen!|Goodbye!
+Wie geht es Ihnen?|How are you? (formal)
+Wie geht's?|How's it going?
+Danke, gut.|Fine, thank you.
+Bitte.|Please. / You're welcome.
+Danke schön!|Thank you very much!
+Entschuldigung!|Excuse me! Sorry!
+Es tut mir leid.|I am sorry.
+Ja, bitte.|Yes, please.
+Nein, danke.|No, thank you.
+Ich bin ... Jahre alt.|I am ... years old.
+Ich wohne in ...|I live in ...
+Ich arbeite als ...|I work as ...
+Das ist mein Mann.|This is my husband.
+Das ist meine Frau.|This is my wife.
+Ich bin verheiratet.|I am married.
+Ich habe zwei Kinder.|I have two children.
+Wo ist ...?|Where is ...?
+Links, rechts, geradeaus.|Left, right, straight ahead.
+Ist das weit von hier?|Is it far from here?
+Wo kann ich ... kaufen?|Where can I buy ...?
+Ich möchte bitte zahlen.|I would like to pay, please.
+Kann ich mit Karte bezahlen?|Can I pay by card?
+Haben Sie das in einer anderen Größe?|Do you have this in another size?
+Ich schaue nur.|I am just looking.
+Was darf es sein?|What can I get you?
+Noch etwas?|Anything else?
+Das ist alles, danke.|That is all, thank you.
+Ich hätte gern eine Cola.|I would like a cola.
+Ein Tisch für zwei, bitte.|A table for two, please.
+Die Speisekarte, bitte.|The menu, please.
+Ein Glas Wasser, bitte.|A glass of water, please.
+Ich bin Vegetarier.|I am a vegetarian. (male)
+Hallo, hier ist Anna.|Hello, this is Anna. (phone)
+Einen Moment, bitte.|One moment, please.
+Ich verstehe Sie schlecht.|I can't hear/understand you well.
+Ich rufe später noch einmal an.|I will call again later.
+Eine Fahrkarte, bitte.|A ticket, please.
+Wann fährt der Zug?|When does the train leave?
+Von welchem Gleis?|From which platform?
+Ist dieser Platz frei?|Is this seat free?
+Ich habe mein Handy verloren.|I have lost my phone.
+Rufen Sie die Polizei!|Call the police!
+Ich brauche Hilfe.|I need help.
+Es ist ein Notfall.|It is an emergency.
+Ich habe Kopfschmerzen.|I have a headache.
+Wie ist das Wetter heute?|What is the weather like today?
+Es ist heiß heute.|It is hot today.
+Was machst du gern?|What do you like to do?
+Das gefällt mir.|I like that.
+Das macht Spaß.|That is fun.
+Schön, Sie kennenzulernen.|Nice to meet you. (formal)

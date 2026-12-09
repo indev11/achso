@@ -1,0 +1,127 @@
+Guten Morgen, wie geht es Ihnen?|Good morning, how are you?
+Ich heiße Anna und komme aus Indien.|My name is Anna and I come from India.
+Ich möchte einen Kaffee, bitte.|I would like a coffee, please.
+Das Brot ist frisch.|The bread is fresh.
+Ich habe zwei Brüder und eine Schwester.|I have two brothers and one sister.
+Ich stehe um sieben Uhr auf.|I get up at seven o'clock.
+Wo ist der Bahnhof?|Where is the train station?
+Ich wohne in einer kleinen Wohnung.|I live in a small apartment.
+Wie viel kostet das?|How much does that cost?
+Ich bin heute sehr müde.|I am very tired today.
+Wir treffen uns morgen um drei Uhr.|We are meeting tomorrow at three o'clock.
+Ich liebe dich.|I love you.
+Sprechen Sie Englisch?|Do you speak English?
+Ich verstehe das nicht.|I don't understand that.
+Können Sie das bitte wiederholen?|Can you please repeat that?
+Das Wetter ist heute schön.|The weather is nice today.
+Guten Abend, Herr Müller.|Good evening, Mr. Mueller.
+Hallo, ich bin Tom.|Hello, I am Tom.
+Ich komme aus Österreich.|I come from Austria.
+Ich bin dreißig Jahre alt.|I am thirty years old.
+Wo wohnst du?|Where do you live?
+Wir wohnen in München.|We live in Munich.
+Das ist mein Freund Paul.|This is my friend Paul.
+Das ist meine Mutter.|This is my mother.
+Mein Vater ist Lehrer.|My father is a teacher.
+Meine Schwester ist Ärztin.|My sister is a doctor.
+Hast du Geschwister?|Do you have siblings?
+Ja, ich habe einen Bruder.|Yes, I have a brother.
+Er hat zwei Kinder.|He has two children.
+Das Baby schläft.|The baby is sleeping.
+Meine Oma kocht sehr gut.|My grandma cooks very well.
+Mein Opa liest die Zeitung.|My grandpa reads the newspaper.
+Die Kinder spielen im Garten.|The children are playing in the garden.
+Der Hund ist groß und braun.|The dog is big and brown.
+Die Katze schläft auf dem Sofa.|The cat is sleeping on the sofa.
+Hast du Durst?|Are you thirsty?
+Ich trinke gern Tee.|I like to drink tea.
+Er trinkt Wasser.|He drinks water.
+Wir essen heute Pizza.|We are eating pizza today.
+Was isst du zum Frühstück?|What do you eat for breakfast?
+Ich esse ein Brötchen mit Käse.|I eat a roll with cheese.
+Das Essen schmeckt gut.|The food tastes good.
+Die Suppe ist heiß.|The soup is hot.
+Ich möchte ein Glas Wasser.|I would like a glass of water.
+Wir möchten bitte zahlen.|We would like to pay, please.
+Die Rechnung, bitte!|The bill, please!
+Haben Sie einen Tisch für zwei Personen?|Do you have a table for two people?
+Ich esse keinen Fisch.|I do not eat fish.
+Der Apfel ist rot.|The apple is red.
+Die Milch ist kalt.|The milk is cold.
+Ich kaufe Brot und Butter.|I buy bread and butter.
+Der Supermarkt ist neu.|The supermarket is new.
+Wie viel kostet der Käse?|How much does the cheese cost?
+Das kostet zwei Euro.|That costs two euros.
+Es ist halb acht.|It is half past seven.
+Der Unterricht beginnt um neun Uhr.|The class starts at nine o'clock.
+Ich arbeite von Montag bis Freitag.|I work from Monday to Friday.
+Am Samstag schlafe ich lange.|On Saturday I sleep late.
+Am Sonntag habe ich frei.|On Sunday I am off.
+Heute ist Dienstag.|Today is Tuesday.
+Mein Geburtstag ist im Mai.|My birthday is in May.
+Im Winter ist es kalt.|In winter it is cold.
+Im Sommer ist es warm.|In summer it is warm.
+Es regnet heute.|It is raining today.
+Die Sonne scheint.|The sun is shining.
+Wie ist das Wetter?|How is the weather?
+Es ist windig und kalt.|It is windy and cold.
+Ich stehe früh auf.|I get up early.
+Dann dusche ich und frühstücke.|Then I shower and have breakfast.
+Ich fahre mit dem Bus zur Arbeit.|I take the bus to work.
+Er fährt mit dem Fahrrad.|He rides his bike.
+Wir gehen zu Fuß.|We walk.
+Wo ist die Haltestelle?|Where is the bus stop?
+Der Zug kommt um zehn Uhr an.|The train arrives at ten o'clock.
+Die Bank ist neben der Post.|The bank is next to the post office.
+Ich suche das Hotel.|I am looking for the hotel.
+Das Zimmer ist klein, aber schön.|The room is small but nice.
+Ich brauche ein Ticket nach Berlin.|I need a ticket to Berlin.
+Ich lerne Deutsch.|I am learning German.
+Deutsch ist nicht schwer.|German is not difficult.
+Sprichst du Spanisch?|Do you speak Spanish?
+Bitte sprechen Sie langsam.|Please speak slowly.
+Wie sagt man das auf Deutsch?|How do you say that in German?
+Was bedeutet das Wort?|What does the word mean?
+Ich schreibe eine E-Mail.|I am writing an email.
+Er liest ein Buch.|He is reading a book.
+Sie hört Musik.|She is listening to music.
+Wir sehen einen Film.|We are watching a movie.
+Ich spiele gern Fußball.|I like to play football.
+Am Wochenende machen wir einen Ausflug.|At the weekend we go on a trip.
+Was machst du am Abend?|What are you doing in the evening?
+Ich habe heute keine Zeit.|I have no time today.
+Kommst du mit ins Kino?|Are you coming along to the cinema?
+Ja, gern!|Yes, gladly!
+Nein, leider nicht.|No, unfortunately not.
+Ich muss arbeiten.|I have to work.
+Ich kann heute nicht kommen.|I cannot come today.
+Du musst nicht warten.|You do not have to wait.
+Wir wollen ein Auto kaufen.|We want to buy a car.
+Darf ich hier sitzen?|May I sit here?
+Hier darf man nicht rauchen.|You may not smoke here.
+Mein Handy ist kaputt.|My phone is broken.
+Der Computer ist sehr schnell.|The computer is very fast.
+Ich rufe dich morgen an.|I will call you tomorrow.
+Wie ist deine Telefonnummer?|What is your phone number?
+Meine Nummer ist null eins fünf zwei.|My number is zero one five two.
+Mein Bauch tut weh.|My stomach hurts.
+Ich bin krank.|I am sick.
+Ich gehe zum Arzt.|I am going to the doctor.
+Die Wohnung hat drei Zimmer.|The apartment has three rooms.
+Die Küche ist groß.|The kitchen is big.
+Das Bad ist links.|The bathroom is on the left.
+Mein Bett ist sehr weich.|My bed is very soft.
+Im Garten steht ein Baum.|There is a tree in the garden.
+Die Tür ist offen.|The door is open.
+Mach bitte das Fenster zu!|Please close the window!
+Komm bitte schnell!|Please come quickly!
+Schau mal, das Haus dort!|Look, that house over there!
+Vielen Dank für Ihre Hilfe!|Thank you very much for your help!
+Bitte schön!|You are welcome!
+Entschuldigung, das tut mir leid.|Sorry, I am sorry about that.
+Gute Nacht, schlaf gut!|Good night, sleep well!
+Ich bin Student und wohne allein.|I am a student and live alone.
+Mein Bruder arbeitet in einer Bank.|My brother works in a bank.
+Wir haben heute viel Arbeit.|We have a lot of work today.
+Ich trage eine blaue Jacke.|I am wearing a blue jacket.
+Die Schuhe sind neu.|The shoes are new.

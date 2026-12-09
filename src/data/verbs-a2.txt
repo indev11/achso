@@ -1,0 +1,86 @@
+fangen|to catch|fing|hat gefangen
+bekommen|to get, to receive|bekam|hat bekommen
+vergessen|to forget|vergaß|hat vergessen
+verstehen|to understand|verstand|hat verstanden
+beginnen|to begin|begann|hat begonnen
+gewinnen|to win|gewann|hat gewonnen
+verlieren|to lose|verlor|hat verloren
+treffen|to meet|traf|hat getroffen
+ziehen|to pull, to move|zog|hat gezogen
+schließen|to close|schloss|hat geschlossen
+schneiden|to cut|schnitt|hat geschnitten
+fliegen|to fly|flog|ist geflogen
+rufen|to call|rief|hat gerufen
+laden|to load|lud|hat geladen
+tragen|to carry, to wear|trug|hat getragen
+waschen|to wash|wusch|hat gewaschen
+schwimmen|to swim|schwamm|ist geschwommen
+springen|to jump|sprang|ist gesprungen
+steigen|to climb, to rise|stieg|ist gestiegen
+fallen|to fall|fiel|ist gefallen
+halten|to hold, to stop|hielt|hat gehalten
+lassen|to let, to leave|ließ|hat gelassen
+raten|to advise, to guess|riet|hat geraten
+scheinen|to shine, to seem|schien|hat geschienen
+schlagen|to hit|schlug|hat geschlagen
+wachsen|to grow|wuchs|ist gewachsen
+werfen|to throw|warf|hat geworfen
+treiben|to do (sport), to drift|trieb|hat getrieben
+entscheiden|to decide|entschied|hat entschieden
+gefallen|to please|gefiel|hat gefallen
+verbinden|to connect|verband|hat verbunden
+vergleichen|to compare|verglich|hat verglichen
+bitten|to ask, to request|bat|hat gebeten
+brechen|to break|brach|hat gebrochen
+empfehlen|to recommend|empfahl|hat empfohlen
+rennen|to run, to race|rannte|ist gerannt
+brennen|to burn|brannte|hat gebrannt
+nennen|to name, to call|nannte|hat genannt
+umsteigen|to change (trains)|stieg um|ist umgestiegen
+aussteigen|to get off|stieg aus|ist ausgestiegen
+einsteigen|to get on|stieg ein|ist eingestiegen
+ankommen|to arrive|kam an|ist angekommen
+abfahren|to depart|fuhr ab|ist abgefahren
+mitbringen|to bring along|brachte mit|hat mitgebracht
+aussehen|to look, to appear|sah aus|hat ausgesehen
+gehören|to belong to|gehörte|hat gehört
+passieren|to happen|passierte|ist passiert
+kosten|to cost|kostete|hat gekostet
+schmecken|to taste|schmeckte|hat geschmeckt
+passen|to fit, to suit|passte|hat gepasst
+glauben|to believe, to think|glaubte|hat geglaubt
+hoffen|to hope|hoffte|hat gehofft
+erklären|to explain|erklärte|hat erklärt
+erzählen|to tell (a story)|erzählte|hat erzählt
+erlauben|to allow|erlaubte|hat erlaubt
+bestellen|to order|bestellte|hat bestellt
+reservieren|to reserve|reservierte|hat reserviert
+buchen|to book|buchte|hat gebucht
+feiern|to celebrate|feierte|hat gefeiert
+verdienen|to earn, to deserve|verdiente|hat verdient
+vermissen|to miss|vermisste|hat vermisst
+mieten|to rent (as tenant)|mietete|hat gemietet
+duschen|to shower|duschte|hat geduscht
+regnen|to rain|regnete|hat geregnet
+zumachen|to close, to shut|machte zu|hat zugemacht
+anziehen|to put on (clothes)|zog an|hat angezogen
+ausziehen|to take off; to move out|zog aus|hat ausgezogen
+einziehen|to move in|zog ein|ist eingezogen
+umziehen|to move (house)|zog um|ist umgezogen
+ausgehen|to go out|ging aus|ist ausgegangen
+aufräumen|to tidy up|räumte auf|hat aufgeräumt
+abholen|to pick up|holte ab|hat abgeholt
+abgeben|to hand in|gab ab|hat abgegeben
+vorbereiten|to prepare|bereitete vor|hat vorbereitet
+kennenlernen|to get to know, to meet|lernte kennen|hat kennengelernt
+fernsehen|to watch TV|sah fern|hat ferngesehen
+einschlafen|to fall asleep|schlief ein|ist eingeschlafen
+aufwachen|to wake up|wachte auf|ist aufgewacht
+sich freuen|to be glad|freute sich|hat sich gefreut
+sich waschen|to wash (oneself)|wusch sich|hat sich gewaschen
+sich treffen|to meet (each other)|traf sich|hat sich getroffen
+sich fühlen|to feel|fühlte sich|hat sich gefühlt
+sich erinnern|to remember|erinnerte sich|hat sich erinnert
+sich setzen|to sit down|setzte sich|hat sich gesetzt
+sich beeilen|to hurry|beeilte sich|hat sich beeilt
+sich ausruhen|to rest|ruhte sich aus|hat sich ausgeruht

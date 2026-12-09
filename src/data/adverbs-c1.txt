@@ -1,0 +1,45 @@
+bisweilen|at times|time
+sukzessive|gradually, step by step|adverb
+einstweilen|for the time being|time
+vorläufig|provisionally|adverb
+nachträglich|subsequently|adverb
+rückwirkend|retroactively|adverb
+unlängst|recently|time
+alsbald|soon, shortly|time
+umgehend|promptly|time
+zeitweise|at times|time
+fortwährend|continually|time
+stets|always|time
+mitnichten|by no means|adverb
+ebenso wenig|just as little|adverb
+nichtsdestoweniger|nevertheless|adverb
+gleichwohl|nonetheless|adverb
+indes|meanwhile, however|adverb
+indessen|meanwhile, however|adverb
+demgegenüber|in contrast|adverb
+demzufolge|consequently|adverb
+ergo|therefore|adverb
+diesbezüglich|in this regard|adverb
+andernorts|elsewhere|adverb
+allenthalben|everywhere|adverb
+vielerorts|in many places|adverb
+flächendeckend|nationwide, comprehensively|adverb
+ausnahmslos|without exception|adverb
+gänzlich|entirely|adverb
+mehrheitlich|by a majority, mostly|adverb
+überwiegend|predominantly|adverb
+vorwiegend|predominantly|adverb
+zumeist|mostly|adverb
+schlichtweg|simply, downright|adverb
+geradezu|downright, positively|adverb
+regelrecht|downright, veritable|adverb
+nahezu|almost, nearly|adverb
+annähernd|approximately|adverb
+schätzungsweise|approximately|adverb
+gegebenenfalls|if necessary, where applicable|adverb
+tunlichst|as far as possible|adverb
+vornehmlich|chiefly|adverb
+gemeinhin|commonly|adverb
+hinlänglich|sufficiently|adverb
+ungeachtet|regardless|adverb
+unterdessen|in the meantime|time

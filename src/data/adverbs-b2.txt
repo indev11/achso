@@ -1,0 +1,23 @@
+deswegen|that is why|adverb
+zwar|admittedly|adverb
+andererseits|on the other hand|adverb
+einerseits|on the one hand|adverb
+ebenfalls|likewise|adverb
+ebenso|just as|adverb
+insgesamt|overall|adverb
+neuerdings|recently|time
+letztlich|ultimately|time
+dauernd|continually|time
+vorhin|a while ago|time
+größtenteils|for the most part|adverb
+äußerst|extremely|adverb
+durchaus|quite, definitely|adverb
+etwa|approximately|adverb
+lediglich|merely|adverb
+scheinbar|seemingly|adverb
+glücklicherweise|fortunately|adverb
+hoffentlich|hopefully|adverb
+miteinander|with each other|adverb
+untereinander|among themselves|adverb
+darüber hinaus|furthermore|adverb
+anderenfalls|otherwise|adverb

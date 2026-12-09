@@ -1,0 +1,13 @@
+public/audio/
+public/pfps/
+landing/img/
+landing/fonts/
+src-tauri/icons/
+src-tauri/gen/
+test-results/
+legacy/
+src/data/
+graphify-out/
+public/*.png
+public/icon.svg
+landing/icon.svg

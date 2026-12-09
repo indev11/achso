@@ -1,0 +1,31 @@
+gerade|just, right now|adverb
+kürzlich|recently|adverb
+irgendwann|sometime|adverb
+irgendwo|somewhere|adverb
+irgendwie|somehow|adverb
+überall|everywhere|adverb
+nirgends|nowhere|adverb
+draußen|outside|adverb
+drinnen|inside|adverb
+oben|up, upstairs|adverb
+unten|down, downstairs|adverb
+vorne|in front|adverb
+hinten|at the back|adverb
+links|left|adverb
+rechts|right|adverb
+geradeaus|straight ahead|adverb
+zurück|back|adverb
+weiter|further, on|adverb
+wieder|again|adverb
+nochmal|once more|adverb
+unbedingt|absolutely, by all means|adverb
+zuletzt|lastly, finally|adverb
+heute Abend|tonight|time
+vorgestern|the day before yesterday|time
+übermorgen|the day after tomorrow|time
+jedes Mal|every time|time
+vielleicht|maybe|adverb
+sowieso|anyway|adverb
+trotzdem|nevertheless|connector
+deshalb|that is why|connector
+außerdem|besides|connector

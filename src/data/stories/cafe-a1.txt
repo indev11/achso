@@ -1,0 +1,12 @@
+# cafe-a1 | Im Café | A1 | cafe
+Tom ist im Café. || Tom is in the café.
+Er möchte einen Kaffee. || He would like a coffee.
+Die Kellnerin kommt. || The waitress comes.
+„Guten Tag! Was möchten Sie?“ || "Good day! What would you like?"
+„Einen Kaffee und ein Wasser, bitte.“ || "A coffee and a water, please."
+
+Tom trinkt den Kaffee. || Tom drinks the coffee.
+Der Kaffee ist heiß. || The coffee is hot.
+Dann fragt Tom: „Was kostet das?“ || Then Tom asks: "How much is that?"
+„Das macht vier Euro.“ || "That comes to four euros."
+Tom bezahlt und sagt: „Danke! Auf Wiedersehen!“ || Tom pays and says: "Thank you! Goodbye!"

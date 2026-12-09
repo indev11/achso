@@ -1,0 +1,444 @@
+berücksichtigen|to take into account
+beeinflussen|to influence
+beabsichtigen|to intend
+bewältigen|to cope with
+darstellen|to represent, to depict
+durchführen|to carry out
+einschätzen|to assess
+erwerben|to acquire
+erwägen|to consider
+feststellen|to determine, to notice
+gewährleisten|to guarantee
+hervorheben|to emphasize
+nachweisen|to prove, to demonstrate
+umsetzen|to implement
+verfügen über|to have at one's disposal
+vorhaben|to plan, to intend
+widerspiegeln|to reflect
+zurückführen auf|to trace back to
+die Auswirkung, -en|effect, impact
+die Herausforderung, -en|challenge
+die Einstellung, -en|attitude, hiring
+die Maßnahme, -n|measure
+die Anforderung, -en|requirement
+der Aspekt, -e|aspect
+der Beitrag, ¨e|contribution
+der Bereich, -e|area, field
+der Bestandteil, -e|component
+der Einfluss, ¨e|influence
+der Grundsatz, ¨e|principle
+der Hintergrund, ¨e|background
+der Umfang|extent, scope
+der Zusammenhang, ¨e|context, connection
+der Widerspruch, ¨e|contradiction
+der Wandel|change, transformation
+der Wert, -e|value
+das Bewusstsein|awareness, consciousness
+das Ausmaß, -e|extent
+das Verfahren, -|procedure
+das Vorurteil, -e|prejudice
+das Phänomen, -e|phenomenon
+das Konzept, -e|concept
+die Ansicht, -en|view, opinion
+die Bedeutung, -en|meaning, importance
+die Belastung, -en|burden, strain
+die Beschäftigung, -en|employment, occupation
+der Datenschutz|data protection
+die Diskriminierung|discrimination
+die Einschränkung, -en|restriction
+die Erkenntnis, -se|insight, realisation
+die Existenz|existence
+die Gleichheit|equality
+die Grundlage, -n|basis, foundation
+die Initiative, -n|initiative
+die Kompetenz, -en|competence
+die Konsequenz, -en|consequence
+die Kritik|criticism
+die Lebensqualität|quality of life
+die Nachfrage|demand
+die Priorität, -en|priority
+die Rücksicht|consideration
+die Spannung, -en|tension
+die Tendenz, -en|tendency, trend
+die Überzeugung, -en|conviction
+die Vorstellung, -en|idea, imagination
+die Wahrnehmung, -en|perception
+die Weiterbildung|further education
+die Zusammenarbeit|cooperation
+die Zuständigkeit, -en|responsibility, jurisdiction
+ausgeprägt|pronounced
+bedeutend|significant
+beträchtlich|considerable
+eindeutig|clear, unambiguous
+entscheidend|decisive
+erheblich|considerable
+fraglich|doubtful
+gründlich|thorough
+kritisch|critical
+langfristig|long-term
+kurzfristig|short-term
+nachhaltig|sustainable
+selbstverständlich|obvious, of course
+umfassend|comprehensive
+unabdingbar|indispensable
+vielfältig|diverse
+weitgehend|extensive, largely
+zuverlässig|reliable
+zunehmend|increasing
+vorhanden|available, existing
+verfügbar|available
+ausdrücklich|explicit
+angemessen|appropriate
+anspruchsvoll|demanding
+empfindlich|sensitive
+fließend|fluent
+flexibel|flexible
+infolgedessen|as a result
+mithin|hence
+zumal|especially since
+sofern|provided that
+insofern|insofar
+hinsichtlich|regarding
+bezüglich|regarding
+aufgrund|due to
+infolge|as a result of
+trotz|despite
+angesichts|in view of
+im Hinblick auf|with regard to
+im Zusammenhang mit|in connection with
+entgegen|contrary to
+gemäß|according to
+innerhalb|within
+außerhalb|outside of
+anstatt|instead of
+zufolge|according to
+der Politiker, -|politician
+das Parlament, -e|parliament
+die Verfassung, -en|constitution
+die Gerechtigkeit|justice, fairness
+der Migrant, -en|migrant
+die Zuwanderung|immigration
+der Konflikt, -e|conflict
+der Frieden|peace
+der Krieg, -e|war
+die Öffentlichkeit|the public
+die Debatte, -n|debate
+die Forderung, -en|demand
+der Streik, -s|strike
+die Demonstration, -en|demonstration
+die Abgabe, -n|levy, charge
+die Rente, -n|pension
+die Arbeitslosigkeit|unemployment
+der Arbeitgeber, -|employer
+der Arbeitnehmer, -|employee
+das Vorstellungsgespräch, -e|job interview
+die Qualifikation, -en|qualification
+die Kenntnis, -se|knowledge
+das Unternehmen, -|company, enterprise
+der Betrieb, -e|business, plant
+die Abteilung, -en|department
+der Vorgesetzte, -n|superior, boss
+die Besprechung, -en|meeting
+die Frist, -en|deadline, time limit
+die Überstunde, -n|overtime hour
+die Fortbildung, -en|further training
+das Praktikum, Praktika|internship
+der Gewinn, -e|profit
+der Verlust, -e|loss
+der Umsatz, ¨e|turnover, sales
+der Verbraucher, -|consumer
+die Konkurrenz|competition
+der Wettbewerb, -e|competition
+die Investition, -en|investment
+die Finanzierung, -en|financing
+der Haushalt, -e|budget, household
+die Schulden|debts
+der Kredit, -e|loan
+die Inflation|inflation
+das Wachstum|growth
+die Krise, -n|crisis
+die Produktion, -en|production
+die Dienstleistung, -en|service
+das Vermögen, -|assets, wealth
+das Konto, Konten|account
+die Schlagzeile, -n|headline
+der Journalist, -en|journalist
+die Berichterstattung|coverage, reporting
+die Meinungsfreiheit|freedom of speech
+die Quelle, -n|source
+der Kommentar, -e|comment, commentary
+das Publikum|audience
+der Leser, -|reader
+die Zuschauer|viewers
+das Netzwerk, -e|network
+die Abfälle|waste
+der Naturschutz|nature conservation
+der Boden, ¨|soil, ground
+die Katastrophe, -n|disaster
+das Hochwasser|flood
+die Dürre, -n|drought
+die Erderwärmung|global warming
+der Treibhauseffekt|greenhouse effect
+die Nachhaltigkeit|sustainability
+das Recycling|recycling
+die Behandlung, -en|treatment
+die Untersuchung, -en|examination, study
+die Therapie, -n|therapy
+die Impfung, -en|vaccination
+die Verletzung, -en|injury
+das Symptom, -e|symptom
+die Diagnose, -n|diagnosis
+die Vorsorge|prevention, precaution
+der Eingriff, -e|intervention, operation
+die Pflege|care, nursing
+die Sucht, ¨e|addiction
+der Wissenschaftler, -|scientist
+die Entdeckung, -en|discovery
+das Experiment, -e|experiment
+die Theorie, -n|theory
+die These, -n|thesis
+der Beweis, -e|proof, evidence
+die Daten|data
+die Methode, -n|method
+die Analyse, -n|analysis
+die Studie, -n|study
+die Statistik, -en|statistics
+die Umfrage, -n|survey
+der Fortschritt, -e|progress
+die Digitalisierung|digitalisation
+die Software|software
+die Anwendung, -en|application, use
+der Zugang, ¨e|access
+das Studium, Studien|university studies
+die Hochschule, -n|university, college
+der Abschluss, ¨e|degree, completion
+das Zeugnis, -se|certificate, report card
+das Fach, ¨er|subject
+der Unterricht|lessons, teaching
+der Lehrplan, ¨e|curriculum
+das Stipendium, Stipendien|scholarship
+die Förderung, -en|support, promotion
+die Allgemeinbildung|general knowledge
+die Gesetzgebung|legislation
+der Richter, -|judge
+das Urteil, -e|verdict, judgement
+der Täter, -|perpetrator
+das Opfer, -|victim
+die Anzeige, -n|report (to police), advert
+die Klage, -n|lawsuit, complaint
+der Verstoß, ¨e|violation
+die Verhandlung, -en|negotiation, hearing
+die Vorschrift, -en|regulation
+das Verbot, -e|ban
+die Haftung|liability
+der Schaden, ¨|damage
+die Entschädigung, -en|compensation
+die Ursache, -n|cause
+die Folge, -n|consequence
+die Wirkung, -en|effect
+die Schwierigkeit, -en|difficulty
+die Chance, -n|chance
+die Ähnlichkeit, -en|similarity
+der Vergleich, -e|comparison
+der Zweifel, -|doubt
+die Annahme, -n|assumption
+der Standpunkt, -e|standpoint
+die Perspektive, -n|perspective
+der Trend, -s|trend
+die Ausnahme, -n|exception
+die Regel, -n|rule
+der Fall, ¨e|case
+die Art, -en|kind, manner
+die Weise, -n|way, manner
+der Anteil, -e|share, proportion
+die Hälfte, -n|half
+der Rahmen, -|frame, framework
+die Erwartung, -en|expectation
+der Respekt|respect
+das Verständnis|understanding
+die Toleranz|tolerance
+die Zuneigung|affection
+der Streit|quarrel
+das Missverständnis, -se|misunderstanding
+die Beschwerde, -n|complaint
+die Vereinbarung, -en|agreement, arrangement
+die Absprache, -n|arrangement, agreement
+die Anmeldung, -en|registration
+die Teilnahme|participation
+der Veranstalter, -|organiser
+die Identität, -en|identity
+die Herkunft|origin
+der Ausdruck, ¨e|expression
+die Bezeichnung, -en|designation, term
+die Zusammenfassung, -en|summary
+die Einleitung, -en|introduction
+der Schluss, ¨e|end, conclusion
+grundlegend|fundamental
+ausführlich|detailed
+umstritten|controversial
+verbreitet|widespread
+ungewöhnlich|unusual
+erstaunlich|astonishing
+bemerkenswert|remarkable
+beeindruckend|impressive
+erfolgreich|successful
+leistungsfähig|efficient, capable
+sorgfältig|careful
+berechtigt|entitled, justified
+verpflichtet|obliged
+mangelhaft|deficient, poor
+unzureichend|insufficient
+überflüssig|superfluous
+denkbar|conceivable
+realistisch|realistic
+sachlich|objective, factual
+objektiv|objective
+subjektiv|subjective
+skeptisch|sceptical
+optimistisch|optimistic
+pessimistisch|pessimistic
+tolerant|tolerant
+kreativ|creative
+motiviert|motivated
+ehrgeizig|ambitious
+zielstrebig|determined
+hartnäckig|stubborn, persistent
+bescheiden|modest
+selbstbewusst|self-confident
+unsicher|insecure, uncertain
+gelassen|calm, relaxed
+ungeduldig|impatient
+überrascht|surprised
+besorgt|worried
+erleichtert|relieved
+ungesund|unhealthy
+chronisch|chronic
+ansteckend|contagious
+schädlich|harmful
+giftig|toxic
+umweltfreundlich|environmentally friendly
+erneuerbar|renewable
+gesellschaftlich|social, societal
+gesetzlich|statutory, legal
+staatlich|state, governmental
+regional|regional
+global|global
+beruflich|professional
+traditionell|traditional
+aktuell|current
+zusätzlich|additional
+einzeln|individual, single
+vollständig|complete
+teilweise|partial
+das Stellenangebot, -e|job offer
+die Karriere, -n|career
+der Aufstieg, -e|rise, promotion
+die Berufserfahrung, -en|work experience
+die Arbeitsbedingungen|working conditions
+die Probezeit, -en|probation period
+die Teilzeit|part-time
+die Vollzeit|full-time
+das Homeoffice|working from home
+der Selbstständige, -n|self-employed person
+die Gründung, -en|founding
+der Geschäftsführer, -|managing director
+der Auftrag, ¨e|order, commission
+der Lieferant, -en|supplier
+die Lieferung, -en|delivery
+die Mahnung, -en|reminder, warning
+die Garantie, -n|guarantee
+der Mangel, ¨|defect, shortage
+die Reklamation, -en|complaint (about goods)
+der Verkauf, ¨e|sale
+der Einkauf, ¨e|purchase
+die Steuererklärung, -en|tax return
+die Einnahmen|income, revenue
+die Ausgaben|expenses
+das Einkommen, -|income
+die Sparmaßnahme, -n|saving measure
+der Zins, -en|interest
+die Währung, -en|currency
+die Börse, -n|stock exchange
+die Aktie, -n|share, stock
+die Globalisierung|globalisation
+der Export, -e|export
+der Import, -e|import
+der Stau, -s|traffic jam
+der Nahverkehr|local transport
+die Verkehrsmittel|means of transport
+die Infrastruktur, -en|infrastructure
+die Landschaft, -en|landscape
+der Lebensraum, ¨e|habitat
+die Tierart, -en|animal species
+das Klima|climate
+der Sturm, ¨e|storm
+die Überschwemmung, -en|flood
+das Erdbeben, -|earthquake
+der Brand, ¨e|fire
+die Gewalt|violence
+der Diebstahl, ¨e|theft
+der Betrug|fraud
+der Einbruch, ¨e|burglary
+die Festnahme, -n|arrest
+der Verdächtige, -n|suspect
+die Aussage, -n|statement
+die Zeugenaussage, -n|testimony
+die Gefängnisstrafe, -n|prison sentence
+das Gefängnis, -se|prison
+die Geldstrafe, -n|fine
+die Haft|custody
+der Verbraucherschutz|consumer protection
+der Arbeitsschutz|occupational safety
+das Mitglied, -er|member
+der Verein, -e|club, association
+der Verband, ¨e|association
+die Organisation, -en|organisation
+das Ehrenamt, ¨er|voluntary work
+die Spende, -n|donation
+die Unterstützung, -en|support
+die Beratung, -en|advice, consultation
+die Betreuung|care, supervision
+die Erziehung|upbringing, education
+die Kindheit|childhood
+die Jugend|youth
+das Alter|age, old age
+die Generation, -en|generation
+die Familienplanung|family planning
+die Scheidung, -en|divorce
+die Partnerschaft, -en|partnership
+die Lebensweise, -n|way of life
+die Lebensbedingungen|living conditions
+der Lebensstandard|standard of living
+die Lebenserwartung|life expectancy
+die Wohnsituation, -en|housing situation
+der Mieter, -|tenant
+die Nebenkosten|additional costs
+die Kaution, -en|deposit
+die Eigentumswohnung, -en|owner-occupied flat
+das Eigentum|property
+der Besitz|possession
+die Nachbarschaft|neighbourhood
+das Stadtviertel, -|district
+die Stadtplanung|urban planning
+die Sehenswürdigkeit, -en|sight, attraction
+der Tourismus|tourism
+die Reiseleitung|tour guide, tour management
+die Unterkunft, ¨e|accommodation
+die Buchung, -en|booking
+die Stornierung, -en|cancellation
+die Erstattung, -en|reimbursement
+das Kunstwerk, -e|work of art
+der Künstler, -|artist
+die Literatur|literature
+der Roman, -e|novel
+der Autor, -en|author
+die Handlung, -en|plot, action
+die Figur, -en|character, figure
+die Epoche, -n|era
+das Jahrzehnt, -e|decade
+der Augenblick, -e|moment
+die Häufigkeit|frequency
+die Höhe, -n|height, amount
+die Tiefe, -n|depth
+die Breite, -n|width
+die Geschwindigkeit, -en|speed

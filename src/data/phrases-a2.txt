@@ -1,0 +1,94 @@
+Können Sie mir helfen?|Can you help me?
+Entschuldigen Sie die Verspätung.|Sorry for being late.
+Ich habe mich verlaufen.|I'm lost.
+Wie komme ich zum Flughafen?|How do I get to the airport?
+Gehen Sie geradeaus und dann links.|Go straight ahead and then left.
+Wann fährt der nächste Zug nach Berlin?|When does the next train to Berlin leave?
+Eine Fahrkarte nach München, bitte.|A ticket to Munich, please.
+Ich möchte einen Tisch für zwei Personen reservieren.|I'd like to reserve a table for two.
+Was empfehlen Sie?|What do you recommend?
+Ich bin allergisch gegen Nüsse.|I'm allergic to nuts.
+Ich esse kein Fleisch.|I don't eat meat.
+Das schmeckt sehr gut.|That tastes very good.
+Ich habe eine Reservierung auf den Namen Müller.|I have a reservation under the name Mueller.
+Gibt es hier WLAN?|Is there Wi-Fi here?
+Wie lautet das Passwort?|What's the password?
+Mein Akku ist leer.|My battery is dead.
+Ich fühle mich nicht gut.|I don't feel well.
+Ich brauche einen Termin.|I need an appointment.
+Haben Sie noch ein Zimmer frei?|Do you still have a room available?
+Wie lange dauert das?|How long does that take?
+Das passt mir gut.|That suits me fine.
+Hast du Zeit?|Do you have time?
+Wollen wir uns treffen?|Shall we meet up?
+Das ist eine gute Idee.|That's a good idea.
+Ich bin dabei.|I'm in.
+Leider kann ich nicht kommen.|Unfortunately I can't come.
+Ich melde mich später.|I'll get back to you later.
+Was machst du am Wochenende?|What are you doing this weekend?
+Ich freue mich auf dich.|I'm looking forward to seeing you.
+Das tut mir leid.|I'm sorry about that.
+Keine Ahnung.|No idea.
+Ich weiß es nicht.|I don't know.
+Ich glaube schon.|I think so.
+Ich bin mir nicht sicher.|I'm not sure.
+Meiner Meinung nach ...|In my opinion ...
+Das stimmt.|That's right.
+Da hast du recht.|You're right about that.
+Ich bin anderer Meinung.|I disagree.
+Ich würde gern ...|I would like to ...
+Entschuldigen Sie, können Sie mir sagen, wie spät es ist?|Excuse me, can you tell me what time it is?
+Wo ist die nächste Apotheke?|Where is the nearest pharmacy?
+Ist hier in der Nähe ein Supermarkt?|Is there a supermarket nearby?
+Bis zur Ampel und dann rechts.|To the traffic lights and then right.
+Nehmen Sie die zweite Straße links.|Take the second street on the left.
+Wie weit ist es bis zum Bahnhof?|How far is it to the station?
+Muss ich umsteigen?|Do I have to change trains?
+Hat der Zug Verspätung?|Is the train delayed?
+Einmal hin und zurück, bitte.|A return ticket, please.
+Der Zug fällt aus.|The train is cancelled.
+Wo kann ich einen Fahrschein kaufen?|Where can I buy a ticket?
+Ich möchte ein Doppelzimmer für zwei Nächte.|I would like a double room for two nights.
+Ist das Frühstück inklusive?|Is breakfast included?
+Um wie viel Uhr ist das Frühstück?|What time is breakfast?
+Ich möchte auschecken.|I would like to check out.
+Die Dusche funktioniert nicht.|The shower does not work.
+Haben Sie das in Blau?|Do you have this in blue?
+Kann ich das anprobieren?|Can I try this on?
+Das ist mir zu groß.|That is too big for me.
+Haben Sie etwas Günstigeres?|Do you have something cheaper?
+Ich möchte das umtauschen.|I would like to exchange this.
+Kann ich den Kassenbon haben?|Can I have the receipt?
+Ich nehme die Tomaten, ein Kilo bitte.|I'll take the tomatoes, one kilo please.
+Wir möchten bitte bestellen.|We would like to order, please.
+Ich nehme das Schnitzel mit Pommes.|I'll have the schnitzel with fries.
+Als Vorspeise nehme ich die Suppe.|As a starter I'll have the soup.
+Was ist das Tagesgericht?|What is the dish of the day?
+Das Essen ist kalt.|The food is cold.
+Könnten wir noch ein Wasser haben?|Could we have another water?
+Es war sehr lecker.|It was very tasty.
+Ich habe mir den Fuß verletzt.|I have injured my foot.
+Ich habe Fieber und Husten.|I have a fever and a cough.
+Wo tut es weh?|Where does it hurt?
+Ich muss zum Arzt.|I have to see a doctor.
+Haben Sie etwas gegen Halsschmerzen?|Do you have something for a sore throat?
+Ich nehme dreimal täglich eine Tablette.|I take one tablet three times a day.
+Ich habe einen Termin um zehn Uhr.|I have an appointment at ten o'clock.
+Kann ich eine Nachricht hinterlassen?|Can I leave a message?
+Könnten Sie bitte lauter sprechen?|Could you please speak louder?
+Die Verbindung ist schlecht.|The connection is bad.
+Ich bin gerade unterwegs.|I am on the go right now.
+Ich schreibe dir eine Nachricht.|I will text you.
+Ich habe meinen Schlüssel vergessen.|I have forgotten my key.
+Meine Tasche wurde gestohlen.|My bag was stolen.
+Es gab einen Unfall.|There has been an accident.
+Vorsicht!|Careful! Watch out!
+Wir haben uns lange nicht gesehen.|We haven't seen each other for a long time.
+Was hast du am Wochenende gemacht?|What did you do at the weekend?
+Ich war im Urlaub.|I was on holiday.
+Wie war dein Tag?|How was your day?
+Hast du Lust auf einen Kaffee?|Do you feel like a coffee?
+Das klingt gut.|That sounds good.
+Ich komme gleich.|I'm coming right away.
+Schade!|Too bad! What a pity!
+Wie findest du den Film?|What do you think of the film?

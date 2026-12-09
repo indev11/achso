@@ -1,0 +1,3 @@
+# The speech runtime is fetched and checksum-checked by tools/fetch_voice.py; the build must not download its own copy.
+[env]
+SHERPA_ONNX_LIB_DIR = { value = "vendor/sherpa/lib", relative = true }
