@@ -4,6 +4,13 @@ import { Capacitor } from '@capacitor/core';
 export const isNative = Capacitor.isNativePlatform();
 export const nativeName = Capacitor.getPlatform() === 'ios' ? 'iPhone app' : 'Android app';
 
+/** Links that open the app (achso://...), including the one that started it: the plugin keeps that until someone listens. */
+export async function onLink(cb: (url: string) => void) {
+  if (!isNative) return;
+  const { App } = await import('@capacitor/app');
+  await App.addListener('appUrlOpen', e => cb(e.url));
+}
+
 /** Give the person a text file. A phone app's web view cannot "download", so it opens the share sheet instead. */
 export async function saveFile(name: string, text: string, type: string) {
   if (!isNative) {

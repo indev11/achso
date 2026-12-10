@@ -3,7 +3,7 @@ import { SYNC_URL } from './config';
 import { isDesktop } from './kv';
 import { profiles, progressPayload, applyPayload, profileFields, applyProfileFields, currentProfile } from './store.svelte';
 import { mergePayload, sameData, emptyPayload, type Payload, type Stamped } from './syncmerge';
-import { newKey, prettyKey, validKey, deriveKeys, seal, open } from './synccrypto';
+import { newKey, prettyKey, validKey, deriveKeys, seal, open, keyFromPair } from './synccrypto';
 
 // Optional sync between your devices. Your profile and progress are locked on the device with a key only you have, and only the locked copy goes to the server.
 const KEY = 'deutsch.sync';
@@ -93,6 +93,16 @@ export async function joinSync(input: string): Promise<boolean> {
   sync.key = prettyKey(input); sync.profile = currentProfile().id; marks = {}; persist();
   const ok = await syncNow();
   if (!ok && !syncOn()) return false;
+  return ok;
+}
+/** A pairing link opened from outside the app. Any app or web page can send one, so nothing happens without a yes. */
+export async function pairFromLink(url: string): Promise<boolean> {
+  const key = keyFromPair(url);
+  if (!SYNC_URL || !key || key === sync.key) return false;
+  const ask = sync.key ? 'This phone already syncs. Switch to the code you just opened?' : 'Pair this phone with your other device?';
+  if (!confirm(`${ask}\n\nOnly say yes if you scanned it from your own computer: whoever made the code can see and change your progress.`)) return false;
+  const ok = await joinSync(key);
+  alert(ok ? 'Paired. Your progress now syncs with your other device.' : sync.err || 'Paired. It will sync in a moment.');
   return ok;
 }
 /** Stop syncing on this device. The copy on the server stays, so other devices keep working. */

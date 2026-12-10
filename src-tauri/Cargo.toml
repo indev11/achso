@@ -1,6 +1,6 @@
 [package]
 name = "learnrealquick"
-version = "1.6.0"
+version = "1.6.1"
 description = "Achso: learn German from A1 to C1"
 license = "MIT"
 edition = "2021"

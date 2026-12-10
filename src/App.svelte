@@ -1,8 +1,9 @@
 <script lang="ts">
   import { CHECK } from './lib/view';
   import { onMount } from 'svelte';
-  import { startAutoSync } from './lib/sync.svelte';
-  import { protectStorage, ui, profiles, prefs, currentProfile, switchProfile, addProfile, type Tab } from './lib/store.svelte';
+  import { startAutoSync, pairFromLink } from './lib/sync.svelte';
+  import { onLink } from './lib/native';
+  import { protectStorage, ui, profiles, prefs, currentProfile, switchProfile, addProfile, setToured, setOnboarded, type Tab } from './lib/store.svelte';
   import { randomName } from './lib/names';
   import { upd, applyUpdate } from './lib/update.svelte';
   import { isDesktop } from './lib/kv';
@@ -35,6 +36,8 @@
   let ready = false;
   onMount(() => {
     protectStorage(); startAutoSync();
+    // the phone's camera read the computer's pairing code
+    void onLink(async url => { if (await pairFromLink(url)) { setToured(true); setOnboarded(true); } });
     // the landing page sends "?q=word": open the Words list on that word, then tidy the address
     const q = new URLSearchParams(location.search).get('q')?.trim();
     if (q) { ui.query = q.slice(0, 60); ui.tab = 'library'; ui.library = 'words'; history.replaceState(null, '', location.pathname + location.hash); }

@@ -1,4 +1,4 @@
-"""Finishes the generated Capacitor projects (android/, ios/ are created in CI and never committed): our icon, version, and the camera and microphone permissions.
+"""Finishes the generated Capacitor projects (android/, ios/ are created in CI and never committed): our icon, version, and the camera and microphone permissions and the achso:// link.
 usage, after `npx cap add android|ios` and `npx tauri icon tools/art/icon-1024.png -o build-icons`:  python tools/mobile.py android|ios"""
 import json, plistlib, re, shutil, sys
 from pathlib import Path
@@ -30,6 +30,18 @@ def android():
                        '    <uses-feature android:name="android.hardware.microphone" android:required="false" />\n</manifest>', s)
         assert c == 1, "could not add the camera and microphone permissions"
         manifest.write_text(s, encoding="utf-8")
+    if 'android:scheme="achso"' not in s:                                 # achso://pair/... opens the app
+        link = (
+                       '    <intent-filter>\n'
+                       '                <action android:name="android.intent.action.VIEW" />\n'
+                       '                <category android:name="android.intent.category.DEFAULT" />\n'
+                       '                <category android:name="android.intent.category.BROWSABLE" />\n'
+                       '                <data android:scheme="achso" />\n'
+                       '            </intent-filter>\n'
+                       '        </activity>')
+        s, d = re.subn(r"</activity>", link, s)
+        assert d == 1, "could not add the achso:// link"
+        manifest.write_text(s, encoding="utf-8")
 
 
 def ios():
@@ -47,6 +59,7 @@ def ios():
     info = plistlib.loads(plist.read_bytes())
     info["NSCameraUsageDescription"] = "Achso uses the camera only to scan the sync code shown by your other device."
     info["NSMicrophoneUsageDescription"] = "Achso uses the microphone only when you tap Say it, to play your voice back to you. Nothing is saved or sent."
+    info["CFBundleURLTypes"] = [{"CFBundleURLName": "io.github.indev11.achso", "CFBundleURLSchemes": ["achso"]}]
     plist.write_bytes(plistlib.dumps(info))
 
 

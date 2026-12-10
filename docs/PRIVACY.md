@@ -15,7 +15,7 @@ Unless you turn on sync, your data stays on your device. Settings has a button t
 ## Microphone and camera
 
 - **Say it** (the button on a card) opens the microphone only while you hold a recording of up to 6 seconds. The recording stays in memory, plays back once next to the German clip, and is dropped when the card changes. It is never saved or uploaded. If you refuse the permission, nothing is recorded and the rest of the app works as before.
-- **Scan QR code** (sync pairing, phone) opens the camera only on that screen. Frames are read on the device and not kept.
+- **Scan QR code** (sync pairing, phone) opens the camera only on that screen. Frames are read on the device and not kept. The code is also an `achso://` link, so the phone's own camera can open it; the app always asks before pairing from a link.
 
 ## What goes over the network
 

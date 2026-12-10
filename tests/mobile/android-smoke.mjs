@@ -29,6 +29,10 @@ try {
   // Android's back button walks back instead of closing the app
   await device.shell('input keyevent 4');
   await page.getByRole('heading', { level: 1 }).filter({ hasText: /Guten|Hallo/ }).waitFor({ timeout: 20_000 });
+  // the link in the computer's QR code opens the app, which asks before pairing
+  const asked = new Promise((ok, no) => { setTimeout(() => no(new Error('the pairing link asked nothing')), 30_000); page.once('dialog', d => { ok(d.message()); d.dismiss(); }); });
+  await device.shell(`am start -a android.intent.action.VIEW -d achso://pair/AAAAA-AAAAA-AAAAA-AAAAA-AAAAAA ${PKG}`);
+  assert.match(await asked, /Pair this phone/);
   assert.deepEqual(errors, [], 'page errors');
   console.log('Android smoke test passed');
 } finally {

@@ -133,6 +133,7 @@ describe('pairing code', () => {
   it('carries the key, and nothing else is taken for one', () => {
     const k = newKey();
     expect(keyFromPair(pairText(k))).toBe(k);
-    for (const bad of ['', k, 'https://example.com/#' + k, 'achso:pair:ABC', 'achso:pair:' + k + 'AAAA', 'otpauth://totp/x?secret=' + k]) expect(keyFromPair(bad)).toBeNull();
+    expect(keyFromPair('achso:pair:' + k)).toBe(k);                       // shown by 1.6.0
+    for (const bad of ['', k, 'https://example.com/#' + k, 'achso:pair:ABC', 'achso://pair/ABC', 'achso://other/' + k, 'achso:pair:' + k + 'AAAA', 'otpauth://totp/x?secret=' + k]) expect(keyFromPair(bad)).toBeNull();
   });
 });

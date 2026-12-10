@@ -175,7 +175,7 @@
       <button class="btn" type="submit" disabled={sync.busy}>Connect</button>
     </form>
   {:else}
-    <p class="muted">Sync is on for <b>{currentProfile().name}</b>. On your phone, open Settings, then Sync, and scan the QR code (or type the key). That device then takes this name, picture and study settings, and adds this progress to its own. Theme, text size and your own books stay on each device.</p>
+    <p class="muted">Sync is on for <b>{currentProfile().name}</b>. Show the QR code, then point an iPhone's camera at it, or in Achso on the phone open Settings, Sync, Scan QR code (or type the key). That device then takes this name, picture and study settings, and adds this progress to its own. Theme, text size and your own books stay on each device.</p>
     <div class="row"><button class="btn block" aria-expanded={showQr} onclick={() => showQr = !showQr}>{showQr ? 'Hide QR code' : 'Show QR code'}</button></div>
     {#if showQr}
       <PairQr text={pairText(sync.key)} />

@@ -10,9 +10,9 @@ export const cleanKey = (s: string) => s.toUpperCase().replace(/[^A-Z2-7]/g, '')
 export const validKey = (s: string) => cleanKey(s).length === 26;
 export const prettyKey = (s: string) => { const k = cleanKey(s); return [k.slice(0, 5), k.slice(5, 10), k.slice(10, 15), k.slice(15, 20), k.slice(20)].filter(Boolean).join('-'); };
 
-/** What the pairing QR code holds. Anything else a camera reads is not a key. */
-export const pairText = (k: string) => `achso:pair:${prettyKey(k)}`;
-export const keyFromPair = (t: string) => { const m = /^achso:pair:([A-Z2-7-]{26,34})$/.exec(t.trim()); return m && cleanKey(m[1]).length === 26 ? prettyKey(m[1]) : null; };
+/** What the pairing QR code holds: a link, so the phone's camera can open the app. Anything else is not a key. 1.6.0 wrote "achso:pair:". */
+export const pairText = (k: string) => `achso://pair/${prettyKey(k)}`;
+export const keyFromPair = (t: string) => { const m = /^achso:(?:\/\/pair\/|pair:)([A-Z2-7-]{26,34})$/.exec(t.trim()); return m && cleanKey(m[1]).length === 26 ? prettyKey(m[1]) : null; };
 
 const enc = new TextEncoder(), dec = new TextDecoder();
 const sha = async (s: string) => new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)));

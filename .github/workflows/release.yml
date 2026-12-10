@@ -48,7 +48,7 @@ jobs:
           releaseBody: |
             Windows installer: Achso_*_x64-setup.exe (unsigned: Windows SmartScreen will warn).
             Android: Achso_*.apk. iPhone: Achso_*.ipa, through AltStore.
-            New: a daily session built from what is due, review that spaces itself, and a phone pairing code you scan.
+            New: pair an iPhone by pointing its Camera at the code on your computer.
             Linux (.deb, .AppImage) and macOS (.dmg) builds are experimental and have not been tested yet.
             See the changelog in Settings → App → What's new.
           releaseDraft: false
