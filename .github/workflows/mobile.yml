@@ -124,3 +124,14 @@ jobs:
         run: |
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "Achso $GITHUB_REF_NAME" --notes "" || true
           gh release upload "$GITHUB_REF_NAME" out/*.ipa --clobber
+
+  # The website holds the AltStore source, which lists the newest iPhone build: publish it again now that there is one.
+  altstore:
+    needs: ios
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY"
+        env: { GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
