@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="public/icon.svg" alt="" width="96">
+<img src="docs/img/social.png?v=1.7.0" alt="Achso: learn German from A1 to C1. Free, private, offline." width="100%">
 
-# Achso
-
-**Learn German from what you read and hear.**
-
-<sub>Formerly LearnRealQuick and Klartext.</sub>
+**Learn German from what you read and hear.** <sub>Formerly LearnRealQuick and Klartext.</sub>
 
 [![Release](https://img.shields.io/github/v/release/indev11/achso?style=flat-square&color=1e48d6)](https://github.com/indev11/achso/releases/latest)
 ![Platforms](https://img.shields.io/badge/Windows%20%7C%20Android%20%7C%20iPhone%20%7C%20Web-111111?style=flat-square)
@@ -39,13 +35,13 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 > [!IMPORTANT]
 > Early beta. The course text has not been reviewed by a native speaker or teacher. Read [Status and limitations](#status-warnings-and-limitations) before relying on it.
 
-## ✨ Features
+## Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔁 Today's session
+### Today's session
 
 - One button on Today. It plays what is due first, then ten new cards. You can still choose your own cards from Study, Review.
 - Reviews space themselves: a card you get right comes back after 1, 3, 7, 15 and 33 days. A card you miss comes back a few cards later in the same session.
@@ -56,7 +52,7 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 </td>
 <td width="50%" valign="top">
 
-### 📚 Learn
+### Learn
 
 - A 114-unit course path, A1 to C1. About half the units start with a short grammar note; each has about 25 cards, a typing round and a test.
 - More than 3,700 cards with audio: words with their plurals, irregular verbs (Präteritum and Perfekt), phrases, slang and sentences. The first A1 cards teach the words you need first.
@@ -68,12 +64,12 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 <tr>
 <td width="50%" valign="top">
 
-### 🔁 Revise
+### Revise
 
 - Flashcards in both directions, or mixed, in your own selection (level, starred, missed).
 - A cover-and-test word list.
 
-### ✍️ Practice
+### Practice
 
 - Translate a sentence with a word bank, fill in the blank, and dictation. Sessions have no set length; you end them.
 - Daily streak, minutes studied and a year-long activity grid.
@@ -81,7 +77,7 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 </td>
 <td width="50%" valign="top">
 
-### 🌍 Everywhere
+### Everywhere
 
 - Offline after the first load. Backup and restore your data to a file.
 - Five profile pictures drawn from the logo. Pair a phone by scanning a QR code from the computer.
@@ -92,14 +88,14 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 </tr>
 </table>
 
-## 📦 Install
+## Install
 
 | Platform | How |
 |---|---|
-| 🪟 **Windows** | Download the installer from [Releases](https://github.com/indev11/achso/releases/latest). It is not code-signed, so SmartScreen will say "unknown publisher": choose More info, then Run anyway. |
-| 🤖 **Android** | 8 or newer. Download the `.apk` from [Releases](https://github.com/indev11/achso/releases/latest) and open it on the phone. Android asks you to allow installs from your browser first. |
-| 🍎 **iPhone / iPad** | iOS 16 or newer. With [AltStore](https://altstore.io) set up, add the source `https://indev11.github.io/achso/altstore.json`, or download the `.ipa` from [Releases](https://github.com/indev11/achso/releases/latest) and open it in AltStore. With a free Apple ID, AltStore has to refresh the app every 7 days. |
-| 🌐 **Browser (PWA)** | Open <https://indev11.github.io/achso/app/>. On iPhone, use Share, then Add to Home Screen. Installed web apps are exempt from Safari's 7-day clean-up of site storage. |
+| **Windows** | Download the installer from [Releases](https://github.com/indev11/achso/releases/latest). It is not code-signed, so SmartScreen will say "unknown publisher": choose More info, then Run anyway. |
+| **Android** | 8 or newer. Download the `.apk` from [Releases](https://github.com/indev11/achso/releases/latest) and open it on the phone. Android asks you to allow installs from your browser first. |
+| **iPhone / iPad** | iOS 16 or newer. With [AltStore](https://altstore.io) set up, add the source `https://indev11.github.io/achso/altstore.json`, or download the `.ipa` from [Releases](https://github.com/indev11/achso/releases/latest) and open it in AltStore. With a free Apple ID, AltStore has to refresh the app every 7 days. |
+| **Browser (PWA)** | Open <https://indev11.github.io/achso/app/>. On iPhone, use Share, then Add to Home Screen. Installed web apps are exempt from Safari's 7-day clean-up of site storage. |
 
 <details>
 <summary><b>Build from source</b> (Node 22)</summary>
@@ -125,7 +121,7 @@ To use the app on your phone from your own PC without hosting it anywhere, `npm 
 
 </details>
 
-## 🔒 Privacy
+## Privacy
 
 No account, no analytics, no ads. Progress and settings are stored in your browser (web) or in a SQLite file in your user folder (Windows).
 
@@ -149,7 +145,7 @@ Details: [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Reader.** .txt, .epub and .pdf files that contain real text. Scanned PDFs without a text layer will not work. A translation file next to your book is optional; without one you still get word meanings. Rewriting a book at an easier level and translating it for you are not built.
 - **No accounts or community yet.**
 
-## 🧱 Tech stack
+## Tech stack
 
 Svelte 5, TypeScript and Vite. PWA through vite-plugin-pwa (Workbox). Windows desktop app with Tauri 2 (a thin Rust shell: SQLite through `tauri-plugin-sql`, signed self-updates). Android and iPhone apps with Capacitor, built by `.github/workflows/mobile.yml`. PDF text with pdf.js, EPUB with fflate. Tests with Vitest and Playwright. Type: Archivo, Inter, Source Serif 4, JetBrains Mono, Fraunces, Bricolage Grotesque.
 
@@ -172,11 +168,11 @@ Course data format: `german|english|note` per line. Nouns: `der Tag, -e|day`. Af
 
 </details>
 
-## 🤝 Contributing
+## Contributing
 
 Corrections to the course content are the most useful contribution: wrong or unnatural German, wrong meanings, wrong levels. Open an issue with the card or unit and the fix, or send a pull request against the files in `src/data/`. Bug reports and small fixes are welcome too. Run `npm run check`, `npm test` and `npm run test:e2e` before sending code.
 
-## 🗺️ Roadmap
+## Roadmap
 
 - Gentler spacing that learns from how hard each card is for you.
 - Content review by a native speaker or teacher.
@@ -187,6 +183,6 @@ Corrections to the course content are the most useful contribution: wrong or unn
 
 No dates.
 
-## 📄 Licence and credits
+## Licence and credits
 
 The source code and the course text are [MIT](LICENSE) (c) 2026 indev11. Fonts, libraries and the voice models have their own licences, listed in [CREDITS.md](CREDITS.md).

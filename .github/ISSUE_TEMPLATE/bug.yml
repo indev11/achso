@@ -1,0 +1,12 @@
+name: Bug report
+description: Something in Achso does not work
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes: {label: Where does it happen, description: "Windows, Android, iPhone or web, and the version from Settings, App", placeholder: "Windows 1.7.0"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "What you did, what you expected and what you saw. A screenshot helps."}
+    validations: {required: true}
