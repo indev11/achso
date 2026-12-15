@@ -114,3 +114,6 @@ select:focus,.num:focus,.txt:focus,.tsearch:focus-within{border-color:var(--ink)
 
 /* ---- icons: one stroke, text colour ---- */
 .tab svg,.tnav svg,.tsearch svg{stroke-width:1.6}
+
+/* keycaps: opacity lowered their contrast below 4.5:1 on paper */
+kbd{opacity:1}
