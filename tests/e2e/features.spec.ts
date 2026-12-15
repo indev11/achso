@@ -183,7 +183,7 @@ test.describe('profile', () => {
     await group.getByRole('radio', { name: 'Picture 3', exact: true }).click();
     expect((await profile(app)).avatar).toBe('preset:p3');
     await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p3\.svg/);
-    expect(await app.evaluate(() => fetch('pfps/p6.svg').then(r => r.headers.get('content-type')))).toContain('image/svg');
+    expect(await app.evaluate(() => fetch('pfps/p5.svg').then(r => r.headers.get('content-type')))).toContain('image/svg');
     await app.evaluate(() => localStorage.setItem('deutsch.profiles', JSON.stringify({ list: [{ id: 'u1', name: 'Asha', avatar: 'preset:p17' }], current: 'u1' })));
     await app.reload();
     await nav(app, 'Settings').click();

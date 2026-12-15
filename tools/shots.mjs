@@ -9,7 +9,7 @@ const browser = await chromium.launch({ channel: process.argv[3] });
 
 async function open(width, height, scale = 1) {
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: scale });
-  await ctx.addInitScript(() => { localStorage.setItem('deutsch.onboarded', '1'); localStorage.setItem('deutsch.toured', '1'); localStorage.setItem('deutsch.theme', 'dark'); });
+  await ctx.addInitScript(() => { localStorage.setItem('deutsch.onboarded', '1'); localStorage.setItem('deutsch.toured', '1'); localStorage.setItem('deutsch.theme', 'light'); localStorage.setItem('deutsch.look', 'bauhaus'); });
   const page = await ctx.newPage();
   const home = async () => { await page.goto(BASE); await page.getByRole('heading', { level: 1 }).waitFor({ timeout: 60_000 }); };
   const nav = n => page.getByRole('navigation', { name: 'Main' }).getByRole('button', { name: n, exact: true }).first().click();

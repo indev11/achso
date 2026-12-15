@@ -8,11 +8,11 @@
 
 <sub>Formerly LearnRealQuick and Klartext.</sub>
 
-[![Release](https://img.shields.io/github/v/release/indev11/achso?style=flat-square&color=2ba4ee)](https://github.com/indev11/achso/releases/latest)
+[![Release](https://img.shields.io/github/v/release/indev11/achso?style=flat-square&color=1e48d6)](https://github.com/indev11/achso/releases/latest)
 ![Platforms](https://img.shields.io/badge/Windows%20%7C%20Android%20%7C%20iPhone%20%7C%20Web-111111?style=flat-square)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-111111?style=flat-square)](LICENSE)
 
-[![Open the web app](https://img.shields.io/badge/Open%20the%20web%20app-2ba4ee?style=for-the-badge)](https://indev11.github.io/achso/app/)
+[![Open the web app](https://img.shields.io/badge/Open%20the%20web%20app-1e48d6?style=for-the-badge)](https://indev11.github.io/achso/app/)
 [![Download](https://img.shields.io/badge/Download-111111?style=for-the-badge&logo=github)](https://github.com/indev11/achso/releases/latest)
 
 [Landing page](https://indev11.github.io/achso/) · [Releases](https://github.com/indev11/achso/releases) · [Credits](CREDITS.md) · [Privacy](docs/PRIVACY.md) · [Content notes](docs/CONTENT.md)
@@ -23,17 +23,17 @@ A free course from A1 to C1 with a daily session that spaces your reviews. It ru
 
 I built this for my own German learning journey. I'm sharing it in the hope that other learners find it useful too.
 
-<p align="center"><img src="docs/img/home-desktop.png?v=1.6.0" alt="Home screen on desktop" width="100%"></p>
+<p align="center"><img src="docs/img/home-desktop.png?v=1.7.0" alt="Home screen on desktop" width="100%"></p>
 
 <p align="center">
-  <img src="docs/img/learn-path.png?v=1.6.0" alt="Course path with a unit open" width="32%">
-  <img src="docs/img/reader.png?v=1.6.0" alt="Reader with the translation below the paragraph" width="32%">
-  <img src="docs/img/practice.png?v=1.6.0" alt="Practice: translating a sentence" width="32%">
+  <img src="docs/img/learn-path.png?v=1.7.0" alt="Course path with a unit open" width="32%">
+  <img src="docs/img/reader.png?v=1.7.0" alt="Reader with the translation below the paragraph" width="32%">
+  <img src="docs/img/practice.png?v=1.7.0" alt="Practice: translating a sentence" width="32%">
 </p>
 
 <p align="center">
-  <img src="docs/img/phone-home.png?v=1.6.0" alt="Home screen on a phone" width="220">
-  <img src="docs/img/phone-reader.png?v=1.6.0" alt="Reader on a phone" width="220">
+  <img src="docs/img/phone-home.png?v=1.7.0" alt="Home screen on a phone" width="220">
+  <img src="docs/img/phone-reader.png?v=1.7.0" alt="Reader on a phone" width="220">
 </p>
 
 > [!IMPORTANT]
@@ -84,8 +84,8 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 ### 🌍 Everywhere
 
 - Offline after the first load. Backup and restore your data to a file.
-- Six profile pictures. Pair a phone by scanning a QR code from the computer.
-- Dark, Light or follow the system.
+- Five profile pictures drawn from the logo. Pair a phone by scanning a QR code from the computer.
+- Three looks: Bauhaus (paper and ink, light or dark), Schwarzwald (forest and brass) and Nordlicht (midnight and aurora).
 - Pre-generated audio, with your system voice as a fallback.
 
 </td>
@@ -151,7 +151,7 @@ Details: [docs/PRIVACY.md](docs/PRIVACY.md).
 
 ## 🧱 Tech stack
 
-Svelte 5, TypeScript and Vite. PWA through vite-plugin-pwa (Workbox). Windows desktop app with Tauri 2 (a thin Rust shell: SQLite through `tauri-plugin-sql`, signed self-updates). Android and iPhone apps with Capacitor, built by `.github/workflows/mobile.yml`. PDF text with pdf.js, EPUB with fflate. Tests with Vitest and Playwright. Type: Inter, Source Serif 4, JetBrains Mono.
+Svelte 5, TypeScript and Vite. PWA through vite-plugin-pwa (Workbox). Windows desktop app with Tauri 2 (a thin Rust shell: SQLite through `tauri-plugin-sql`, signed self-updates). Android and iPhone apps with Capacitor, built by `.github/workflows/mobile.yml`. PDF text with pdf.js, EPUB with fflate. Tests with Vitest and Playwright. Type: Archivo, Inter, Source Serif 4, JetBrains Mono, Fraunces, Bricolage Grotesque.
 
 <details>
 <summary><b>Project structure</b></summary>

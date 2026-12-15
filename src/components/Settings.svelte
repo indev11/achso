@@ -17,7 +17,7 @@
   import { randomName } from '../lib/names';
   import { setOnboarded, setToured } from '../lib/store.svelte';
   import { toggleFullscreen } from '../lib/window';
-  import type { Theme } from '../lib/store.svelte';
+  import type { Theme, Look } from '../lib/store.svelte';
   import { upd, VERSION, CHANGES, checkUpdate, applyUpdate } from '../lib/update.svelte';
 
   const fmt = (r: number) => `${+r.toFixed(2)}×`;
@@ -124,8 +124,12 @@
   </section>
 {:else if section === 'appearance'}
   <section class="panel"><h2>Appearance</h2>
+    <div class="row"><span>Look</span>
+      <Seg label="Look" items={[['bauhaus', 'Bauhaus'], ['schwarzwald', 'Schwarzwald'], ['nordlicht', 'Nordlicht']]} value={prefs.look} onpick={v => prefs.look = v as Look} /></div>
+    {#if prefs.look === 'bauhaus'}
     <div class="row"><span>Theme</span>
       <Seg label="Theme" items={[['dark', 'Dark'], ['light', 'Light'], ['system', 'System']]} value={prefs.theme} onpick={v => prefs.theme = v as Theme} /></div>
+    {/if}
     <div class="row"><span>Text size</span>
       <Seg label="Text size" items={[['0.9', 'Small'], ['1', 'Normal'], ['1.1', 'Large'], ['1.25', 'Larger']]} value={String(prefs.zoom)} onpick={v => prefs.zoom = +v} /></div>
     <div class="row"><label for="mot">Reduce motion</label><input class="sw" id="mot" type="checkbox" role="switch" checked={prefs.motion === 'reduce'} onchange={e => prefs.motion = e.currentTarget.checked ? 'reduce' : 'auto'}></div>

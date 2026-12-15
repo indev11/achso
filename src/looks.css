@@ -1,0 +1,33 @@
+/* Looks: Schwarzwald (forest and brass, serif titles) and Nordlicht (midnight and aurora, rounded display type).
+   Both are dark only. They override the Bauhaus tokens and shapes in bauhaus.css; Bauhaus itself is the default (no overrides). */
+:root[data-look=schwarzwald],:root[data-look=schwarzwald][data-theme]{
+  color-scheme:dark;--display:"Fraunces",Georgia,serif;--r-ctl:10px;--r-card:16px;
+  --bg:#0e1913;--side:#101d16;--surface:#16251d;--raised:#1b2d23;--paper:#1b2d23;--fill:#21342a;
+  --ink:#f0e9d8;--ink2:#9fad9c;--line:#2a3d32;--rule:#223329;--hard:#e3b65b;
+  --accent:#e3b65b;--accent-rgb:227 182 91;--on-accent:#0c140f;--cyan:#e3b65b;--violet:#e3b65b;--warm:#e3b65b;--warm-rgb:227 182 91;
+  --good:#8fd0a0;--bad:#f0899b;--warn:#e59a4b;--der:#8ec5e8;--die:#f0899b;--das:#e3b65b;--das-fill:#e3b65b;--none:#6f7f72;
+  --edge:rgb(0 0 0 / .5);
+}
+:root[data-look=schwarzwald] h1,:root[data-look=schwarzwald] .hero2 h2,:root[data-look=schwarzwald] .big{font-weight:700;letter-spacing:-.01em}
+:root[data-look=schwarzwald] .paper,:root[data-look=schwarzwald] .btn.primary{border:1px solid var(--line);box-shadow:0 6px 0 -2px #000}
+:root[data-look=schwarzwald] .btn.primary{border-color:transparent;box-shadow:none}
+:root[data-look=schwarzwald] .paper{box-shadow:0 14px 32px -18px #000}
+:root[data-look=schwarzwald] .chip[aria-pressed=true],:root[data-look=schwarzwald] .seg button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+:root[data-look=schwarzwald] .goal i,:root[data-look=schwarzwald] .rprog i{background:var(--accent)}
+
+:root[data-look=nordlicht],:root[data-look=nordlicht][data-theme]{
+  color-scheme:dark;--display:"Bricolage Grotesque","Inter",system-ui,sans-serif;--ui:"Bricolage Grotesque","Inter",system-ui,sans-serif;--r-ctl:12px;--r-card:18px;
+  --bg:#070b1f;--side:#0a1029;--surface:#11183a;--raised:#161f48;--paper:#161f48;--fill:#1b2354;
+  --ink:#f2f4ff;--ink2:#9aa3c7;--line:rgb(242 244 255 / .14);--rule:rgb(242 244 255 / .08);--hard:#7aa2ff;
+  --accent:#7aa2ff;--accent-rgb:122 162 255;--on-accent:#070b1f;--cyan:#3ef0c0;--violet:#8e6cff;--warm:#ffb86b;--warm-rgb:255 184 107;
+  --good:#3ef0c0;--bad:#ff6fb5;--warn:#ffb86b;--der:#7aa2ff;--die:#ff6fb5;--das:#3ef0c0;--das-fill:#3ef0c0;--none:#5e6a99;
+  --edge:rgb(0 0 0 / .5);
+}
+:root[data-look=nordlicht] body{background:radial-gradient(60vw 40vh at 15% -5%,rgb(110 80 220 / .28),transparent 70%),radial-gradient(50vw 40vh at 90% 0,rgb(40 200 170 / .16),transparent 70%),var(--bg) fixed}
+:root[data-look=nordlicht] h1,:root[data-look=nordlicht] .hero2 h2,:root[data-look=nordlicht] .big{font-weight:800;letter-spacing:-.02em}
+:root[data-look=nordlicht] .paper{border:1px solid var(--line);box-shadow:0 18px 40px -20px #000}
+:root[data-look=nordlicht] .btn.primary{border:0;box-shadow:none;background:linear-gradient(135deg,#7aa2ff,#a68cff)}
+:root[data-look=nordlicht] .chip[aria-pressed=true],:root[data-look=nordlicht] .seg button[aria-pressed=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+:root[data-look=nordlicht] .goal i,:root[data-look=nordlicht] .rprog i{background:var(--das)}
+/* the light theme rule in bauhaus.css must not whiten button text on these dark looks */
+:root[data-look=schwarzwald][data-theme] .btn.primary,:root[data-look=nordlicht][data-theme] .btn.primary{color:var(--on-accent)}

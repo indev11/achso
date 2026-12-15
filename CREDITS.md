@@ -11,6 +11,9 @@ Served from the `@fontsource` npm packages and `landing/fonts/`. All three are S
 | Inter | The Inter Project Authors (Rasmus Andersson) | [OFL-1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt) |
 | JetBrains Mono | The JetBrains Mono Project Authors (JetBrains s.r.o.) | [OFL-1.1](https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt) |
 | Source Serif 4 | Adobe (Source Serif Project Authors) | [OFL-1.1](https://github.com/adobe-fonts/source-serif/blob/main/LICENSE.md) |
+| Archivo | The Archivo Project Authors (Omnibus-Type) | [OFL-1.1](https://github.com/Omnibus-Type/Archivo/blob/master/OFL.txt) |
+| Fraunces | The Fraunces Project Authors (Undercase Type) | [OFL-1.1](https://github.com/undercasetype/Fraunces/blob/master/OFL.txt) |
+| Bricolage Grotesque | The Bricolage Grotesque Project Authors (Mathieu Triay) | [OFL-1.1](https://github.com/ateliertriay/bricolage/blob/main/OFL.txt) |
 
 Full text of the OFL: <https://openfontlicense.org/open-font-license-official-text/>. The `@fontsource` packaging itself is MIT.
 

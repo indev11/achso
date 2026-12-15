@@ -7,7 +7,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
-BG, LETTER, DOT = "#000000", "#f2f3f5", "#2ba4ee"
+BG, LETTER = "#111111", "#f8f3e7"
+DOT_COLORS = ["#2f5bff", "#e5322d"]                      # der blue, die red: the two dots are the umlaut
 DOTS, DOT_R = [(23, 15), (41, 15)], 5                    # on a 64 x 64 grid
 RING, RING_R, STROKE = (32, 39), 13.5, 7.5
 
@@ -17,22 +18,22 @@ def tile(size: int, rounded: bool = True, scale: float = 1.0) -> Image.Image:
     u = S / 64
     im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(15 * u) if rounded else 0, fill=BG)
+    d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(4 * u) if rounded else 0, fill=BG)
 
     def box(cx, cy, r):
         x, y = 32 + (cx - 32) * scale, 32 + (cy - 32) * scale
         return [(x - r * scale) * u, (y - r * scale) * u, (x + r * scale) * u, (y + r * scale) * u]
 
-    for cx, cy in DOTS:
-        d.ellipse(box(cx, cy, DOT_R), fill=DOT)
+    for (cx, cy), col in zip(DOTS, DOT_COLORS):
+        d.ellipse(box(cx, cy, DOT_R), fill=col)
     d.ellipse(box(*RING, RING_R + STROKE / 2), fill=LETTER)
     d.ellipse(box(*RING, RING_R - STROKE / 2), fill=BG)
     return im.resize((size, size), Image.LANCZOS)
 
 
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
-       f'<rect width="64" height="64" rx="15" fill="{BG}"/>'
-       + "".join(f'<circle cx="{x}" cy="{y}" r="{DOT_R}" fill="{DOT}"/>' for x, y in DOTS)
+       f'<rect width="64" height="64" rx="4" fill="{BG}"/>'
+       + "".join(f'<circle cx="{x}" cy="{y}" r="{DOT_R}" fill="{c}"/>' for (x, y), c in zip(DOTS, DOT_COLORS))
        + f'<circle cx="{RING[0]}" cy="{RING[1]}" r="{RING_R}" fill="none" stroke="{LETTER}" stroke-width="{STROKE}"/></svg>\n')
 for f in (ROOT / "public" / "icon.svg", ROOT / "landing" / "icon.svg"):
     f.write_text(svg, encoding="utf-8", newline="\n")

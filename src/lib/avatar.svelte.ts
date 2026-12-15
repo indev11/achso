@@ -2,7 +2,7 @@ import { kvGet, kvSet, kvRemove } from './kv';
 import type { Profile } from './store.svelte';
 
 // Profile pictures: ready-made ones in public/pfps (p1.svg ...), or your own image or GIF. With none, the avatar shows your initial.
-export const PRESETS = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'];
+export const PRESETS = ['p1', 'p2', 'p3', 'p4', 'p5'];
 export const MAX_GIF = 600_000;
 const custom = $state<Record<string, string>>({});
 const key = (id: string) => `deutsch.av.${id}`;

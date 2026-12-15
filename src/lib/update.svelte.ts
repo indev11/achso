@@ -5,6 +5,7 @@ import { isNative } from './native';
 /** Version shown in Settings. Bump "version" in package.json and add a line to CHANGES for each release. */
 export const VERSION = __APP_VERSION__;
 export const CHANGES: [string, string[]][] = [
+  ['1.7.0', ['New Bauhaus look: paper and ink, flat surfaces, one hard shadow on the card and the main button', 'Choose a look in Settings, Appearance: Bauhaus, Schwarzwald or Nordlicht', 'New logo and five new profile pictures drawn from it']],
   ['1.6.1', ['Pair an iPhone by pointing its Camera at the code on your computer', 'The app asks before it pairs from a link']],
   ['1.6.0', [
     "Today's session: one button, built from what is due plus new cards; cards you miss come back a few cards later",

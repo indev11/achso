@@ -64,7 +64,10 @@ export const S: Progress = $state(loadProgress(profiles.current));
 // anyone who already has data on this device has seen the app before: skip the welcome tour for them (runs before the first save below)
 const OKEY = 'deutsch.onboarded', TOKEY = 'deutsch.toured';
 try { if (kvGet(OKEY) === null && (kvGet(PKEY) || kvGet(LEGACY))) { kvSet(OKEY, '1'); kvSet(TOKEY, '1'); } } catch { /* blocked storage */ }
-export const prefs = $state<{ theme: Theme; lastBackup: number; persisted: boolean | null; onboarded: boolean; toured: boolean; zoom: number; motion: 'auto' | 'reduce'; hints: boolean }>({
+export const LOOKS = ['bauhaus', 'schwarzwald', 'nordlicht'] as const;
+export type Look = typeof LOOKS[number];
+export const prefs = $state<{ look: Look; theme: Theme; lastBackup: number; persisted: boolean | null; onboarded: boolean; toured: boolean; zoom: number; motion: 'auto' | 'reduce'; hints: boolean }>({
+  look: ((l: string | null) => (LOOKS as readonly string[]).includes(l ?? '') ? l as Look : 'bauhaus')(kvGet('deutsch.look')),
   theme: ((t: string | null) => (t === 'light' || t === 'system' ? t : 'dark'))(kvGet(TKEY)),   // the old OLED and Grey themes are now Dark
   lastBackup: +(kvGet(BKEY) ?? 0), persisted: null, onboarded: kvGet(OKEY) === '1', toured: kvGet(TOKEY) === '1',
   zoom: +(kvGet('deutsch.zoom') ?? 1) || 1, motion: kvGet('deutsch.motion') === 'reduce' ? 'reduce' : 'auto', hints: kvGet('deutsch.hints') !== '0',
@@ -86,6 +89,8 @@ $effect.root(() => {
   $effect(() => {
     try { kvSet(TKEY, prefs.theme); localStorage.setItem(TKEY, prefs.theme); } catch { /* ignore */ }   // index.html reads localStorage before the app starts
     document.documentElement.dataset.theme = prefs.theme;
+    try { kvSet('deutsch.look', prefs.look); localStorage.setItem('deutsch.look', prefs.look); } catch { /* ignore */ }
+    document.documentElement.dataset.look = prefs.look;
   });
   $effect(() => {                              // text size, motion and shortcut hints
     try { kvSet('deutsch.zoom', String(prefs.zoom)); kvSet('deutsch.motion', prefs.motion); kvSet('deutsch.hints', prefs.hints ? '1' : '0'); } catch { /* ignore */ }

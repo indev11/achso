@@ -6,6 +6,6 @@
 <img class="logo" src="{import.meta.env.BASE_URL}icon.svg" width={size} height={size} alt="" draggable="false">
 
 <style>
-  /* the hairline keeps the black tile visible on black themes */
-  .logo{display:block;flex:none;user-select:none;border-radius:23.5%;box-shadow:0 0 0 1px var(--line)}
+  /* the hairline keeps the ink tile visible on dark themes */
+  .logo{display:block;flex:none;user-select:none;border-radius:6%;box-shadow:0 0 0 1px var(--line)}
 </style>

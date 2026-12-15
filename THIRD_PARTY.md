@@ -2,7 +2,7 @@
 
 Achso is MIT licensed (see LICENSE). It includes or depends on:
 
-- Inter, JetBrains Mono, Source Serif 4: SIL Open Font License 1.1
+- Archivo, Fraunces, Bricolage Grotesque, Inter, JetBrains Mono, Source Serif 4: SIL Open Font License 1.1
 - Svelte, fflate, Workbox, vite-plugin-pwa: MIT
 - pdfjs-dist: Apache-2.0
 - Tauri 2 and its plugins: MIT or Apache-2.0

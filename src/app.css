@@ -1050,49 +1050,6 @@ select:focus,.num:focus,.txt:focus{border-color:var(--accent)}
 .seg button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .spk{gap:8px}.paper .lang{display:inline-flex;gap:6px;align-items:center}
 
-/* ---------- glass touch: bars and floating things see through a little; text panels stay solid ---------- */
-:root{--tint:rgb(11 11 13 / .64)}
-/* liquid glass, every theme: see-through panels with blur, a bright top edge, a soft bloom under accent things */
-:root{--gl-top:rgb(255 255 255 / .075);--gl-edge:rgb(255 255 255 / .13);--gl-hi:rgb(255 255 255 / .16);--gl-drop:0 8px 28px rgb(0 0 0 / .4);--gl-mix:62%;--bloom:.32}
-:root[data-theme=light]{--gl-top:rgb(255 255 255 / .7);--gl-edge:rgb(0 0 0 / .08);--gl-hi:rgb(255 255 255 / .95);--gl-drop:0 8px 26px rgb(30 40 90 / .10);--gl-mix:66%;--bloom:.2}
-@media (prefers-color-scheme:light){:root[data-theme=system]{--gl-top:rgb(255 255 255 / .7);--gl-edge:rgb(0 0 0 / .08);--gl-hi:rgb(255 255 255 / .95);--gl-drop:0 8px 26px rgb(30 40 90 / .10);--gl-mix:66%;--bloom:.2}}
-:root :is(.panel,.pillcard,.hero2,.tsearch){
-  background:linear-gradient(160deg,var(--gl-top),transparent 55%),color-mix(in srgb,var(--surface) var(--gl-mix),transparent);
-  -webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);
-  border-color:var(--gl-edge);
-  box-shadow:inset 0 1px 0 var(--gl-hi),var(--gl-drop);
-}
-/* popups sit on top of text, so they keep their solid background; only the bright edge and shadow are added */
-:root :is(.menu,.gloss,.update,.tip,.welcome){
-  border-color:var(--gl-edge);
-  box-shadow:inset 0 1px 0 var(--gl-hi),var(--gl-drop);
-}
-:root .btn.primary{box-shadow:inset 0 1px 0 rgb(255 255 255 / .3),0 0 22px rgb(var(--accent-rgb) / var(--bloom))}
-:root :is(.chip,.seg button)[aria-pressed=true]{box-shadow:inset 0 1px 0 rgb(255 255 255 / .25),0 0 14px rgb(var(--accent-rgb) / calc(var(--bloom) * .8))}
-:root .tab[aria-current=page]{box-shadow:inset 0 1px 0 var(--gl-hi),0 0 18px rgb(var(--accent-rgb) / calc(var(--bloom) * .5))}
-@media (prefers-reduced-transparency:reduce){:root :is(.panel,.pillcard,.hero2,.tsearch){background:var(--raised);-webkit-backdrop-filter:none;backdrop-filter:none}}
-:root[data-theme=light]{--tint:rgb(242 243 245 / .66)}
-@media (prefers-color-scheme:light){:root[data-theme=system]{--tint:rgb(242 243 245 / .66)}}
-:root{--glow:radial-gradient(520px 380px at 8% 6%,rgb(43 164 238 / .22),transparent 70%),radial-gradient(560px 420px at 96% 4%,rgb(139 139 245 / .16),transparent 70%),radial-gradient(640px 460px at 55% 108%,rgb(43 164 238 / .08),transparent 70%)}
-:root[data-theme=light]{--glow:radial-gradient(520px 380px at 8% 6%,rgb(10 114 184 / .12),transparent 70%),radial-gradient(560px 420px at 96% 4%,rgb(139 100 245 / .10),transparent 70%),radial-gradient(640px 460px at 55% 108%,rgb(255 170 120 / .12),transparent 70%)}
-@media (prefers-color-scheme:light){:root[data-theme=system]{--glow:radial-gradient(520px 380px at 8% 6%,rgb(10 114 184 / .12),transparent 70%),radial-gradient(560px 420px at 96% 4%,rgb(139 100 245 / .10),transparent 70%),radial-gradient(640px 460px at 55% 108%,rgb(255 170 120 / .12),transparent 70%)}}
-body{background:var(--glow) fixed no-repeat,var(--bg)}
-.titlebar{background:var(--tint);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
-.side::before{background:var(--tint);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%)}
-.topbar::before{background:var(--tint);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
-.bottom{background:var(--tint);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%)}
-.menu,.gloss,.update,.tip,.welcome{background:color-mix(in srgb,var(--raised) 78%,transparent);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%)}
-.scrim{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.hero2{background:linear-gradient(120deg,rgb(var(--accent-rgb) / .18),transparent 72%),color-mix(in srgb,var(--surface) 70%,transparent);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%)}
-.tsearch{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.userchip:hover,.side .tab:hover,.side .tab[aria-current=page]{background:rgb(var(--accent-rgb) / .12)}
-@media (prefers-reduced-transparency:reduce){
-  :root,:root[data-theme]{--tint:var(--side)}
-  .titlebar,.side::before,.topbar::before,.bottom,.menu,.gloss,.update,.tip,.welcome,.hero2,.tsearch{-webkit-backdrop-filter:none;backdrop-filter:none}
-  .menu,.gloss,.update,.tip,.welcome{background:var(--raised)}
-  .hero2,.tsearch{background:var(--surface)}
-}
-
 /* phone verification fixes: sturdier bottom bar, 44px tap targets, reader settings can be closed */
 .bottom{background:color-mix(in srgb,var(--side) 93%,transparent)}
 .row.src a{display:inline-flex;align-items:center;min-height:44px}
