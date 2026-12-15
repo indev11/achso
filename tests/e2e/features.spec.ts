@@ -176,10 +176,10 @@ test.describe('profile', () => {
     await expect(app.locator('.profile .avatar img')).toHaveCount(0);       // no picture: the initial is shown
   });
 
-  test('six pictures; one saved by an older version still shows', async ({ app }) => {
+  test('five pictures; one saved by an older version still shows', async ({ app }) => {
     await nav(app, 'Settings').click();
     const group = app.getByRole('radiogroup', { name: 'Profile picture' });
-    await expect(group.getByRole('radio')).toHaveCount(6);
+    await expect(group.getByRole('radio')).toHaveCount(5);
     await group.getByRole('radio', { name: 'Picture 3', exact: true }).click();
     expect((await profile(app)).avatar).toBe('preset:p3');
     await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p3\.svg/);
@@ -187,7 +187,7 @@ test.describe('profile', () => {
     await app.evaluate(() => localStorage.setItem('deutsch.profiles', JSON.stringify({ list: [{ id: 'u1', name: 'Asha', avatar: 'preset:p17' }], current: 'u1' })));
     await app.reload();
     await nav(app, 'Settings').click();
-    await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p5\.svg/);
+    await expect(app.locator('.profile .avatar img')).toHaveAttribute('src', /pfps\/p2\.svg/);
   });
 
   test('upload your own image, then go back to the initial', async ({ app }) => {

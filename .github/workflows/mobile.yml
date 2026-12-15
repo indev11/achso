@@ -67,7 +67,7 @@ jobs:
             adb uninstall io.github.indev11.achso
             adb install out/Achso_*.apk
             adb shell am start -W -n io.github.indev11.achso/.MainActivity
-            sleep 20 && adb shell pidof io.github.indev11.achso && adb exec-out screencap -p > android-release.png
+            sleep 20 && adb shell pidof io.github.indev11.achso && adb exec-out screencap -p > android-release.png || { adb logcat -d | grep -iE 'AndroidRuntime|FATAL|achso|chromium' | tail -60; exit 1; }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
