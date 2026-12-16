@@ -3,120 +3,207 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#121211">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#d3c7b4">
 <title>Achso: German you can read, hear and keep</title>
-<meta name="description" content="A free German course from A1 to C1 that runs on your own device. A daily session that spaces your reviews, 3,700+ cards with audio, a 114-unit course path and a reader with translations. Offline, private, no account.">
+<meta name="description" content="A free German course from A1 to C1 that runs on your own device. 3,765 cards in 105 units, a reader, and a daily session that spaces your reviews. Offline, private, no account.">
 <meta property="og:title" content="Achso: German you can read, hear and keep">
 <meta property="og:description" content="A free German course from A1 to C1. Offline, private, no account.">
-<meta property="og:image" content="https://indev11.github.io/achso/img/home.jpg?v=1.7.0">
+<meta property="og:image" content="https://indev11.github.io/achso/img/social.png?v=1.7.0">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="#" aria-label="Achso"><img src="icon.svg" alt="" width="28" height="28"><span>Achs<em>o</em></span></a>
+  <div class="container bar">
+    <a class="brand" href="#" aria-label="Achso, top of page"><img src="icon.svg" alt="" width="36" height="36"><span>Achso</span></a>
     <nav class="links" aria-label="Sections">
-      <a href="#about">About</a><a href="#download">Download</a><a href="#status">Status</a><a href="#credits">Credits</a>
+      <a href="#tour">Tour</a><a href="#looks">Looks</a><a href="#download">Download</a>
     </nav>
-    <a class="btn small" href="app/" data-app>Open the app</a>
+    <a class="btn btn--solid" href="app/" data-app>Open the app</a>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero wrap">
-    <img class="mark" src="icon.svg" alt="" width="72" height="72">
-    <h1>Learn German from what you read and hear, offline</h1>
-    <p class="sub">A free course from A1 to C1 with a daily session that brings cards back just before you forget them. Private, with no account.</p>
-    <p class="cta">
-      <a class="btn primary" href="app/" data-app>Open the app</a>
-      <a class="btn" href="#download">Download</a>
-    </p>
-  </section>
-
-  <section class="sec wrap" id="about">
-    <div class="two">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2>A quiet German course that respects your time</h2>
-        <p>I built Achso, formerly Klartext, for my own German learning journey, and I share it in the hope that other learners find it useful too.</p>
-        <p>It runs on your own device and works offline. No account, no ads, no tracking. Your progress stays with you.</p>
-        <form class="try" action="app/" method="get" role="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-          <input type="search" name="q" placeholder="Look up a word" aria-label="Look up a word" autocomplete="off">
-          <button class="btn small" type="submit">Look up</button>
-        </form>
-        <p class="chips"><span>Try</span><a href="app/?q=Hund">Hund</a><a href="app/?q=Haus">Haus</a><a href="app/?q=gehen">gehen</a><a href="app/?q=danke">danke</a><a href="app/?q=sch%C3%B6n">schön</a></p>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>German you can read, hear and keep</h1>
+        <p class="lead">Free, private and offline: A1 to C1 on your own device.</p>
+        <p class="actions">
+          <a class="btn btn--solid" href="app/" data-app>Open the app</a>
+          <a class="btn" href="#download">Download</a>
+        </p>
       </div>
-      <img class="shot" src="img/home.jpg?v=1.7.0" alt="The home screen of Achso" width="1920" height="1200" loading="lazy">
+      <figure class="deal" data-kind="product">
+        <img class="deal-card" src="img/card.png?v=1.7.0" alt="A study card for die Tochter, daughter, with a red top rule and the article in red" width="1600" height="1040" fetchpriority="high">
+        <div class="genders" aria-hidden="true">
+          <span class="g g-der">der Hund</span><span class="g g-die">die Straße</span><span class="g g-das">das Wasser</span>
+        </div>
+        <figcaption>Each article keeps one colour on every card.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="sec wrap" id="why">
-    <p class="eyebrow">Why Achso</p>
-    <h2>What is in it</h2>
-    <div class="tiles">
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg><h3>Today's session</h3><p>One button. Cards that are due, then new ones. A missed card comes back a few cards later; a known one comes back after days, then weeks.</p></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h9M5 17h5"/></svg><h3>Typed answers</h3><p>You type what you remember, and the article counts: der, die and das are checked, with a hint on what you missed.</p></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4 4 10-10"/></svg><h3>Offline and private</h3><p>Everything runs on your device. Nothing is uploaded unless you turn on sync, which you can pair with a QR code.</p></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6M9 6v12M13 8v8M17 5v14M21 10v4"/></svg><h3>3,700+ cards with audio</h3><p>Words with plurals, verbs, phrases, slang and sentences, spoken aloud. Say it yourself and hear both.</p></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V9l8-5 8 5v9M9 18v-5h6v5"/></svg><h3>114-unit course</h3><p>A1 to C1 in stages. Read the note, learn the words, then pass the test.</p></div>
-      <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4zM20 5h-6M20 11h-6M20 17h-4"/></svg><h3>A reader</h3><p>Sentences made of words you know, stories and your own books, with the translation beside the text.</p></div>
+  <section class="sec" id="tour">
+    <div class="container">
+      <h2>The app, one task at a time</h2>
+      <div class="switch" data-switch>
+        <div class="tabs" role="tablist" aria-label="Parts of the app">
+          <button role="tab" id="t-today" aria-controls="p-today" aria-selected="true" type="button">Today</button>
+          <button role="tab" id="t-course" aria-controls="p-course" aria-selected="false" type="button">Course</button>
+          <button role="tab" id="t-reader" aria-controls="p-reader" aria-selected="false" type="button">Reader</button>
+          <button role="tab" id="t-practice" aria-controls="p-practice" aria-selected="false" type="button">Practice</button>
+        </div>
+        <div class="panel" role="tabpanel" id="p-today" aria-labelledby="t-today">
+          <div class="panel-text">
+            <h3>One button builds the day</h3>
+            <p>Cards that are due come first, then ten new ones. On cards you have met, you type the answer and the article counts.</p>
+          </div>
+          <figure data-kind="product"><img src="img/today.png?v=1.7.0" alt="The Today screen with the Start button" width="1280" height="800" loading="lazy"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-course" aria-labelledby="t-course">
+          <div class="panel-text">
+            <h3>Read the note, learn, pass</h3>
+            <p>Each unit has a short note, its words and a test. Score 80% and the unit is done.</p>
+          </div>
+          <figure data-kind="product"><img src="img/course.png?v=1.7.0" alt="The course path with the first unit open" width="1280" height="800" loading="lazy"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-reader" aria-labelledby="t-reader">
+          <div class="panel-text">
+            <h3>Stories and your own books</h3>
+            <p>Tap a word to see what it means. The translation sits under each sentence. Bring .txt, .epub or .pdf files.</p>
+          </div>
+          <figure data-kind="product"><img src="img/reader.png?v=1.7.0" alt="The reader with a translation under the paragraph" width="1280" height="800" loading="lazy"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-practice" aria-labelledby="t-practice">
+          <div class="panel-text">
+            <h3>Say it, write it, build it</h3>
+            <p>Translate with a word bank, fill the blank, take dictation, or record yourself and hear it after the German clip.</p>
+          </div>
+          <figure data-kind="product"><img src="img/practice.png?v=1.7.0" alt="Practice: translating a sentence with a word bank" width="1280" height="800" loading="lazy"></figure>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="sec wrap narrow" id="download">
-    <p class="eyebrow">Download</p>
-    <h2>Use it where you like</h2>
-    <ul class="rows">
-      <li><div><b>Windows</b><span>A per-user installer that updates itself. It is not code-signed, so Windows says "unknown publisher" the first time. Choose More info, then Run anyway.</span></div><a class="btn primary" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></li>
-      <li><div><b>Android</b><span>An APK you install yourself. Android asks you to allow it the first time.</span></div><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></li>
-      <li><div><b>iPhone and iPad</b><span>Through AltStore: add this page's altstore.json as a source. With a free Apple ID it needs a refresh every 7 days.</span></div><a class="btn" href="altstore.json">AltStore source</a></li>
-      <li><div><b>Linux</b><span>A .deb and an AppImage. Built, not tested yet.</span></div><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></li>
-      <li><div><b>macOS</b><span>A .dmg. Built, not tested yet, and unsigned, so macOS warns on first open.</span></div><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></li>
-      <li><div><b>Browser</b><span>Works today and keeps working offline after the first visit. On an iPhone or iPad, add it to the Home Screen.</span></div><a class="btn" href="app/" data-app>Open</a></li>
-    </ul>
+  <section class="sec sec--tight" id="reviews">
+    <div class="container">
+      <div class="head-split">
+        <h2>Known cards come back later</h2>
+        <p class="lead">Miss one and it returns a few cards later in the same session.</p>
+      </div>
+      <ol class="sched">
+        <li><span class="when">1 day</span><span class="what">after your first right answer</span></li>
+        <li><span class="when">3 days</span><span class="what">after the second</span></li>
+        <li><span class="when">7 days</span><span class="what">after the third</span></li>
+        <li><span class="when">15 days</span><span class="what">after the fourth</span></li>
+        <li><span class="when">33 days</span><span class="what">after the fifth</span></li>
+      </ol>
+    </div>
   </section>
 
-  <section class="sec wrap narrow" id="status">
-    <p class="eyebrow">Status</p>
-    <h2>Early beta</h2>
-    <ul class="plain">
-      <li><b>Unreviewed content.</b> The course was written with AI assistance and has not been checked by a native speaker or teacher. It may contain mistakes. <a href="https://github.com/indev11/achso/blob/main/docs/CONTENT.md" rel="noopener">More</a></li>
-      <li><b>Machine-generated audio.</b> Your system voice is used where a clip is missing.</li>
-      <li><b>Your data stays on your device</b> unless you turn on sync. File backups are manual. Safari can clear the storage of a site that is not on the Home Screen.</li>
-      <li><b>No accounts or community yet.</b> Optional sync between your devices uses a key only you hold. Offline use stays fully supported.</li>
-      <li><b>No app store.</b> Phone apps are installed by hand or through AltStore, and have not been tried on a real phone yet.</li>
-    </ul>
+  <section class="sec band band--paper2" id="looks">
+    <div class="container">
+      <div class="head-split">
+        <h2>Three looks, one app</h2>
+        <p class="lead">Pick one in Settings, then Appearance.</p>
+      </div>
+      <div class="looks">
+        <figure data-kind="product">
+          <img src="img/look-bauhaus.png?v=1.7.0" alt="The Bauhaus look on a phone: paper and ink with a blue button" width="780" height="1688" loading="lazy">
+          <figcaption><b>Bauhaus</b>Paper and ink, light or dark.</figcaption>
+        </figure>
+        <figure data-kind="product">
+          <img src="img/look-schwarzwald.png?v=1.7.0" alt="The Schwarzwald look on a phone: dark forest green with a brass accent" width="780" height="1688" loading="lazy">
+          <figcaption><b>Schwarzwald</b>Forest green with brass.</figcaption>
+        </figure>
+        <figure data-kind="product">
+          <img src="img/look-nordlicht.png?v=1.7.0" alt="The Nordlicht look on a phone: midnight blue with a soft aurora" width="780" height="1688" loading="lazy">
+          <figcaption><b>Nordlicht</b>Midnight blue, soft aurora.</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
-  <section class="sec wrap narrow" id="credits">
-    <p class="eyebrow">Credits</p>
-    <h2>Where the ideas came from</h2>
-    <p>I made Achso for my own German learning journey, and I hope other learners can use it too. I used these apps and websites while learning and drew inspiration from them. Not affiliated with any of them.</p>
-    <ul class="plain names">
-      <li><a href="https://apps.ankiweb.net/" rel="noopener">Anki</a></li>
-      <li><a href="https://terminal-lingo.com/" rel="noopener">Terminal Lingo</a></li>
-      <li><a href="https://www.index-0.in/" rel="noopener">INDEX 0</a></li>
-      <li>Twin Text</li>
-      <li><a href="https://speechling.com/" rel="noopener">Speechling</a></li>
-    </ul>
-    <p class="fine">Built with <a href="https://svelte.dev/" rel="noopener">Svelte</a>, <a href="https://tauri.app/" rel="noopener">Tauri</a>, <a href="https://github.com/rhasspy/piper" rel="noopener">Piper</a> and <a href="https://github.com/thewh1teagle/kokoro-onnx" rel="noopener">Kokoro</a>. Type is Inter, Source Serif 4 and JetBrains Mono (SIL OFL). Full list on the <a href="https://github.com/indev11/achso/blob/main/CREDITS.md" rel="noopener">credits page</a>.</p>
+  <section class="sec" id="deck">
+    <div class="container">
+      <h2>3,765 cards in 105 units</h2>
+      <div class="tables">
+        <table>
+          <caption>Cards</caption>
+          <thead><tr><th scope="col">Kind</th><th scope="col" class="num">Cards</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Words</th><td class="num">2,020</td></tr>
+            <tr><th scope="row">Verbs</th><td class="num">454</td></tr>
+            <tr><th scope="row">Phrases</th><td class="num">451</td></tr>
+            <tr><th scope="row">Slang</th><td class="num">136</td></tr>
+            <tr><th scope="row">Sentences</th><td class="num">704</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Course</caption>
+          <thead><tr><th scope="col">Level</th><th scope="col" class="num">Units</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A1</th><td class="num">18</td></tr>
+            <tr><th scope="row">A2</th><td class="num">20</td></tr>
+            <tr><th scope="row">B1</th><td class="num">19</td></tr>
+            <tr><th scope="row">B2</th><td class="num">23</td></tr>
+            <tr><th scope="row">C1</th><td class="num">25</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tight" id="status">
+    <div class="container">
+      <h2>What is not done yet</h2>
+      <ul class="cells">
+        <li><h3>Course text</h3><p>Written with AI help. No native speaker has checked it yet. <a href="https://github.com/indev11/achso/blob/main/docs/CONTENT.md" rel="noopener">Content notes</a></p></li>
+        <li><h3>Audio</h3><p>Machine-made voices. Your system voice fills any gap.</p></li>
+        <li><h3>Phone apps</h3><p>Tried on an emulator and a simulator, not on a real phone.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec band band--ink" id="download">
+    <div class="container close">
+      <div class="close-main">
+        <h2>Where it runs</h2>
+        <table class="platforms">
+          <caption class="visually-hidden">Platforms</caption>
+          <tbody>
+            <tr><th scope="row">Windows</th><td>A per-user installer that updates itself. Unsigned: choose More info, then Run anyway.</td><td><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></td></tr>
+            <tr><th scope="row">Android</th><td>An APK you install yourself.</td><td><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></td></tr>
+            <tr><th scope="row">iPhone and iPad</th><td>Through AltStore. A free Apple ID needs a refresh every 7 days.</td><td><a class="btn" href="altstore.json">AltStore source</a></td></tr>
+            <tr><th scope="row">Browser</th><td>Keeps working offline after the first visit.</td><td><a class="btn btn--solid" href="app/" data-app>Open</a></td></tr>
+            <tr><th scope="row">Linux and macOS</th><td>A .deb, an AppImage and a .dmg. Built, not tested yet.</td><td><a class="btn" href="https://github.com/indev11/achso/releases/latest" rel="noopener" data-release>Releases</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="close-shot" data-kind="product">
+        <img src="img/look-bauhaus.png?v=1.7.0" alt="The Today screen of Achso on a phone" width="780" height="1688" loading="lazy">
+      </figure>
+    </div>
   </section>
 </main>
 
 <footer class="end">
-  <div class="wrap fin">
-    <span>Achso</span>
+  <div class="container">
+    <p class="mast">Achso</p>
     <nav class="finl" aria-label="Project">
-      <a href="https://github.com/indev11/achso/blob/main/CREDITS.md" rel="noopener">Credits</a>
-      <a href="https://github.com/indev11/achso/blob/main/LICENSE" rel="noopener">Licence (MIT)</a>
-      <a href="https://github.com/indev11/achso/blob/main/docs/PRIVACY.md" rel="noopener">Privacy</a>
       <a href="https://github.com/indev11/achso" rel="noopener" data-repo>Source on GitHub</a>
+      <a href="https://github.com/indev11/achso/releases" rel="noopener">Releases</a>
+      <a href="https://github.com/indev11/achso/blob/main/docs/PRIVACY.md" rel="noopener">Privacy</a>
+      <a href="https://github.com/indev11/achso/blob/main/LICENSE" rel="noopener">Licence (MIT)</a>
+      <a href="https://github.com/indev11/achso/blob/main/CREDITS.md" rel="noopener">Credits</a>
     </nav>
+    <p class="colophon">Formerly LearnRealQuick and Klartext. Made by one learner for their own German. Ideas from <a href="https://apps.ankiweb.net/" rel="noopener">Anki</a>, <a href="https://terminal-lingo.com/" rel="noopener">Terminal Lingo</a>, <a href="https://www.index-0.in/" rel="noopener">INDEX 0</a>, Twin Text and <a href="https://speechling.com/" rel="noopener">Speechling</a>; not affiliated. Built with <a href="https://svelte.dev/" rel="noopener">Svelte</a>, <a href="https://tauri.app/" rel="noopener">Tauri</a>, <a href="https://github.com/rhasspy/piper" rel="noopener">Piper</a> and <a href="https://github.com/thewh1teagle/kokoro-onnx" rel="noopener">Kokoro</a>. Type is Archivo and Source Serif 4 (SIL OFL).</p>
   </div>
 </footer>
 

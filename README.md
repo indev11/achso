@@ -54,8 +54,8 @@ I built this for my own German learning journey. I'm sharing it in the hope that
 
 ### Learn
 
-- A 114-unit course path, A1 to C1. About half the units start with a short grammar note; each has about 25 cards, a typing round and a test.
-- More than 3,700 cards with audio: words with their plurals, irregular verbs (Präteritum and Perfekt), phrases, slang and sentences. The first A1 cards teach the words you need first.
+- A 105-unit course path, A1 to C1. About half the units start with a short grammar note; each has about 25 cards, a typing round and a test.
+- 3,765 cards with audio: words with their plurals, irregular verbs (Präteritum and Perfekt), phrases, slang and sentences. The first A1 cards teach the words you need first.
 - A word list you can browse, with example sentences and plurals.
 - A reader for stories and your own books (.txt, .epub, .pdf with real text), with the translation under each sentence, below the paragraph, or as small meanings above words. Tap a word to see what it means and star it. *Sentences for you* is a short reader built from the course sentences, with the words you already know first.
 
